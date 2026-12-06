@@ -12,6 +12,7 @@
   <meta property="og:title" content="このサイトについて｜ひろさき議会索引（非公式）">
   <meta property="og:description" content="ひろさき議会索引の編集方針、収録範囲、AI要約の作り方、出典、免責、誤りのご連絡方法についてご案内します。">
   <meta name="twitter:card" content="summary">
+  <script>(function(){try{var v=localStorage.getItem("hirosaki-gikai-theme");document.documentElement.setAttribute("data-theme",(v==="light"||v==="dark"||v==="system")?v:"system");}catch(e){document.documentElement.setAttribute("data-theme","system");}})();</script>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -24,6 +25,13 @@
       <nav class="main-nav" aria-label="サイト内メニュー">
         <a href="index.html" class="nav-tab" style="text-decoration:none;">← 質問と答弁を探すへ戻る</a>
         <a href="index.html?tab=councilors" class="nav-tab" style="text-decoration:none;">議員から探す</a>
+        <div class="nav-tools">
+          <div class="theme-switch" role="group" aria-label="表示の色">
+            <button type="button" data-theme-choice="light" aria-pressed="false">ライト</button>
+            <button type="button" data-theme-choice="dark" aria-pressed="false">ダーク</button>
+            <button type="button" data-theme-choice="system" aria-pressed="true">自動</button>
+          </div>
+        </div>
       </nav>
     </div>
   </header>
@@ -210,6 +218,7 @@
       }
     })();
   </script>
+  <script src="theme.js" defer></script>
   <script>
     window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
   </script>
