@@ -12,7 +12,7 @@
   <meta property="og:title" content="このサイトについて｜ひろさき議会索引（非公式）">
   <meta property="og:description" content="ひろさき議会索引の編集方針、収録範囲、AI要約の作り方、出典、免責、誤りのご連絡方法についてご案内します。">
   <meta name="twitter:card" content="summary">
-  <script>(function(){try{var v=localStorage.getItem("hirosaki-gikai-theme");document.documentElement.setAttribute("data-theme",(v==="light"||v==="dark"||v==="system")?v:"system");}catch(e){document.documentElement.setAttribute("data-theme","system");}})();</script>
+  <script>(function(){try{var v=localStorage.getItem("hirosaki-gikai-theme");document.documentElement.setAttribute("data-theme",(v==="light"||v==="dark"||v==="system")?v:"system");var f=localStorage.getItem("hirosaki-gikai-font-size");document.documentElement.setAttribute("data-font-size",(f==="normal"||f==="large"||f==="xlarge")?f:"normal");}catch(e){document.documentElement.setAttribute("data-theme","system");document.documentElement.setAttribute("data-font-size","normal");}})();</script>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -26,10 +26,18 @@
         <a href="index.html" class="nav-tab" style="text-decoration:none;">← 質問と答弁へ戻る</a>
         <a href="index.html?tab=councilors" class="nav-tab" style="text-decoration:none;">議員一覧</a>
         <div class="nav-tools">
-          <div class="theme-switch" role="group" aria-label="表示の色">
-            <button type="button" data-theme-choice="light" aria-pressed="false">ライト</button>
-            <button type="button" data-theme-choice="dark" aria-pressed="false">ダーク</button>
-            <button type="button" data-theme-choice="system" aria-pressed="true">自動</button>
+          <div class="display-controls">
+            <div class="font-switch theme-switch" role="group" aria-label="文字サイズ">
+              <span class="switch-prefix" aria-hidden="true">文字</span>
+              <button type="button" data-font-choice="normal" aria-pressed="true">標準</button>
+              <button type="button" data-font-choice="large" aria-pressed="false">大</button>
+              <button type="button" data-font-choice="xlarge" aria-pressed="false">特大</button>
+            </div>
+            <div class="theme-switch" role="group" aria-label="表示の色">
+              <button type="button" data-theme-choice="light" aria-pressed="false">ライト</button>
+              <button type="button" data-theme-choice="dark" aria-pressed="false">ダーク</button>
+              <button type="button" data-theme-choice="system" aria-pressed="true">自動</button>
+            </div>
           </div>
         </div>
       </nav>
@@ -77,7 +85,7 @@
       <ul>
         <li><strong>会議録の取得：</strong>弘前市議会の公式「会議録検索システム」で公開されている本会議のテキストデータを、Pythonプログラムを用いて定例会ごとに取得しています。取得時は公式サイトへの負荷に配慮し、アクセス間隔を2秒以上空けてキャッシュを併用しています。</li>
         <li><strong>一般質問の切り出し：</strong>議長の登壇案内を目印に、本会議の記録から各議員の「一般質問」と、それに対する市長・教育長・担当部長らの「最初の答弁」を自動で抽出しています。</li>
-        <li><strong>公式会議録への直接リンク：</strong>公式会議録システム内の各発言の開始位置情報をもとに、すべてのカードから該当議員の質問箇所を直接開けるURLを自動生成しています。</li>
+        <li><strong>公式会議録への直接リンクと原文表示：</strong>公式会議録システム内の各発言の開始位置情報をもとに、すべてのカードから該当議員の質問箇所を直接開けるURLを自動生成しています。また、各カードの「原文を見る」から、その日の最初の質問と最初の答弁の原文（改変なしの全文）も出典明記のうえ確認できます。</li>
         <li><strong>議員データ：</strong>弘前市議会公式ホームページの議員名簿（氏名・会派・所属委員会）をもとに作成し、選挙時年齢は弘前市選挙管理委員会の選挙結果（2023年4月一般選挙・2026年4月補欠選挙）を併記しています。収録期間中に在任していた前議員は、会議録の登場履歴から自動判別して別枠で掲載しています。</li>
       </ul>
 

@@ -568,6 +568,17 @@ function renderTopics() {
               <a class="btn-source" href="${escapeHtml(item.sourceUrl)}" target="_blank" rel="noopener noreferrer">
                 公式会議録を読む ↗
               </a>
+              <button
+                type="button"
+                class="btn-orig"
+                data-open-original="${escapeHtml(item.questionId)}"
+                data-orig-councilor="${escapeHtml(item.councilor)}"
+                data-orig-date="${escapeHtml(formatDateJp(item.date))}"
+                data-orig-session="${escapeHtml(item.sessionName)}"
+                data-orig-url="${escapeHtml(item.sourceUrl)}"
+              >
+                原文を見る
+              </button>
               <span class="source-fallback">
                 開けない場合：<a href="${escapeHtml(indexUrl)}" target="_blank" rel="noopener noreferrer">会議録検索システム</a>で「${escapeHtml(item.sessionName)} → ${escapeHtml(monthDay)}」を開いてください
               </span>
@@ -593,6 +604,18 @@ function renderTopics() {
       state.visibleCount = PAGE_SIZE;
       renderTopics();
       window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  });
+
+  // Bind original text modal buttons
+  listEl.querySelectorAll("[data-open-original]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      openOriginalModal(btn.dataset.openOriginal, {
+        councilor: btn.dataset.origCouncilor || "",
+        dateLabel: btn.dataset.origDate || "",
+        sessionName: btn.dataset.origSession || "",
+        sourceUrl: btn.dataset.origUrl || "",
+      });
     });
   });
 
@@ -839,6 +862,124 @@ function bindEvents() {
   topBtn.addEventListener("click", () => {
     window.scrollTo({ top: 0, behavior: "smooth" });
   });
+
+  const origDialog = document.getElementById("orig-dialog");
+  const origCloseBtn = document.getElementById("orig-dialog-close");
+  if (origDialog && origCloseBtn) {
+    origCloseBtn.addEventListener("click", () => origDialog.close());
+    origDialog.addEventListener("click", (e) => {
+      if (e.target === origDialog) origDialog.close();
+    });
+  }
+}
+
+const originalTextCache = new Map();
+
+function formatTurnSpeaker(turn) {
+  const title = turn.title || "";
+  const name = turn.name || "";
+  if (turn.role === "councilor") {
+    return `${name} ${title}`.trim() || "質問議員";
+  }
+  if (title && name) return `${title}（${name}）`;
+  return title || name || "市側答弁";
+}
+
+async function openOriginalModal(questionId, fallbackMeta) {
+  const dialog = document.getElementById("orig-dialog");
+  const titleEl = document.getElementById("orig-dialog-title");
+  const bodyEl = document.getElementById("orig-dialog-body");
+  if (!dialog || !titleEl || !bodyEl) return;
+
+  titleEl.textContent = `原文：${fallbackMeta.councilor} 議員（${fallbackMeta.dateLabel}・${fallbackMeta.sessionName}）`;
+  bodyEl.innerHTML = `<p class="orig-loading">原文を読み込んでいます…</p>`;
+  bodyEl.scrollTop = 0;
+
+  if (!dialog.open) {
+    dialog.showModal();
+  }
+
+  try {
+    let data = originalTextCache.get(questionId);
+    if (!data) {
+      const res = await fetch(`data/originals/${encodeURIComponent(questionId)}.json`, {
+        cache: "default",
+      });
+      if (!res.ok) throw new Error("原文データの読み込みに失敗しました。");
+      data = await res.json();
+      originalTextCache.set(questionId, data);
+    }
+
+    const questioner = data.questioner || fallbackMeta.councilor;
+    const dateLabel = data.date ? formatDateJp(data.date) : fallbackMeta.dateLabel;
+    const sessionName = data.session_name || fallbackMeta.sessionName;
+    const meetingTitle = data.meeting_title || sessionName;
+    const sourceUrl = data.source_url || fallbackMeta.sourceUrl;
+    const turns = data.turns || [];
+
+    titleEl.textContent = `原文：${questioner} 議員（${dateLabel}・${sessionName}）`;
+
+    const jumpButtonsHtml = turns
+      .map((t, idx) => {
+        const label = formatTurnSpeaker(t);
+        const cls = t.role === "councilor" ? "orig-jump-btn orig-jump-btn--q" : "orig-jump-btn";
+        return `<button type="button" class="${cls}" data-jump-target="orig-turn-${idx}">${escapeHtml(label)}</button>`;
+      })
+      .join("");
+
+    const turnsHtml = turns
+      .map((t, idx) => {
+        const isQ = t.role === "councilor";
+        const roleCls = isQ ? "orig-turn--q" : "orig-turn--a";
+        const roleLabel = isQ ? "質問（最初の質問）" : "市の答弁（最初の答弁）";
+        const speaker = formatTurnSpeaker(t);
+        return `
+          <section id="orig-turn-${idx}" class="orig-turn ${roleCls}">
+            <div class="orig-turn-head">
+              <span class="orig-role">${roleLabel}</span>
+              <strong>${escapeHtml(speaker)}</strong>
+            </div>
+            <div class="orig-text">${escapeHtml(t.text || "")}</div>
+          </section>
+        `;
+      })
+      .join("");
+
+    bodyEl.innerHTML = `
+      <p class="orig-note">
+        出典：弘前市議会 ${escapeHtml(meetingTitle)}（${escapeHtml(dateLabel)}）／
+        この議員のこの日の最初の質問と、市の最初の答弁の原文（全文）です。再質問以降のやり取りは
+        <a href="${escapeHtml(sourceUrl)}" target="_blank" rel="noopener noreferrer">公式会議録 ↗</a>
+        でご確認ください。
+      </p>
+      ${
+        turns.length > 1
+          ? `<div class="orig-jump-bar" role="navigation" aria-label="発言者へ移動">
+               <span class="orig-jump-label">発言者へ移動：</span>
+               <div class="orig-jump-list">${jumpButtonsHtml}</div>
+             </div>`
+          : ""
+      }
+      ${turnsHtml || '<p class="orig-loading">表示できる原文データがありません。</p>'}
+    `;
+
+    bodyEl.querySelectorAll("[data-jump-target]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const target = document.getElementById(btn.dataset.jumpTarget);
+        if (target) {
+          target.scrollIntoView({ behavior: "smooth", block: "start" });
+        }
+      });
+    });
+  } catch (err) {
+    bodyEl.innerHTML = `
+      <p class="orig-note">
+        ${escapeHtml(err.message)}
+        <a href="${escapeHtml(fallbackMeta.sourceUrl)}" target="_blank" rel="noopener noreferrer">公式会議録 ↗</a>
+        から直接ご確認ください。
+      </p>
+    `;
+  }
 }
 
 async function init() {

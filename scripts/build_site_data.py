@@ -113,10 +113,58 @@ def main() -> None:
         json.dumps(summaries, ensure_ascii=False, indent=2), encoding="utf-8"
     )
 
+    # Export per-question verbatim original text (initial question + initial answers) for lazy loading
+    originals_dir = site_data_dir / "originals"
+    originals_dir.mkdir(parents=True, exist_ok=True)
+    summary_q_ids = {q["id"] for q in summaries["questions"]}
+    exported_originals = 0
+    sessions_dir = Path("data/sessions")
+    if sessions_dir.exists():
+        for sess_path in sorted(sessions_dir.glob("*_gq.json")):
+            sess_data = json.loads(sess_path.read_text(encoding="utf-8"))
+            for gq in sess_data.get("general_questions", []):
+                qid = gq.get("id")
+                if qid not in summary_q_ids:
+                    continue
+                initial_turns: list[dict[str, Any]] = []
+                seen_councilor = 0
+                for t in gq.get("turns", []):
+                    role = t.get("speaker_role")
+                    if role == "councilor":
+                        seen_councilor += 1
+                        if seen_councilor > 1:
+                            break
+                    if role in ("councilor", "executive"):
+                        initial_turns.append(
+                            {
+                                "role": role,
+                                "title": t.get("speaker_title", ""),
+                                "name": t.get("speaker_name", ""),
+                                "source_url": t.get("source_url", ""),
+                                "text": (t.get("text") or "").strip(),
+                            }
+                        )
+                orig_payload = {
+                    "id": qid,
+                    "session_name": gq.get("session_name", ""),
+                    "meeting_title": gq.get("meeting_title", ""),
+                    "date": gq.get("date", ""),
+                    "date_jp": gq.get("date_jp", ""),
+                    "questioner": gq.get("questioner", ""),
+                    "source_url": gq.get("source_url", ""),
+                    "turns": initial_turns,
+                }
+                (originals_dir / f"{qid}.json").write_text(
+                    json.dumps(orig_payload, ensure_ascii=False, separators=(",", ":")),
+                    encoding="utf-8",
+                )
+                exported_originals += 1
+
     print(
         f"Built site/data/: {len(themes['themes'])} themes, "
         f"{len(current_list)} current + {len(former_list)} former councilors, "
-        f"{len(summaries['questions'])} questions ({topic_count} cards)"
+        f"{len(summaries['questions'])} questions ({topic_count} cards), "
+        f"{exported_originals} original-text files"
     )
 
 

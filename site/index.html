@@ -12,7 +12,7 @@
   <meta property="og:title" content="ひろさき議会索引｜弘前市議会で話し合われていることを知りやすくする（非公式）">
   <meta property="og:description" content="弘前市議会の一般質問と市の答弁の要点を、暮らしのテーマやキーワードから探せる非公式サイトです。">
   <meta name="twitter:card" content="summary">
-  <script>(function(){try{var v=localStorage.getItem("hirosaki-gikai-theme");document.documentElement.setAttribute("data-theme",(v==="light"||v==="dark"||v==="system")?v:"system");}catch(e){document.documentElement.setAttribute("data-theme","system");}})();</script>
+  <script>(function(){try{var v=localStorage.getItem("hirosaki-gikai-theme");document.documentElement.setAttribute("data-theme",(v==="light"||v==="dark"||v==="system")?v:"system");var f=localStorage.getItem("hirosaki-gikai-font-size");document.documentElement.setAttribute("data-font-size",(f==="normal"||f==="large"||f==="xlarge")?f:"normal");}catch(e){document.documentElement.setAttribute("data-theme","system");document.documentElement.setAttribute("data-font-size","normal");}})();</script>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -34,10 +34,18 @@
         </button>
         <div class="nav-tools">
           <a href="about.html" class="nav-link-about">このサイトについて</a>
-          <div class="theme-switch" role="group" aria-label="表示の色">
-            <button type="button" data-theme-choice="light" aria-pressed="false">ライト</button>
-            <button type="button" data-theme-choice="dark" aria-pressed="false">ダーク</button>
-            <button type="button" data-theme-choice="system" aria-pressed="true">自動</button>
+          <div class="display-controls">
+            <div class="font-switch theme-switch" role="group" aria-label="文字サイズ">
+              <span class="switch-prefix" aria-hidden="true">文字</span>
+              <button type="button" data-font-choice="normal" aria-pressed="true">標準</button>
+              <button type="button" data-font-choice="large" aria-pressed="false">大</button>
+              <button type="button" data-font-choice="xlarge" aria-pressed="false">特大</button>
+            </div>
+            <div class="theme-switch" role="group" aria-label="表示の色">
+              <button type="button" data-theme-choice="light" aria-pressed="false">ライト</button>
+              <button type="button" data-theme-choice="dark" aria-pressed="false">ダーク</button>
+              <button type="button" data-theme-choice="system" aria-pressed="true">自動</button>
+            </div>
           </div>
         </div>
       </nav>
@@ -169,6 +177,14 @@
       </ul>
     </div>
   </footer>
+
+  <dialog id="orig-dialog" class="orig-dialog" aria-labelledby="orig-dialog-title">
+    <div class="orig-dialog-header">
+      <h2 id="orig-dialog-title" class="orig-dialog-title">原文</h2>
+      <button type="button" id="orig-dialog-close" class="btn-secondary">閉じる</button>
+    </div>
+    <div id="orig-dialog-body" class="orig-dialog-body"></div>
+  </dialog>
 
   <script src="theme.js" defer></script>
   <script src="app.js" defer></script>

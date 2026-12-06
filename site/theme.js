@@ -1,55 +1,74 @@
 (function () {
-  const STORAGE_KEY = "hirosaki-gikai-theme";
-  const VALID = ["light", "dark", "system"];
+  const THEME_KEY = "hirosaki-gikai-theme";
+  const VALID_THEMES = ["light", "dark", "system"];
+  const FONT_KEY = "hirosaki-gikai-font-size";
+  const VALID_FONTS = ["normal", "large", "xlarge"];
 
-  function readStoredTheme() {
+  function readStored(key, valid, fallback) {
     try {
-      const value = localStorage.getItem(STORAGE_KEY);
-      if (VALID.includes(value)) return value;
+      const value = localStorage.getItem(key);
+      if (valid.includes(value)) return value;
     } catch (_) {
-      // Ignore storage errors (e.g. private browsing restrictions)
+      // Ignore storage errors
     }
-    return "system";
+    return fallback;
   }
 
-  function applyTheme(choice) {
-    const next = VALID.includes(choice) ? choice : "system";
-    document.documentElement.setAttribute("data-theme", next);
-    document.querySelectorAll(".theme-switch button[data-theme-choice]").forEach((btn) => {
-      const pressed = btn.getAttribute("data-theme-choice") === next;
-      btn.setAttribute("aria-pressed", String(pressed));
-    });
-  }
-
-  function storeTheme(choice) {
+  function writeStored(key, value) {
     try {
-      localStorage.setItem(STORAGE_KEY, choice);
+      localStorage.setItem(key, value);
     } catch (_) {
       // Ignore storage errors
     }
   }
 
-  function initThemeSwitch() {
-    applyTheme(readStoredTheme());
+  function applyTheme(choice) {
+    const next = VALID_THEMES.includes(choice) ? choice : "system";
+    document.documentElement.setAttribute("data-theme", next);
+    document.querySelectorAll(".theme-switch button[data-theme-choice]").forEach((btn) => {
+      btn.setAttribute("aria-pressed", String(btn.getAttribute("data-theme-choice") === next));
+    });
+  }
+
+  function applyFontSize(choice) {
+    const next = VALID_FONTS.includes(choice) ? choice : "normal";
+    document.documentElement.setAttribute("data-font-size", next);
+    document.querySelectorAll(".font-switch button[data-font-choice]").forEach((btn) => {
+      btn.setAttribute("aria-pressed", String(btn.getAttribute("data-font-choice") === next));
+    });
+  }
+
+  function initControls() {
+    applyTheme(readStored(THEME_KEY, VALID_THEMES, "system"));
+    applyFontSize(readStored(FONT_KEY, VALID_FONTS, "normal"));
+
     document.querySelectorAll(".theme-switch button[data-theme-choice]").forEach((btn) => {
       btn.addEventListener("click", () => {
         const choice = btn.getAttribute("data-theme-choice");
-        if (!VALID.includes(choice)) return;
-        storeTheme(choice);
+        if (!VALID_THEMES.includes(choice)) return;
+        writeStored(THEME_KEY, choice);
         applyTheme(choice);
       });
     });
 
+    document.querySelectorAll(".font-switch button[data-font-choice]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const choice = btn.getAttribute("data-font-choice");
+        if (!VALID_FONTS.includes(choice)) return;
+        writeStored(FONT_KEY, choice);
+        applyFontSize(choice);
+      });
+    });
+
     window.addEventListener("storage", (event) => {
-      if (event.key === STORAGE_KEY) {
-        applyTheme(readStoredTheme());
-      }
+      if (event.key === THEME_KEY) applyTheme(readStored(THEME_KEY, VALID_THEMES, "system"));
+      if (event.key === FONT_KEY) applyFontSize(readStored(FONT_KEY, VALID_FONTS, "normal"));
     });
   }
 
   if (document.readyState === "loading") {
-    document.addEventListener("DOMContentLoaded", initThemeSwitch);
+    document.addEventListener("DOMContentLoaded", initControls);
   } else {
-    initThemeSwitch();
+    initControls();
   }
 })();
