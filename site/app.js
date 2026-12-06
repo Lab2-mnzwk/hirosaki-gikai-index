@@ -573,12 +573,11 @@ function renderTopics() {
               </span>
             </div>
             <div class="card-bottom-row">
-              <p class="card-notice">${escapeHtml(shortNotice)}</p>
               <div class="card-utility-links">
                 <button type="button" class="btn-text-action" data-copy-card="${escapeHtml(item.cardId)}">
                   このカードのリンクをコピー
                 </button>
-                <a class="report-link" href="${escapeHtml(reportHref)}">誤りを報告</a>
+                <a class="report-link" href="${escapeHtml(reportHref)}" target="_blank" rel="noopener noreferrer">誤りを報告 ↗</a>
               </div>
             </div>
           </div>
