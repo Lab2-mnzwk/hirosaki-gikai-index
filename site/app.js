@@ -268,6 +268,8 @@ function renderThemeChips() {
 function renderSessionChips() {
   const panel = document.getElementById("session-filter-panel");
   const container = document.getElementById("session-chips");
+  const statusEl = document.getElementById("session-summary-status");
+  const detailsEl = document.getElementById("session-details");
   if (!panel || !container) return;
 
   if (state.sessions.length < 2) {
@@ -276,6 +278,23 @@ function renderSessionChips() {
   }
 
   panel.hidden = false;
+  if (statusEl) {
+    if (state.selectedSession) {
+      const current = state.sessions.find((s) => s.name === state.selectedSession);
+      statusEl.textContent = current ? current.label : state.selectedSession;
+      statusEl.classList.add("is-active");
+    } else {
+      statusEl.textContent = `すべての定例会（全${state.sessions.length}回）`;
+      statusEl.classList.remove("is-active");
+    }
+  }
+  if (detailsEl && state.selectedSession && !detailsEl.dataset.initialized) {
+    detailsEl.open = true;
+  }
+  if (detailsEl) {
+    detailsEl.dataset.initialized = "1";
+  }
+
   container.innerHTML = "";
 
   const allBtn = document.createElement("button");
