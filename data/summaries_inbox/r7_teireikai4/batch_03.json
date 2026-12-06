@@ -1,0 +1,276 @@
+{
+  "summary_notice": "この文章は、公式の会議録をもとにAIが短く整理した参考情報です。最初の質問と、それに対する市の最初の答弁までを扱っており、正確な内容は弘前市議会の公式会議録でご確認ください。",
+  "source_index_url": "https://www.kensakusystem.jp/hirosaki/cgi-bin3/See.exe?Code=jdos47sfsd973gseoq",
+  "questions": [
+    {
+      "id": "R071211A_q01",
+      "meeting": "令和7年第4回定例会（第4号）",
+      "date": "2025-12-11",
+      "councilor": "千葉浩規",
+      "source_url": "https://www.kensakusystem.jp/hirosaki/cgi-bin3/ResultFrame.exe?Code=jdos47sfsd973gseoq&fileName=R071211A&startPos=3548",
+      "topics": [
+        {
+          "item_number": 1,
+          "title": "城東・安原・弘前駅の環状バス",
+          "themes": [
+            "snow-roads-transit"
+          ],
+          "question_points": [
+            "城東安原線と弘前駅前安原線を統合した経緯や効果、利用者への周知を尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、環状にして回送時間を減らし、弘前大学方面から城東方面へ乗り換えずに移動できるようにしたと説明した。弘南バスと市が、バス停やウェブサイト、SNSで新路線を案内したとした。"
+          ]
+        },
+        {
+          "item_number": 1,
+          "title": "弘前駅から観光地へのバス",
+          "themes": [
+            "snow-roads-transit",
+            "parks-tourism-culture"
+          ],
+          "question_points": [
+            "観光施設を結んでいた「ためのぶ号」を再開する考えを尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、弘南バスの乗務員不足などで2024年3月末にためのぶ号が廃止され、再開は難しいと説明した。津軽藩ねぷた村には石渡線や板柳線などを案内し、りんご公園には既存の路線を公園敷地内に経由させるとした。"
+          ]
+        },
+        {
+          "item_number": 2,
+          "title": "雨水による浸水の地図",
+          "themes": [
+            "disaster-safety"
+          ],
+          "question_points": [
+            "内水ハザードマップを作成した経緯、掲載内容と公表・配布の予定を尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、水防法の改正を受け、下水道計画区域で排水路などから水があふれる区域や水深、避難所を示す地図を作ったと説明した。2025年12月中に市のウェブサイトへ掲載し、市役所や庁舎などで閲覧できるようにし、翌年度の防災マップ改訂に合わせて配布するとした。"
+          ]
+        },
+        {
+          "item_number": 3,
+          "title": "主食用米の生産見通し",
+          "themes": [
+            "agriculture"
+          ],
+          "question_points": [
+            "2026年産の米の生産見通しを尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、国が2025年産の供給や在庫の見通しを踏まえ、2026年産の主食用米の生産量を玄米で711万トンと見込んでおり、2025年産より37万トン少ないと説明した。市は国の水田政策と米の需給を把握し、生産者を支援するとした。"
+          ]
+        },
+        {
+          "item_number": 3,
+          "title": "米の値上がりと家計支援",
+          "themes": [
+            "welfare-support"
+          ],
+          "question_points": [
+            "米の価格上昇を受けた市民の負担軽減策を尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、国の経済対策にお米券など食料品の価格上昇への支援が含まれると説明した。国の予算の状況を踏まえ、市民の負担を減らす支援を検討するとした。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R071211A_q02",
+      "meeting": "令和7年第4回定例会（第4号）",
+      "date": "2025-12-11",
+      "councilor": "石山敬",
+      "source_url": "https://www.kensakusystem.jp/hirosaki/cgi-bin3/ResultFrame.exe?Code=jdos47sfsd973gseoq&fileName=R071211A&startPos=40914",
+      "topics": [
+        {
+          "item_number": 1,
+          "title": "給食の残りとりんごの搾りかす",
+          "themes": [
+            "waste-environment-animals"
+          ],
+          "question_points": [
+            "給食の食べ残しや調理くずをバイオガスとして利用する検討状況と、本格運用に必要な条件を尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、西部学校給食センターでの設備導入とりんごの搾りかすの活用を調査し、給食の残りを使う設備で年間23.3トンの二酸化炭素削減を見込んだと説明した。費用を回収できる設備規模、原料の確保、収集・運搬や保管が検討事項で、設備導入には至っていないとした。"
+          ]
+        },
+        {
+          "item_number": 2,
+          "title": "森林環境譲与税と私有林の整備",
+          "themes": [
+            "waste-environment-animals"
+          ],
+          "question_points": [
+            "森林環境譲与税の使い道と、所有者から管理を引き受ける森林の整備計画を尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、森林環境譲与税を林地台帳や木材利用の周知、森林整備の準備に使っていると説明した。調査対象の私有林約7,300ヘクタールのうち約1,400ヘクタールで市への管理委託の希望があり、坂元・百沢の約36ヘクタールを対象に計画を作り、2026年度から整備を始める予定とした。"
+          ]
+        },
+        {
+          "item_number": 3,
+          "title": "農地の引継ぎと地域計画",
+          "themes": [
+            "agriculture"
+          ],
+          "question_points": [
+            "市の地域計画に基づく農地の集約状況と、将来の耕作者の見通しを尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、担い手が利用する農地の割合は2023年度末62.5％、2024年度末65.1％で、2030年度末は80％が目標と説明した。10年後に耕作者が未定の農地の割合は全国32.8％、弘前市22.7％で、集落での話合いや農地のあっせんを通じて引継ぎを進めるとした。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R071211A_q03",
+      "meeting": "令和7年第4回定例会（第4号）",
+      "date": "2025-12-11",
+      "councilor": "工藤賢生",
+      "source_url": "https://www.kensakusystem.jp/hirosaki/cgi-bin3/ResultFrame.exe?Code=jdos47sfsd973gseoq&fileName=R071211A&startPos=71783",
+      "topics": [
+        {
+          "item_number": 1,
+          "title": "住宅の省エネと市の脱炭素",
+          "themes": [
+            "waste-environment-animals"
+          ],
+          "question_points": [
+            "市が二酸化炭素の排出を減らすために行った取組と実施状況を尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、2050年までに市内の二酸化炭素排出を実質ゼロにする目標を定め、家庭の省エネ診断、既存住宅の断熱改修補助、置き配バッグの配布などを行ったと説明した。公共施設では、事業者が設置した太陽光発電設備の電気を市が利用する方式を進めるとした。"
+          ]
+        },
+        {
+          "item_number": 1,
+          "title": "まちなかの空き店舗と広場",
+          "themes": [
+            "community-facilities"
+          ],
+          "question_points": [
+            "歩きたくなるまちなか形成事業での空き店舗や道路・広場の活用を尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、土手町周辺で空き店舗を使う起業希望者の研修や開業までの支援を行い、7件が開業したと説明した。商店街などと道路や広場を使う「ひろさきまちなかピクニック」を開催しているとした。"
+          ]
+        },
+        {
+          "item_number": 1,
+          "title": "りんごの人手と園地の管理",
+          "themes": [
+            "agriculture"
+          ],
+          "question_points": [
+            "りんごの生産を続けるために、市がこれまで行った支援と状況を尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、農家での研修、短期の働き手と農家をつなぐ取組、園地の引継ぎを支援していると説明した。手入れされていない園地の解消面積は2024年度が目標15ヘクタールに対し14.6ヘクタール、2025年度は目標28ヘクタールに対し32ヘクタールの見込みとした。",
+            "市は、生産者が行う農道除雪には距離に応じた報奨金を設け、幹線農道の除雪予定を公表すると説明した。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R071211A_q04",
+      "meeting": "令和7年第4回定例会（第4号）",
+      "date": "2025-12-11",
+      "councilor": "外崎勝康",
+      "source_url": "https://www.kensakusystem.jp/hirosaki/cgi-bin3/ResultFrame.exe?Code=jdos47sfsd973gseoq&fileName=R071211A&startPos=99684",
+      "topics": [
+        {
+          "item_number": 1,
+          "title": "物価高への家計と事業者の支援",
+          "themes": [
+            "welfare-support"
+          ],
+          "question_points": [
+            "国の重点支援地方交付金を使う家計や事業者への対策と、実施予定を尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、前年度は交付限度額約5億4,000万円を活用して全市民へ応援券を配ったと説明した。国の交付金予算は前年度6,000億円から今年度2兆円に増えるが、答弁時点で市の交付限度額は示されておらず、額を踏まえて支援策の予算案を出すとした。"
+          ]
+        },
+        {
+          "item_number": 2,
+          "title": "ロマントピアの休館と宿泊施設",
+          "themes": [
+            "parks-tourism-culture"
+          ],
+          "question_points": [
+            "星と森のロマントピアの休館の経緯、宿泊施設を再開する際の費用、事業者の検討状況を尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、指定管理者の経営状況から2025年11月1日に宿泊施設や温泉などを休館したと説明した。宿泊施設の大規模改修は2024年度の試算で約2億円だったが、その後の設備の不具合や物価の上昇でさらに費用が必要と見込み、運営事業者を引き続き探すとした。"
+          ]
+        },
+        {
+          "item_number": 2,
+          "title": "ロマントピアのスキー場と天文台",
+          "themes": [
+            "community-facilities",
+            "children-education"
+          ],
+          "question_points": [
+            "星と森のロマントピアの再生に向けた施設の今後の扱いを尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、スキー場を2025年12月20日に開く予定で、天文台は2026年度に教育委員会の所管で再開する方向と説明した。森林科学館では高齢者の運動教室を当面継続するとした。"
+          ]
+        },
+        {
+          "item_number": 3,
+          "title": "不登校の推移と学校の相談",
+          "themes": [
+            "children-education"
+          ],
+          "question_points": [
+            "市立小中学校の不登校の5年間の推移、市が考える要因と支援策を尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、児童生徒100人当たりの不登校は2020年度1.6人、2021年度2.4人、2022年度2.9人、2023年度3.2人、2024年度3.4人で、2024年度は全国3.9人、青森県3.6人と説明した。",
+            "市は、登校しづらさを早く把握するため学校の調査項目を見直し、市立中学校の相談員や教育センターで児童生徒と保護者の相談を受けているとした。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R071211A_q05",
+      "meeting": "令和7年第4回定例会（第4号）",
+      "date": "2025-12-11",
+      "councilor": "畑山聡",
+      "source_url": "https://www.kensakusystem.jp/hirosaki/cgi-bin3/ResultFrame.exe?Code=jdos47sfsd973gseoq&fileName=R071211A&startPos=138259",
+      "topics": [
+        {
+          "item_number": 1,
+          "title": "回収できなくなった市の歳入",
+          "themes": [
+            "city-government"
+          ],
+          "question_points": [
+            "2022〜2024年度に一般会計で回収不能として処理した歳入の総額と理由を尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、回収できないとして決算に計上した一般会計の金額が2022年度1億3,126万6,830円、2023年度1億1,122万8,356円、2024年度1億3,972万2,050円で、合計3億8,221万7,236円と説明した。市税では徴収できる財産がないこと、生活困窮、居所不明などを理由として挙げた。"
+          ]
+        },
+        {
+          "item_number": 2,
+          "title": "AIドリルの使い方と教員研修",
+          "themes": [
+            "children-education"
+          ],
+          "question_points": [
+            "AIドリルの利用機会を確保するための教員研修、支援体制や活用の考えを尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、AIドリルを復習や家庭学習などで基礎知識を定着させる補助教材として扱っていると説明した。デジタル教材と体験学習などを組み合わせ、教職員への研修や校内研修の支援を続けるとした。"
+          ]
+        }
+      ]
+    }
+  ]
+}

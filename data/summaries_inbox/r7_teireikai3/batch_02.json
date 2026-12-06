@@ -1,0 +1,343 @@
+{
+  "summary_notice": "この文章は、公式の会議録をもとにAIが短く整理した参考情報です。最初の質問と、それに対する市の最初の答弁までを扱っており、正確な内容は弘前市議会の公式会議録でご確認ください。",
+  "source_index_url": "https://www.kensakusystem.jp/hirosaki/cgi-bin3/See.exe?Code=jdos47sfsd973gseoq",
+  "questions": [
+    {
+      "id": "R070910A_q01",
+      "meeting": "令和7年第3回定例会（第3号）",
+      "date": "2025-09-10",
+      "councilor": "畑山聡",
+      "source_url": "https://www.kensakusystem.jp/hirosaki/cgi-bin3/ResultFrame.exe?Code=jdos47sfsd973gseoq&fileName=R070910A&startPos=3592",
+      "topics": [
+        {
+          "item_number": 1,
+          "title": "総合計画の取組と見直し",
+          "themes": [
+            "city-government"
+          ],
+          "question_points": [
+            "弘前市総合計画の取組状況と、見直しの経緯を尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、2019年策定の総合計画に基づき事業を進め、新型コロナウイルス感染症による社会や経済の変化を踏まえ、2023年3月に後期基本計画を策定したと説明した。"
+          ]
+        },
+        {
+          "item_number": 1,
+          "title": "中心市街地の計画と空き店舗",
+          "themes": [
+            "community-facilities"
+          ],
+          "question_points": [
+            "第2期中心市街地活性化基本計画の事業と目標の達成状況を尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、施設整備や空き店舗の活用支援などを実施し、来街者・観光客・居住者の増加と空き店舗の減少のうち、居住者の増加が目標値に達したと説明した。",
+            "人口減少や買い物の方法の変化、計画終盤の感染拡大などの影響を挙げ、第3期計画を策定するとした。"
+          ]
+        },
+        {
+          "item_number": 2,
+          "title": "投票立会人の選任と報酬",
+          "themes": [
+            "city-government"
+          ],
+          "question_points": [
+            "投票立会人の選任方法や報酬、市職員を充てることへの考えを尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、投票当日は主に町会の推薦、期日前投票は関係団体の推薦や学生の応募などを通じて立会人を選ぶと説明した。",
+            "報酬は2025年7月の参議院議員選挙から1万700円から1万2400円に改定したとした。",
+            "立会人には市職員の事務を確認する役割があるため、引き続き町会や団体の協力を得て選任するとした。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R070910A_q02",
+      "meeting": "令和7年第3回定例会（第3号）",
+      "date": "2025-09-10",
+      "councilor": "坂本崇",
+      "source_url": "https://www.kensakusystem.jp/hirosaki/cgi-bin3/ResultFrame.exe?Code=jdos47sfsd973gseoq&fileName=R070910A&startPos=30691",
+      "topics": [
+        {
+          "item_number": 1,
+          "title": "弘前城跡の保存と整備",
+          "themes": [
+            "parks-tourism-culture"
+          ],
+          "question_points": [
+            "弘前城跡の整備事業の進捗と次期計画の方針を尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、弘前城情報館を整備し、石垣修理や園内の橋の整備を進め、重要文化財の建造物の修理や防火対策は継続していると説明した。",
+            "幕末期の姿への復元を長期的な目標とし、次期計画で整備内容や期間を見直すとした。"
+          ]
+        },
+        {
+          "item_number": 2,
+          "title": "郷土学習とラーケーション",
+          "themes": [
+            "children-education"
+          ],
+          "question_points": [
+            "保護者と平日に校外で学ぶラーケーションを郷土学習と組み合わせる考えを尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、りんごやねぷたなどを題材にした「ひろさき卍学」との連携を想定し、保護者と体験学習に取り組めるよう運用を検討していると説明した。",
+            "この答弁では、利用日は欠席扱いとする考えを示した。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R070910A_q03",
+      "meeting": "令和7年第3回定例会（第3号）",
+      "date": "2025-09-10",
+      "councilor": "成田大介",
+      "source_url": "https://www.kensakusystem.jp/hirosaki/cgi-bin3/ResultFrame.exe?Code=jdos47sfsd973gseoq&fileName=R070910A&startPos=60057",
+      "topics": [
+        {
+          "item_number": 1,
+          "title": "危険時の登下校と休校",
+          "themes": [
+            "children-education",
+            "disaster-safety"
+          ],
+          "question_points": [
+            "不審者やクマの出没時の通学支援、気象警報や災害時の登下校・休校の判断、地域との連携を尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、学校危機管理の手引で自然災害や事件への対応を共有し、各校で緊急時の役割を決めていると説明した。",
+            "不審者情報は危険度に応じて保護者への緊急メールで伝え、クマの目撃時は地域と見守りを行い、登校時間の調整や学区内のパトロールなどに対応するとした。"
+          ]
+        },
+        {
+          "item_number": 2,
+          "title": "学校外の地域活動と相談窓口",
+          "themes": [
+            "children-education",
+            "community-facilities"
+          ],
+          "question_points": [
+            "子どもの地域活動の状況や支援、トラブルがあった場合の対応を尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、町会行事や公民館の体験講座、スポーツ少年団、PTAによるねぷた運行への参加などを例に挙げた。",
+            "小中学生に関わる相談は教育センターの相談支援チームが電話や対面で受け付け、学校や関係部署と連携して対応するとした。"
+          ]
+        },
+        {
+          "item_number": 3,
+          "title": "交流センターの利用と改修",
+          "themes": [
+            "community-facilities"
+          ],
+          "question_points": [
+            "交流センターの利用状況と、施設の老朽化に伴う改修や今後の運営を尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、9施設の2024年度の利用が延べ21万919人で、前年度より約2.8％増えたと説明した。",
+            "施設の改修を計画的に行っており、冷房の増設も検討しているとした。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R070910A_q04",
+      "meeting": "令和7年第3回定例会（第3号）",
+      "date": "2025-09-10",
+      "councilor": "竹浪敦",
+      "source_url": "https://www.kensakusystem.jp/hirosaki/cgi-bin3/ResultFrame.exe?Code=jdos47sfsd973gseoq&fileName=R070910A&startPos=90070",
+      "topics": [
+        {
+          "item_number": 1,
+          "title": "消防団の団員数と募集",
+          "themes": [
+            "disaster-safety"
+          ],
+          "question_points": [
+            "消防団員数の推移と団員の確保に関する取組を尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、団員数が2016年の1983人から2025年8月1日時点で1575人となり、過去10年間の入団者835人に対して退団者が1226人だったと説明した。",
+            "大学や企業等と連携した活動紹介や募集を行い、2024年4月には定年を65歳から68歳に延長したとした。"
+          ]
+        },
+        {
+          "item_number": 1,
+          "title": "消防団の出動報告",
+          "themes": [
+            "disaster-safety"
+          ],
+          "question_points": [
+            "消防団の出動報告が防災課に提出されるまでの手順を尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、主に分団長が活動時間や内容を手書きで記録し、車両や装備などの記録とともに地区団長が毎月防災課へ提出すると説明した。",
+            "報告事務の手順を見直し、団員の事務負担を減らす方法を検討する必要があるとした。"
+          ]
+        },
+        {
+          "item_number": 2,
+          "title": "学生の移動と路線バス",
+          "themes": [
+            "snow-roads-transit"
+          ],
+          "question_points": [
+            "学生の移動手段となる路線バスへの市の支援と運転手の確保に向けた取組を尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、路線バスに運行費を補助し、公共交通の再編やスマートフォンを使ったひろさきMaaSの実証を行っていると説明した。",
+            "自衛隊青森地方協力本部と協定を結び、退職予定者向けの説明会や運転体験会に協力しており、2025年8月末までに4人が弘南バスに再就職したと聞いているとした。"
+          ]
+        },
+        {
+          "item_number": 3,
+          "title": "健康都市の健診とまちなか拠点",
+          "themes": [
+            "health-medical",
+            "community-facilities"
+          ],
+          "question_points": [
+            "健康都市弘前の考え方と、健診やまちなか拠点の取組を尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は「ひと」「まち」「みらい」の健康を柱とし、食育や運動の機会づくり、弘前大学が開発したQOL健診の普及に取り組むと説明した。",
+            "旧市立病院と旧第一大成小学校の跡地に、健康・医療・福祉や世代間交流の機能を持つ拠点を整備しているとした。"
+          ]
+        },
+        {
+          "item_number": 3,
+          "title": "健康都市の農地と担い手",
+          "themes": [
+            "agriculture"
+          ],
+          "question_points": [
+            "健康都市弘前の施策を農村地域にどう展開するかを尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、農業従事者にQOL健診を活用した健康づくりの取組を行い、後継者がいない園地の継承や管理されていない園地への対策も進めていると説明した。",
+            "農業などの地域産業を支える人材の育成を施策に位置づけているとした。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R070910A_q05",
+      "meeting": "令和7年第3回定例会（第3号）",
+      "date": "2025-09-10",
+      "councilor": "木村隆洋",
+      "source_url": "https://www.kensakusystem.jp/hirosaki/cgi-bin3/ResultFrame.exe?Code=jdos47sfsd973gseoq&fileName=R070910A&startPos=127539",
+      "topics": [
+        {
+          "item_number": 1,
+          "title": "サッカー合宿の受け入れ",
+          "themes": [
+            "community-facilities"
+          ],
+          "question_points": [
+            "Ｊリーグチームの合宿の誘致状況と受け入れ環境を尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、県の視察に同行して岩木山総合公園と弘前市運動公園を案内し、新潟県のチームとも意見交換したと説明した。",
+            "チームから芝生の管理やトレーニング設備に関する意見があり、受け入れに向けて整備を検討するとした。"
+          ]
+        },
+        {
+          "item_number": 2,
+          "title": "ごみの排出量と次の計画",
+          "themes": [
+            "waste-environment-animals"
+          ],
+          "question_points": [
+            "ごみ減量の進捗と次期一般廃棄物処理基本計画の策定を尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、1人1日当たりのごみ排出量が2013年度の1310グラムから2024年度速報値の1020グラムになり、2025年度の目標は950グラムだと説明した。",
+            "次期計画は審議会の答申とパブリックコメントを経て、2026年3月の策定を目指すとした。"
+          ]
+        },
+        {
+          "item_number": 3,
+          "title": "市の補助金と助成金",
+          "themes": [
+            "city-government"
+          ],
+          "question_points": [
+            "2024年度決算における市の補助金・助成金の交付状況と手続を尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、水道事業会計など企業会計に対するものを除き、2024年度は241事業に約22億8000万円を交付したと説明した。",
+            "対象者や対象経費、補助率などは各交付要綱に定め、市の事務手順はマニュアルで共通化しているとした。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R070911A_q01",
+      "meeting": "令和7年第3回定例会（第4号）",
+      "date": "2025-09-11",
+      "councilor": "三浦行",
+      "source_url": "https://www.kensakusystem.jp/hirosaki/cgi-bin3/ResultFrame.exe?Code=jdos47sfsd973gseoq&fileName=R070911A&startPos=3728",
+      "topics": [
+        {
+          "item_number": 1,
+          "title": "外国人住民の日本語教室と生活情報",
+          "themes": [
+            "rights-peace"
+          ],
+          "question_points": [
+            "多文化共生についての市の考えと、外国人住民が暮らすための取組を尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、総合計画などに多文化共生と生活環境の整備を位置づけ、県の関係機関と共同で交流型日本語教室を2024年度に6回開催し、40人が参加したと説明した。",
+            "市のウェブサイトに外国人住民向けの生活情報や相談窓口を掲載しているとした。"
+          ]
+        },
+        {
+          "item_number": 1,
+          "title": "中学生の海外交流",
+          "themes": [
+            "children-education",
+            "rights-peace"
+          ],
+          "question_points": [
+            "多文化共生に関する市の国際交流の取組を尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、中学生国際交流学習事業で、2025年7月に市内の中学生10人がシンガポールを訪れ、現地の大学生などと交流したと説明した。"
+          ]
+        },
+        {
+          "item_number": 2,
+          "title": "小学校の防衛白書の扱い",
+          "themes": [
+            "children-education"
+          ],
+          "question_points": [
+            "子ども向けの防衛白書が市内の小学校に配られた経緯と、学校での扱いを尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、防衛省が冊子を直接配布し、県教育委員会からの依頼を受けて市教育委員会が2025年5月に小学校長へ周知したと説明した。",
+            "確認した数校では、各校に届いた1冊を教職員が回覧し、他の文書とともに保管していたとした。"
+          ]
+        },
+        {
+          "item_number": 3,
+          "title": "中小企業の経営と賃上げ支援",
+          "themes": [
+            "other"
+          ],
+          "question_points": [
+            "市内の中小企業の経営状況と、賃上げや設備投資への支援を尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、民間調査による市内事業者の休廃業・解散が2023年の58件から2024年の74件に増え、飲食業の資金繰り相談が増えたとの報告もあると説明した。",
+            "賃上げに取り組む中小企業などを対象とする市独自の支援について、補正予算を追加提出するとした。"
+          ]
+        }
+      ]
+    }
+  ]
+}

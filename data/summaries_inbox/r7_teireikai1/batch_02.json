@@ -1,0 +1,320 @@
+{
+  "summary_notice": "この文章は、公式の会議録をもとにAIが短く整理した参考情報です。最初の質問と、それに対する市の最初の答弁までを扱っており、正確な内容は弘前市議会の公式会議録でご確認ください。",
+  "source_index_url": "https://www.kensakusystem.jp/hirosaki/cgi-bin3/See.exe?Code=jdos47sfsd973gseoq",
+  "questions": [
+    {
+      "id": "R070306A_q01",
+      "meeting": "令和7年第1回定例会（第3号）",
+      "date": "2025-03-06",
+      "councilor": "石岡千鶴子",
+      "source_url": "https://www.kensakusystem.jp/hirosaki/cgi-bin3/ResultFrame.exe?Code=jdos47sfsd973gseoq&fileName=R070306A&startPos=3734",
+      "topics": [
+        {
+          "item_number": 1,
+          "title": "豪雪時の警戒と緊急対応",
+          "themes": [
+            "disaster-safety"
+          ],
+          "question_points": [
+            "豪雪警戒本部から豪雪対策本部に切り替える基準と、移行後の具体的な対応を尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、積雪深による警戒・緊急体制への移行基準が市街地で90・120センチメートル、賀田・五所で100・130センチメートル、裾野・東目屋で120・140センチメートルだと説明した。",
+            "2024年12月26日に警戒本部を設け、裾野地区で基準を超えた2025年1月3日に対策本部へ移行し、道路の拡幅や通学路の確保、除雪が難しい人の支援を各部局で分担したとした。"
+          ]
+        },
+        {
+          "item_number": 2,
+          "title": "白神山地のエコパーク構想",
+          "themes": [
+            "parks-tourism-culture"
+          ],
+          "question_points": [
+            "白神山地周辺のユネスコエコパーク登録に向けた広域連携と、市民への周知についての市の考えを尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、自然保全と利用を両立するため、環白神エコツーリズム推進協議会で保護や利用の区域分けなどを協議してきたと説明した。",
+            "青森・秋田両県や環境省などと既存の登録事例を調べ、登録の効果を共有して協議するとした。"
+          ]
+        },
+        {
+          "item_number": 3,
+          "title": "さくらまつりのぼんぼり",
+          "themes": [
+            "parks-tourism-culture"
+          ],
+          "question_points": [
+            "弘前さくらまつりにぼんぼりを再び設置する考えを尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、2019年度まで約670基を設置していたが、まつりが中止となった2020年度から設置せず、弘前観光コンベンション協会が2022年3月に事業の廃止を発表したと説明した。",
+            "2026年度以降の演出を検討する中で、史跡や桜の保全も踏まえて主催4団体で協議するとした。"
+          ]
+        },
+        {
+          "item_number": 3,
+          "title": "ねぷたコンテストの審査方法",
+          "themes": [
+            "parks-tourism-culture"
+          ],
+          "question_points": [
+            "弘前ねぷたまつりコンテストの審査基準や方法の見直しを尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、弘前観光コンベンション協会が審査員の意見と参加団体のアンケートを基に、基準や審査方法、賞の種類や数を検討していると説明した。",
+            "協会が案をまとめた後、市も参加するまつり運営委員会で議論するとした。"
+          ]
+        },
+        {
+          "item_number": 3,
+          "title": "弘前公園の倒木と撤去作業",
+          "themes": [
+            "parks-tourism-culture"
+          ],
+          "question_points": [
+            "豪雪による弘前公園の樹木被害と復旧作業を尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、松53本、桜3本、エゾエノキ1本の計57本で倒木や幹折れを確認し、2025年のさくらまつり前までに撤去を終える予定だと説明した。",
+            "搬出後は材木やウッドチップとして売却する方法や、木炭に加工して園内の土壌改良に使う方法を検討するとした。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R070306A_q02",
+      "meeting": "令和7年第1回定例会（第3号）",
+      "date": "2025-03-06",
+      "councilor": "野村太郎",
+      "source_url": "https://www.kensakusystem.jp/hirosaki/cgi-bin3/ResultFrame.exe?Code=jdos47sfsd973gseoq&fileName=R070306A&startPos=38308",
+      "topics": [
+        {
+          "item_number": 1,
+          "title": "弘南線の修繕と経営計画",
+          "themes": [
+            "snow-roads-transit"
+          ],
+          "question_points": [
+            "大鰐線の休止後に弘南線に経営を集中する弘南鉄道の計画と、市の支援を尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、弘南鉄道が修繕計画や収支見込みを見直し、沿線自治体で2025年度と2026年度の大規模修繕などへの補助拡充に合意したと説明した。",
+            "県にも財政支援を要望し、会社の中長期計画の進捗を沿線自治体と確認するとした。"
+          ]
+        },
+        {
+          "item_number": 1,
+          "title": "大鰐線休止後の交通の検討日程",
+          "themes": [
+            "snow-roads-transit"
+          ],
+          "question_points": [
+            "大鰐線の運行休止後の移動手段と、代替交通案を公表する見通しを尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、弘南鉄道が2028年3月31日の運行をもって大鰐線を休止することを決め、県が事務局を担うよう要望したと説明した。",
+            "2025年度に大枠、2026年度に具体案を公表し、2027年度に県や弘前市・大鰐町の地域公共交通計画の改正を見込むとした。"
+          ]
+        },
+        {
+          "item_number": 2,
+          "title": "なかよし会の利用料と会費",
+          "themes": [
+            "children-education"
+          ],
+          "question_points": [
+            "放課後児童クラブ「なかよし会」で保護者が負担する費用を尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、市内15施設の16クラブで利用料は無料とし、活動中のけがなどに備える保険料は別途保護者が負担すると説明した。",
+            "おやつ、教材、行事などには保護者会が決めた会費を充て、月額1000～2000円を徴収するとした。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R070306A_q03",
+      "meeting": "令和7年第1回定例会（第3号）",
+      "date": "2025-03-06",
+      "councilor": "竹内博之",
+      "source_url": "https://www.kensakusystem.jp/hirosaki/cgi-bin3/ResultFrame.exe?Code=jdos47sfsd973gseoq&fileName=R070306A&startPos=69264",
+      "topics": [
+        {
+          "item_number": 1,
+          "title": "市の財政調整基金と予算",
+          "themes": [
+            "city-government"
+          ],
+          "question_points": [
+            "基金積立金が縮小するなかでの基金管理や財源確保の方針を尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、2025年度一般会計予算案で既存の基金を活用し、大規模な建設事業には交付税措置のある地方債を使うと説明した。",
+            "災害時にも行政サービスを続けられるよう、財政調整基金の残高の確保と新たな財源の検討を進めるとした。"
+          ]
+        },
+        {
+          "item_number": 1,
+          "title": "公共施設の維持と機能の集約",
+          "themes": [
+            "community-facilities",
+            "city-government"
+          ],
+          "question_points": [
+            "老朽化した公共施設の集約や維持費を抑える方針を尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、老朽化した公共施設を財源を確保しながら計画的に更新し、石川小・中学校等複合施設整備事業では、既存施設の活用や機能の集約を行っていると説明した。"
+          ]
+        },
+        {
+          "item_number": 1,
+          "title": "旧市立病院跡地の整備と財源",
+          "themes": [
+            "health-medical",
+            "city-government"
+          ],
+          "question_points": [
+            "旧市立病院跡地の活用に伴う財政負担と、償還や民間活用を含む費用の考え方を尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、健康づくりのまちなか拠点の整備では既存施設を活用し、機能を集約しながら財源を確保して事業を進めていると説明した。"
+          ]
+        },
+        {
+          "item_number": 2,
+          "title": "除雪車両と運転員の確保",
+          "themes": [
+            "snow-roads-transit"
+          ],
+          "question_points": [
+            "市と委託業者が保有する除雪車両、運転員の年齢構成と担い手確保の取組を尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、2024年度の道路除排雪に市有37台、委託業者保有761台の計798台を使用していると説明した。",
+            "2023年度の調査では運転員454人で、10代1人、20代41人、30代87人、40代132人、50代140人、60代以上53人とし、資格取得の補助や講習会を行うとした。"
+          ]
+        },
+        {
+          "item_number": 2,
+          "title": "町会の雪置き場と空き地の活用",
+          "themes": [
+            "snow-roads-transit",
+            "community-facilities"
+          ],
+          "question_points": [
+            "大雪時の町会や地区単位の臨時雪置き場の確保を尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、近隣の公園を開放し、空き地を町会に無償で貸した所有者に固定資産税と都市計画税の一部を減免する制度があると説明した。",
+            "企業が所有地を無償提供した例もあり、企業や町会から情報を集めるとした。"
+          ]
+        },
+        {
+          "item_number": 3,
+          "title": "菊池俊輔の展示と記念碑",
+          "themes": [
+            "parks-tourism-culture"
+          ],
+          "question_points": [
+            "菊池俊輔氏など弘前にゆかりのある音楽家の紹介、記念碑設置や資金調達への支援を尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、弘前市まちづくり1％システムを活用した菊池俊輔展が2023年に開かれ、弘前観光コンベンション協会が寄贈を受けた遺品71点による常設展示を同年12月から観光館で行っていると説明した。",
+            "記念碑を行政が主導するかは民間団体の活動などを見て判断し、観光館では協会と展示替えを続けるとした。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R070306A_q04",
+      "meeting": "令和7年第1回定例会（第3号）",
+      "date": "2025-03-06",
+      "councilor": "松橋武史",
+      "source_url": "https://www.kensakusystem.jp/hirosaki/cgi-bin3/ResultFrame.exe?Code=jdos47sfsd973gseoq&fileName=R070306A&startPos=107069",
+      "topics": [
+        {
+          "item_number": 1,
+          "title": "土手町の空き店舗とまちの計画",
+          "themes": [
+            "community-facilities",
+            "city-government"
+          ],
+          "question_points": [
+            "土手町の見直しについて市長が述べた意図と、中心市街地の具体的な計画を尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、2024年12月に弘前商工会議所と土手町などの今後について意見を交わし、第3期中心市街地活性化基本計画の策定を進めていると説明した。",
+            "空き店舗や公共空間の活用を検討し、創業を希望する人や学生を含む幅広い世代・分野から意見を聞くとした。"
+          ]
+        },
+        {
+          "item_number": 2,
+          "title": "あおもり国スポの競技と準備",
+          "themes": [
+            "community-facilities"
+          ],
+          "question_points": [
+            "国スポの大会概要、弘前で行う競技、準備体制や地域経済への効果を尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、2026年10月10～20日が本大会の会期で、弘前市内では体操、弓道、空手道、ソフトボールなど計9競技を開催すると説明した。",
+            "市の実行委員会と実施本部が連携し、会場整備や運営人員、医療救護などの準備を進めているとした。"
+          ]
+        },
+        {
+          "item_number": 3,
+          "title": "大鰐線に代わるバスと乗合車",
+          "themes": [
+            "snow-roads-transit"
+          ],
+          "question_points": [
+            "大鰐線の休止後に代わる交通の候補と、公表までの進め方を尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、既存のバス路線の経路変更や、バスと乗合タクシーを組み合わせる案を想定していると説明した。",
+            "県や沿線市町などと検討し、2025年度に大枠、2026年度までに具体案を公表する方針を示した。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R070306A_q05",
+      "meeting": "令和7年第1回定例会（第3号）",
+      "date": "2025-03-06",
+      "councilor": "坂本崇",
+      "source_url": "https://www.kensakusystem.jp/hirosaki/cgi-bin3/ResultFrame.exe?Code=jdos47sfsd973gseoq&fileName=R070306A&startPos=141008",
+      "topics": [
+        {
+          "item_number": 1,
+          "title": "未就園児が使える通園制度",
+          "themes": [
+            "children-education"
+          ],
+          "question_points": [
+            "こども誰でも通園制度の利用条件と弘前市での開始時期を尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、保育所などに通っていない生後6か月から満3歳未満の子が、保護者の就労などを問わず、月の上限内で時間単位で利用できると説明した。",
+            "国の2026年度の本格実施に先立ち、弘前市では2025年度から実施するとした。"
+          ]
+        },
+        {
+          "item_number": 2,
+          "title": "宿泊税の税額と導入日程",
+          "themes": [
+            "parks-tourism-culture",
+            "city-government"
+          ],
+          "question_points": [
+            "宿泊税の制度内容と条例案から導入までの日程を尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、宿泊税を1人1泊200円とし、小中学校などの教育活動は免除し、観光資源の整備や情報発信などに使う案を示した。",
+            "条例案が可決されれば総務省と新税について協議し、手続が順調に進めば2025年12月1日に開始する見込みだと説明した。"
+          ]
+        }
+      ]
+    }
+  ]
+}

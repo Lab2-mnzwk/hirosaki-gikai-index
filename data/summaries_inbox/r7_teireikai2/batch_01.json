@@ -1,0 +1,249 @@
+{
+  "summary_notice": "この文章は、公式の会議録をもとにAIが短く整理した参考情報です。最初の質問と、それに対する市の最初の答弁までを扱っており、正確な内容は弘前市議会の公式会議録でご確認ください。",
+  "source_index_url": "https://www.kensakusystem.jp/hirosaki/cgi-bin3/See.exe?Code=jdos47sfsd973gseoq",
+  "questions": [
+    {
+      "id": "R070617A_q01",
+      "meeting": "令和7年第2回定例会（第2号）",
+      "date": "2025-06-17",
+      "councilor": "志村洋子",
+      "source_url": "https://www.kensakusystem.jp/hirosaki/cgi-bin3/ResultFrame.exe?Code=jdos47sfsd973gseoq&fileName=R070617A&startPos=3627",
+      "topics": [
+        {
+          "item_number": 1,
+          "title": "大雪時の除排雪と作業情報",
+          "themes": [
+            "snow-roads-transit"
+          ],
+          "question_points": [
+            "大雪時の除排雪の要望や苦情と市の対応、作業情報の伝え方、国や県との連携を尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、2024年から2025年の冬の要望・苦情が6640件で、2012年度の5165件を上回り、雪の搬出や道路の幅を確保する作業を順次行ったと説明した。",
+            "国道の排雪に合わせて市道の雪を搬出し、県とも連携作業を協議しているとした。",
+            "除雪の開始時刻や担当区域を見直し、県とデータを共有して路線ごとの作業情報や排雪時期を知らせる仕組みを検討するとした。"
+          ]
+        },
+        {
+          "item_number": 2,
+          "title": "学校に行きづらい子の支援",
+          "themes": [
+            "children-education"
+          ],
+          "question_points": [
+            "不登校や登校しづらさのある児童生徒への支援を尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、学校が家庭訪問や登校時間の調整、別室での学習などを行い、全中学校区に心の教室相談員を1人ずつ配置していると説明した。",
+            "教育センターの相談支援チームや、総合学習センターのフレンドシップルームで相談や学習、体験活動を支援しているとした。"
+          ]
+        },
+        {
+          "item_number": 3,
+          "title": "小さく生まれた子の記録冊子",
+          "themes": [
+            "children-education"
+          ],
+          "question_points": [
+            "あおもりけんリトルベビーハンドブックの周知と配布方法を尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、県が母子健康手帳を補う冊子を作成し、対象となる家族に県内の分娩取扱医療機関などで配布していると説明した。",
+            "医療機関で未受領の人や県外からの転入者で希望する人に、弘前市こども家庭センターでも配布しているとした。"
+          ]
+        },
+        {
+          "item_number": 3,
+          "title": "母親一人での産後ケア利用",
+          "themes": [
+            "children-education",
+            "health-medical"
+          ],
+          "question_points": [
+            "宿泊・通所・訪問の産後ケアを母親一人で利用できるかを尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、市に住民票がある出産後1年以内の親子での利用を想定しているが、子どもの入院など特別な事情があれば母親一人でも利用できると説明した。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R070617A_q02",
+      "meeting": "令和7年第2回定例会（第2号）",
+      "date": "2025-06-17",
+      "councilor": "石岡千鶴子",
+      "source_url": "https://www.kensakusystem.jp/hirosaki/cgi-bin3/ResultFrame.exe?Code=jdos47sfsd973gseoq&fileName=R070617A&startPos=34544",
+      "topics": [
+        {
+          "item_number": 1,
+          "title": "白神山地のエコパーク登録",
+          "themes": [
+            "parks-tourism-culture"
+          ],
+          "question_points": [
+            "白神山地のユネスコエコパーク登録に向けた取組と万博での発信を尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、2025年6月の大阪・関西万博で、関係自治体と白神山地や弘前の産業・観光を紹介したと説明した。",
+            "環白神エコツーリズム推進協議会で登録について提案し、青森・秋田両県や関係自治体と登録条件や効果を協議するとした。"
+          ]
+        },
+        {
+          "item_number": 2,
+          "title": "狭い道路の拡幅と敷地の後退",
+          "themes": [
+            "snow-roads-transit"
+          ],
+          "question_points": [
+            "狭い道路の拡幅に必要な測量や登記、工事などへの支援の検討と盛岡市の視察結果を尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、幅1.8メートル以上4メートル未満の対象道路沿いでは、建築時に原則として道路の中心から2メートルの位置まで敷地境界を後退させる必要があると説明した。",
+            "盛岡市の事例を参考に、測量・登記や舗装の費用への国庫補助の活用、後退用地の管理方法を調査し、路線全体を拡幅するための沿線住民との合意形成を検討するとした。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R070617A_q03",
+      "meeting": "令和7年第2回定例会（第2号）",
+      "date": "2025-06-17",
+      "councilor": "松橋武史",
+      "source_url": "https://www.kensakusystem.jp/hirosaki/cgi-bin3/ResultFrame.exe?Code=jdos47sfsd973gseoq&fileName=R070617A&startPos=53600",
+      "topics": [
+        {
+          "item_number": 1,
+          "title": "弘前りんごのブランドづくり",
+          "themes": [
+            "agriculture"
+          ],
+          "question_points": [
+            "高価格帯のりんごのブランド化と弘前産りんごの販売や発信の取組を尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、北海道七飯町が果実の大きさや甘さなどで選別する「ななみつき」を事例に挙げた。",
+            "弘前産のりんごや加工品の発信に取り組み、PRキャラバンや台湾での販売促進を続けるとした。"
+          ]
+        },
+        {
+          "item_number": 2,
+          "title": "ねぷたの骨組みや太鼓の譲渡",
+          "themes": [
+            "parks-tourism-culture"
+          ],
+          "question_points": [
+            "ねぷたの骨組みや太鼓を譲りたい人と必要な団体をつなぐ仕組みの設置を尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、弘前ねぷた参加団体協議会が売買情報をウェブサイトで公開していると説明した。",
+            "協議会や主催団体、弘前ねぷた保存会と連携し、無償譲渡の情報や用具の写真も載せ、情報を発信するとした。"
+          ]
+        },
+        {
+          "item_number": 3,
+          "title": "交通事故と歩行者・自転車の安全",
+          "themes": [
+            "snow-roads-transit",
+            "disaster-safety"
+          ],
+          "question_points": [
+            "交通安全の取組、事故の発生状況、自転車を取り巻く制度の変化への対応を尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、弘前警察署管内の人身事故件数が2015年639件、2023年378件、2024年331件で、死者数はそれぞれ2人、3人、10人だったと説明した。",
+            "信号のない横断歩道での歩行者優先を周知し、2025年2月からは中学生の自転車用ヘルメットの購入を助成しているとした。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R070617A_q04",
+      "meeting": "令和7年第2回定例会（第2号）",
+      "date": "2025-06-17",
+      "councilor": "竹内博之",
+      "source_url": "https://www.kensakusystem.jp/hirosaki/cgi-bin3/ResultFrame.exe?Code=jdos47sfsd973gseoq&fileName=R070617A&startPos=79116",
+      "topics": [
+        {
+          "item_number": 1,
+          "title": "市職員の異動希望と対話",
+          "themes": [
+            "city-government"
+          ],
+          "question_points": [
+            "市職員の意識調査、希望部署への異動制度の利用状況、育成のための個別面談を尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、希望する部署を申請できる庁内フリーエージェント制度について、2024年度までに申請35件のうち15件を承認したと説明した。",
+            "所属長との定期面談や先輩職員による新人の指導を行っており、人財育成基本方針の改正に向けて職員の満足度などを調べる考えを示した。"
+          ]
+        },
+        {
+          "item_number": 2,
+          "title": "学校給食センターの更新と冷房",
+          "themes": [
+            "children-education"
+          ],
+          "question_points": [
+            "東部・西部給食センターの将来の運営体制と、東部の移動式空調機の導入・検証を尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、西部だけで全ての給食を提供できるのは、約7000食の小学校向け提供数が西部の調理能力である4500食を下回る2034年度以降と見込む一方、東部は2030年4月に法定耐用年数を超えると説明した。",
+            "2025年度に東部へ移動式空調機を導入し、空調の状況も踏まえて単独または複数のセンターでの運営方式を検討するとした。"
+          ]
+        },
+        {
+          "item_number": 3,
+          "title": "国への整備要望と同行者の検討",
+          "themes": [
+            "city-government"
+          ],
+          "question_points": [
+            "河川や道路整備の国への要望にりんご娘の同行を検討した経緯、費用負担や手続に関する市の考えを尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、2025年5月の岩木川上中流改修期成同盟会の総会で、事務局が秋の国への要望活動にりんご娘の同行を検討していると説明したとした。",
+            "要望活動の進め方は同盟会の会員間で協議し、合意を得て準備すると説明した。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R070617A_q05",
+      "meeting": "令和7年第2回定例会（第2号）",
+      "date": "2025-06-17",
+      "councilor": "工藤賢生",
+      "source_url": "https://www.kensakusystem.jp/hirosaki/cgi-bin3/ResultFrame.exe?Code=jdos47sfsd973gseoq&fileName=R070617A&startPos=115608",
+      "topics": [
+        {
+          "item_number": 1,
+          "title": "私有林の手入れと市への委託",
+          "themes": [
+            "agriculture"
+          ],
+          "question_points": [
+            "私有林を含む森林の再生と管理を進める市の方針を尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、森林環境譲与税を活用して私有林所有者の意向を調べ、管理の委託希望があった約1400ヘクタールを現地調査し、2025年度から作業を実施できる箇所の管理を行っていると説明した。",
+            "航空測量で得た樹種や樹高などのデータを管理に活用するとした。"
+          ]
+        },
+        {
+          "item_number": 1,
+          "title": "農道と農業用水路の修繕",
+          "themes": [
+            "agriculture"
+          ],
+          "question_points": [
+            "老朽化した農道や用水路などの維持・整備の方法を尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、地域から相談を受けて現地を調査し、広い農地で利用する基幹施設には国の補助、小規模な施設には市の補助の活用を案内していると説明した。",
+            "国の農村集落基盤再編・整備事業の採択に向け、2025年度に弘前市農村振興基本計画を策定する作業を進めているとした。"
+          ]
+        }
+      ]
+    }
+  ]
+}

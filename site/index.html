@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ひろさき議会索引｜弘前市議会の一般質問をテーマで探す（非公式）</title>
+  <meta name="description" content="弘前市議会の本会議で行われた一般質問と市の最初の答弁の要点を、暮らしのテーマやキーワードから探せる非公式サイト。正確な内容は公式会議録で確認できます。">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ひろさき議会索引">
+  <meta property="og:url" content="https://lab2-mnzwk.github.io/hirosaki-gikai-index/">
+  <meta property="og:title" content="ひろさき議会索引｜弘前市議会の一般質問をテーマで探す（非公式）">
+  <meta property="og:description" content="弘前市議会の一般質問と市の答弁の要点を、暮らしのテーマやキーワードから探せる非公式サイトです。">
+  <meta name="twitter:card" content="summary">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <div class="brand">
+        <p class="brand-kicker">弘前市議会の一般質問を探せる非公式サイト</p>
+        <h1 class="brand-title"><a href="index.html" class="brand-title-link">ひろさき議会索引</a></h1>
+        <p class="brand-lead">
+          弘前市議会の本会議で行われた一般質問と、市の最初の答弁の要点を、暮らしのテーマやキーワードから探せます。要点はAIで作った参考情報です。正確な内容は、各カードから公式会議録でご確認ください。
+        </p>
+      </div>
+      <nav class="main-nav" aria-label="サイト内メニュー">
+        <button type="button" class="nav-tab is-active" data-tab="topics" aria-pressed="true">
+          質問と答弁を探す
+        </button>
+        <button type="button" class="nav-tab" data-tab="councilors" aria-pressed="false">
+          議員から探す
+        </button>
+        <a href="about.html" class="nav-link-about">このサイトについて</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <aside class="scope-banner" aria-label="収録範囲と更新日">
+      <span id="scope-banner-text">収録範囲を読み込み中…</span>
+    </aside>
+
+    <!-- View 1: Topics & Search -->
+    <section id="view-topics" class="view-section">
+      <div class="search-panel">
+        <label for="search-input" class="search-label">キーワードで探す（スペース区切りで複数語検索）</label>
+        <div class="search-row">
+          <input
+            id="search-input"
+            type="search"
+            class="search-input"
+            placeholder="例：除雪、りんご、クマ、産後ケア、バス"
+            autocomplete="off"
+          >
+          <button type="button" id="clear-filters" class="btn-secondary" hidden>
+            条件をクリア
+          </button>
+        </div>
+      </div>
+
+      <div class="theme-panel">
+        <div class="panel-header">
+          <h2 class="section-heading">暮らしのテーマから探す</h2>
+          <p class="panel-hint">テーマを選ぶと、そのテーマの質問と答弁に絞り込みます</p>
+        </div>
+        <div id="theme-chips" class="theme-chips" role="group" aria-label="暮らしのテーマ"></div>
+      </div>
+
+      <div id="session-filter-panel" class="theme-panel" hidden>
+        <div class="panel-header">
+          <h2 class="section-heading">定例会で絞り込む</h2>
+        </div>
+        <div id="session-chips" class="theme-chips" role="group" aria-label="定例会"></div>
+      </div>
+
+      <div id="active-filter-bar" class="active-filter-bar" hidden></div>
+
+      <div class="results-toolbar">
+        <p id="results-count" class="results-count" aria-live="polite"></p>
+        <div class="segmented-control" role="group" aria-label="並び順">
+          <button type="button" class="seg-btn is-active" data-date-sort="desc" aria-pressed="true">
+            新しい順
+          </button>
+          <button type="button" class="seg-btn" data-date-sort="asc" aria-pressed="false">
+            古い順
+          </button>
+        </div>
+      </div>
+
+      <div id="topics-list" class="topics-list"></div>
+
+      <div id="pagination-wrap" class="pagination-wrap" hidden>
+        <button type="button" id="load-more-btn" class="btn-load-more"></button>
+      </div>
+    </section>
+
+    <!-- View 2: Councilors Directory -->
+    <section id="view-councilors" class="view-section" hidden>
+      <div class="directory-header">
+        <div>
+          <h2 id="councilors-heading" class="section-heading">現職議員</h2>
+          <p id="councilors-subtext" class="panel-hint">
+            弘前市議会の公式名簿をもとにした一覧です。並び順に意味はありません。
+          </p>
+        </div>
+        <div class="segmented-control" role="group" aria-label="並び順の切替">
+          <button type="button" class="seg-btn is-active" data-sort="kana" aria-pressed="true">
+            五十音順
+          </button>
+          <button type="button" class="seg-btn" data-sort="faction" aria-pressed="false">
+            会派別
+          </button>
+        </div>
+      </div>
+
+      <div id="councilors-container" class="councilors-container"></div>
+
+      <details id="former-councilors-section" class="former-section" hidden>
+        <summary id="former-councilors-summary" class="former-summary">
+          収録期間中に在任していた方（前議員）
+        </summary>
+        <p class="panel-hint former-note">
+          収録範囲の本会議で一般質問を行っていた前議員です。当時の発言は「質問と答弁を探す」からも閲覧できます。
+        </p>
+        <div id="former-councilors-container" class="councilors-grid"></div>
+      </details>
+    </section>
+  </main>
+
+  <button type="button" id="back-to-top" class="back-to-top" aria-label="ページ上部へ戻る" hidden>
+    ↑ 上部へ
+  </button>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p id="site-footer-notice" class="footer-notice">
+        このサイトは、弘前市・弘前市議会の公式サイトではありません。
+      </p>
+      <ul class="footer-links">
+        <li><a href="about.html">このサイトについて</a></li>
+        <li><a href="about.html#report">誤りのご連絡</a></li>
+        <li>
+          <a href="https://www.city.hirosaki.aomori.jp/gikai/" target="_blank" rel="noopener noreferrer">
+            弘前市議会 公式ホームページ ↗
+          </a>
+        </li>
+        <li>
+          <a id="footer-minutes-link" href="https://www.kensakusystem.jp/hirosaki/index.html" target="_blank" rel="noopener noreferrer">
+            弘前市議会 会議録検索システム ↗
+          </a>
+        </li>
+        <li>
+          <a href="https://www.kensakusystem.jp/hirosaki-vod/index.html" target="_blank" rel="noopener noreferrer">
+            弘前市議会 インターネット録画中継 ↗
+          </a>
+        </li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

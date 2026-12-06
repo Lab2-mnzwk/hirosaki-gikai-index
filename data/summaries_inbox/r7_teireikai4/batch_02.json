@@ -1,0 +1,285 @@
+{
+  "summary_notice": "この文章は、公式の会議録をもとにAIが短く整理した参考情報です。最初の質問と、それに対する市の最初の答弁までを扱っており、正確な内容は弘前市議会の公式会議録でご確認ください。",
+  "source_index_url": "https://www.kensakusystem.jp/hirosaki/cgi-bin3/See.exe?Code=jdos47sfsd973gseoq",
+  "questions": [
+    {
+      "id": "R071210A_q01",
+      "meeting": "令和7年第4回定例会（第3号）",
+      "date": "2025-12-10",
+      "councilor": "三浦行",
+      "source_url": "https://www.kensakusystem.jp/hirosaki/cgi-bin3/ResultFrame.exe?Code=jdos47sfsd973gseoq&fileName=R071210A&startPos=3678",
+      "topics": [
+        {
+          "item_number": 1,
+          "title": "地域の病院の経営と支援",
+          "themes": [
+            "health-medical"
+          ],
+          "question_points": [
+            "市内の病院で赤字が生じる要因と、市独自の補助を設ける考えを尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、個別の病院の経営状況は把握していないと説明した。県の2024年度決算の公表では自治体病院21か所中19か所が赤字で、人件費や委託料などが増えているとした。",
+            "市は、診療報酬の見直しによる対応が必要とし、医療関係者と情報を共有しながら国や県に要望すると説明した。"
+          ]
+        },
+        {
+          "item_number": 2,
+          "title": "冬の除雪時刻と通報方法",
+          "themes": [
+            "snow-roads-transit"
+          ],
+          "question_points": [
+            "前の冬の大雪を踏まえ、新たに行う除排雪の対応と従来から広げる取組を尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、明け方の大雪が予想されるとき、可能な地域で出動時刻を通常の午前1時より遅らせる試行を行うと説明した。小友地区の生活道路約2.6キロメートルは町会が作業し、市が機械経費などを支援するとした。",
+            "市は、LINEの道路通報を冬も受け付け、見通しの悪い交差点を市の除雪隊が早めに作業すると説明した。ひろさき便利まっぷに路線別の除雪、道路の幅を広げる作業、排雪の情報を掲載するとした。"
+          ]
+        },
+        {
+          "item_number": 3,
+          "title": "賃上げ奨励金の交付と補欠",
+          "themes": [
+            "other"
+          ],
+          "question_points": [
+            "賃上げ奨励金の申込み・交付状況と、補欠の事業者にも支援するための追加予算の考えを尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、2025年11月4日の受付開始から3日後に申込みが予算額に達し、審査を通過した事業者に11月28日から順次交付していると説明した。辞退などで空きが出れば補欠を繰り上げ、国の交付金の動きを踏まえ追加の支援を検討するとした。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R071210A_q02",
+      "meeting": "令和7年第4回定例会（第3号）",
+      "date": "2025-12-10",
+      "councilor": "樋川篤子",
+      "source_url": "https://www.kensakusystem.jp/hirosaki/cgi-bin3/ResultFrame.exe?Code=jdos47sfsd973gseoq&fileName=R071210A&startPos=25282",
+      "topics": [
+        {
+          "item_number": 1,
+          "title": "子ども議会と市への提案",
+          "themes": [
+            "children-education",
+            "city-government"
+          ],
+          "question_points": [
+            "子どもの声を市政に生かす弘前子ども議会の目的を尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、子どもが学校や地域について意見を述べ、地域のことを一緒に考える場として開いていると説明した。2023年度から一般質問方式とし、2024年度から市の担当課が直接答弁する形にしたとした。"
+          ]
+        },
+        {
+          "item_number": 1,
+          "title": "総合学習で学ぶ弘前",
+          "themes": [
+            "children-education"
+          ],
+          "question_points": [
+            "総合的な学習の時間の目的と、郷土を題材にした授業の方針を尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、小学3年から中学3年までの総合学習で、弘前の地域学習を「ひろさき卍学」として行っていると説明した。郷土の冊子や史跡、端末などを使い、学ぶ内容は各校が地域の実情に合わせて決めるとした。"
+          ]
+        },
+        {
+          "item_number": 1,
+          "title": "PTAと地域の学校参加",
+          "themes": [
+            "children-education",
+            "community-facilities"
+          ],
+          "question_points": [
+            "PTAが担う役割と、保護者・地域・学校が協力する仕組みを尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、PTAが学校行事や登下校の見守りなどを担っており、任意団体として各校で活動の形を話し合っていると説明した。全市立小中学校に地域住民などが学校運営に関わる仕組みを導入し、コーディネーターが学校と地域の人をつなぐとした。"
+          ]
+        },
+        {
+          "item_number": 2,
+          "title": "あおもり国スポ・障スポの準備",
+          "themes": [
+            "community-facilities",
+            "parks-tourism-culture"
+          ],
+          "question_points": [
+            "国スポの開催目的、市の実行委員会の費用と活動、大会後に生かす取組を尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、準備・実行委員会の活動費が2022年度141万1,436円、2023年度426万1,593円、2024年度2,181万8,860円の計2,749万1,889円と説明した。計画づくりや競技施設の改修、競技別のリハーサルを行ったとした。",
+            "市は、子どもの観戦や体験、指導者育成につなげ、来訪者へ地域の観光や文化も伝えると説明した。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R071210A_q03",
+      "meeting": "令和7年第4回定例会（第3号）",
+      "date": "2025-12-10",
+      "councilor": "成田大介",
+      "source_url": "https://www.kensakusystem.jp/hirosaki/cgi-bin3/ResultFrame.exe?Code=jdos47sfsd973gseoq&fileName=R071210A&startPos=63706",
+      "topics": [
+        {
+          "item_number": 1,
+          "title": "若者の地域活動と学ぶ環境",
+          "themes": [
+            "children-education",
+            "community-facilities"
+          ],
+          "question_points": [
+            "市の総合計画の「みらいの健康」で、地域を担う人や学びの環境に関して行った施策を尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、大学生や高校生が参加するまちづくり活動や、地元産業を学ぶ体験、観光ガイドの養成を行っていると説明した。小中学校での端末活用や、学校と公共施設を一体化した石川小・中学校等複合施設の整備も行ったとした。"
+          ]
+        },
+        {
+          "item_number": 2,
+          "title": "常盤野小・中学校の校区外通学",
+          "themes": [
+            "children-education"
+          ],
+          "question_points": [
+            "小規模特認校の制度を導入した結果と、常盤野小・中学校の現状を尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、学区にかかわらず市内から就学できる制度を常盤野小・中学校で運用し、制度導入前に8人まで減った児童生徒数が近年はおおむね25人と説明した。地域での農業・工芸体験や、学校見学と就学相談を行うとした。"
+          ]
+        },
+        {
+          "item_number": 3,
+          "title": "学校に行きづらい子の居場所",
+          "themes": [
+            "children-education"
+          ],
+          "question_points": [
+            "不登校の児童生徒が過ごす場所と、一人ひとりに合わせた支援を尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、教育支援センターのフレンドシップルームを設け、指導員が個別に関わっていると説明した。2024年度の利用者53人のうち、学校に再登校した子どもが6人、通室しながら一部登校した子どもが39人だったとした。",
+            "市は、学校の保健室などでの相談や図書室などでの学習も行い、家庭や関係機関と連携すると説明した。"
+          ]
+        },
+        {
+          "item_number": 4,
+          "title": "中学校の制服の選択肢",
+          "themes": [
+            "children-education",
+            "rights-peace"
+          ],
+          "question_points": [
+            "市立中学校で選べる制服と、今後の見直し方を尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、女子生徒が制服用スラックスとスカートを選べるよう各校に求めてきたと説明した。津軽中学校では2026年4月の新入生からブレザー型を導入するとした。"
+          ]
+        },
+        {
+          "item_number": 5,
+          "title": "性の多様性と宣誓制度",
+          "themes": [
+            "rights-peace"
+          ],
+          "question_points": [
+            "性的少数者の暮らしに関して、市が実施している取組を尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、市の書類の性別欄を見直し、職員研修や市民・企業向けの講座を行ってきたと説明した。パートナーシップ宣誓制度、家族関係を示すファミリーシップ制度、理解や支援に取り組む企業の登録制度を設けたとした。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R071210A_q04",
+      "meeting": "令和7年第4回定例会（第3号）",
+      "date": "2025-12-10",
+      "councilor": "蒔苗博英",
+      "source_url": "https://www.kensakusystem.jp/hirosaki/cgi-bin3/ResultFrame.exe?Code=jdos47sfsd973gseoq&fileName=R071210A&startPos=103025",
+      "topics": [
+        {
+          "item_number": 1,
+          "title": "りんごの鳥害と園地の復旧",
+          "themes": [
+            "agriculture"
+          ],
+          "question_points": [
+            "2025年産りんごの鳥害への対応と、県のりんご総合戦略に向けた市の取組を尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、鳥による被害の全容は把握できておらず、鳥の種類や生態を調べる必要があると説明した。県の15年後の目標は生産量40万トン以上、販売額1,800億円以上で、市は苗木購入の助成、農道除雪、鳥獣害対策や担い手の確保に取り組むとした。"
+          ]
+        },
+        {
+          "item_number": 2,
+          "title": "国保の子育て支援納付金",
+          "themes": [
+            "health-medical",
+            "welfare-support"
+          ],
+          "question_points": [
+            "2026年度の国保料に加わる子ども・子育て支援納付金の負担と、改定の手続や周知を尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、国が示した国保加入者1人当たりの平均負担月額は2026年度250円、2027年度300円、2028年度以降400円と説明した。市は国保料の基礎分の料率を下げ、一部の高所得世帯を除いて保険料総額が下がるようにするとした。",
+            "市は、国保運営協議会の審議と答申を経て、2026年第1回定例会に条例改正案を提出する予定と説明した。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R071210A_q05",
+      "meeting": "令和7年第4回定例会（第3号）",
+      "date": "2025-12-10",
+      "councilor": "野村太郎",
+      "source_url": "https://www.kensakusystem.jp/hirosaki/cgi-bin3/ResultFrame.exe?Code=jdos47sfsd973gseoq&fileName=R071210A&startPos=128491",
+      "topics": [
+        {
+          "item_number": 1,
+          "title": "市街地のクマ対策と連携",
+          "themes": [
+            "disaster-safety"
+          ],
+          "question_points": [
+            "市街地へのクマの出没を含め、市が行っている被害防止の取組を尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、2025年11月末の目撃が155件、捕獲が372頭で、2023年度の各件数に比べてそれぞれ約1.8倍、約2.6倍と説明した。関係機関の会議を開き、クマ出没時の対応手順を改訂し、市街地での対応を担う専門職の通年雇用も検討するとした。"
+          ]
+        },
+        {
+          "item_number": 2,
+          "title": "なかよし会の利用と広さ",
+          "themes": [
+            "children-education",
+            "community-facilities"
+          ],
+          "question_points": [
+            "放課後児童クラブの登録状況と、子ども1人当たりの活動場所の広さを尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、なかよし会は15施設で、2025年12月1日の登録は1,399人と説明した。1人当たりの面積基準は1.65平方メートルで、登録児童数で見ると文京なかよし会は2.29平方メートル、三大なかよし会は0.67平方メートルで、三大は基準を0.98平方メートル下回るとした。"
+          ]
+        },
+        {
+          "item_number": 3,
+          "title": "自転車の交通ルールの周知",
+          "themes": [
+            "snow-roads-transit",
+            "disaster-safety"
+          ],
+          "question_points": [
+            "子どもや通勤者などに自転車の交通ルールを伝える市の取組を尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、学校へのチラシの配布やウェブサイトでの周知、警察などと連携した街頭での案内を行っていると説明した。2026年4月から16歳以上の自転車利用者に交通反則通告制度が適用されるため、周知を続けるとした。"
+          ]
+        }
+      ]
+    }
+  ]
+}

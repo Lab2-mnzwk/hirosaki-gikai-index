@@ -1,0 +1,491 @@
+{
+  "source_url": "https://www.city.hirosaki.aomori.jp/gikai/giin.html",
+  "as_of": "2026-12-06",
+  "total_seats": 28,
+  "current_count": 27,
+  "vacant_seats": 1,
+  "sort_order": "五十音順（kana）",
+  "councilors": [
+    {
+      "id": "c_16",
+      "name": "石山敬",
+      "display_name": "石山 敬",
+      "kana": "いしやま たかし",
+      "seat_number": 16,
+      "faction": "創和・公明",
+      "committees": [
+        "経済文教常任委員会（委員長）",
+        "議会運営委員会",
+        "議会改革特別委員会"
+      ],
+      "council_role": null,
+      "age_at_election": 47,
+      "age_as_of": "2023年4月選挙時",
+      "source_url": "https://www.city.hirosaki.aomori.jp/gikai/giin.html",
+      "status": "current"
+    },
+    {
+      "id": "c_14",
+      "name": "蛯名正樹",
+      "display_name": "蛯名 正樹",
+      "kana": "えびな まさき",
+      "seat_number": 14,
+      "faction": "創和・公明",
+      "committees": [
+        "建設常任委員会（委員長）"
+      ],
+      "council_role": null,
+      "age_at_election": 68,
+      "age_as_of": "2023年4月選挙時",
+      "source_url": "https://www.city.hirosaki.aomori.jp/gikai/giin.html",
+      "status": "current"
+    },
+    {
+      "id": "c_21",
+      "name": "尾﨑寿一",
+      "display_name": "尾﨑 寿一",
+      "kana": "おざき じゅいち",
+      "seat_number": 21,
+      "faction": "創和・公明",
+      "committees": [],
+      "council_role": "議長",
+      "age_at_election": 65,
+      "age_as_of": "2023年4月選挙時",
+      "source_url": "https://www.city.hirosaki.aomori.jp/gikai/giin.html",
+      "status": "current"
+    },
+    {
+      "id": "c_02",
+      "name": "角田しの",
+      "display_name": "角田 しの",
+      "kana": "かくた しの",
+      "seat_number": 2,
+      "faction": "無所属",
+      "committees": [
+        "厚生常任委員会"
+      ],
+      "council_role": null,
+      "age_at_election": 43,
+      "age_as_of": "2026年4月補選時",
+      "source_url": "https://www.city.hirosaki.aomori.jp/gikai/giin.html",
+      "status": "current"
+    },
+    {
+      "id": "c_07",
+      "name": "工藤賢生",
+      "display_name": "工藤 賢生",
+      "kana": "くどう けんせい",
+      "seat_number": 7,
+      "faction": "奏望会",
+      "committees": [
+        "建設常任委員会（副委員長）",
+        "議会改革特別委員会"
+      ],
+      "council_role": null,
+      "age_at_election": 64,
+      "age_as_of": "2023年4月選挙時",
+      "source_url": "https://www.city.hirosaki.aomori.jp/gikai/giin.html",
+      "status": "current"
+    },
+    {
+      "id": "c_26",
+      "name": "工藤光志",
+      "display_name": "工藤 光志",
+      "kana": "くどう みつし",
+      "seat_number": 26,
+      "faction": "弘前さくら未来",
+      "committees": [
+        "建設常任委員会",
+        "議会改革特別委員会（委員長）"
+      ],
+      "council_role": "副議長",
+      "age_at_election": 74,
+      "age_as_of": "2023年4月選挙時",
+      "source_url": "https://www.city.hirosaki.aomori.jp/gikai/giin.html",
+      "status": "current"
+    },
+    {
+      "id": "c_04",
+      "name": "工藤裕介",
+      "display_name": "工藤 裕介",
+      "kana": "くどう ゆうすけ",
+      "seat_number": 4,
+      "faction": "弘前さくら未来",
+      "committees": [
+        "総務常任委員会",
+        "ひろさき市議会だより編集特別委員会（副委員長）"
+      ],
+      "council_role": null,
+      "age_at_election": 39,
+      "age_as_of": "2023年4月選挙時",
+      "source_url": "https://www.city.hirosaki.aomori.jp/gikai/giin.html",
+      "status": "current"
+    },
+    {
+      "id": "c_13",
+      "name": "齋藤豪",
+      "display_name": "齋藤 豪",
+      "kana": "さいとう つよし",
+      "seat_number": 13,
+      "faction": "奏望会",
+      "committees": [
+        "厚生常任委員会",
+        "ひろさき市議会だより編集特別委員会",
+        "議会改革特別委員会"
+      ],
+      "council_role": null,
+      "age_at_election": 60,
+      "age_as_of": "2023年4月選挙時",
+      "source_url": "https://www.city.hirosaki.aomori.jp/gikai/giin.html",
+      "status": "current"
+    },
+    {
+      "id": "c_12",
+      "name": "坂本崇",
+      "display_name": "坂本 崇",
+      "kana": "さかもと たかし",
+      "seat_number": 12,
+      "faction": "奏望会",
+      "committees": [
+        "総務常任委員会（副委員長）",
+        "議会運営委員会"
+      ],
+      "council_role": null,
+      "age_at_election": 56,
+      "age_as_of": "2023年4月選挙時",
+      "source_url": "https://www.city.hirosaki.aomori.jp/gikai/giin.html",
+      "status": "current"
+    },
+    {
+      "id": "c_25",
+      "name": "佐藤哲",
+      "display_name": "佐藤 哲",
+      "kana": "さとう さとし",
+      "seat_number": 25,
+      "faction": "滄桑之会",
+      "committees": [
+        "総務常任委員会"
+      ],
+      "council_role": null,
+      "age_at_election": 70,
+      "age_as_of": "2023年4月選挙時",
+      "source_url": "https://www.city.hirosaki.aomori.jp/gikai/giin.html",
+      "status": "current"
+    },
+    {
+      "id": "c_05",
+      "name": "志村洋子",
+      "display_name": "志村 洋子",
+      "kana": "しむら ようこ",
+      "seat_number": 5,
+      "faction": "創和・公明",
+      "committees": [
+        "厚生常任委員会（副委員長）"
+      ],
+      "council_role": null,
+      "age_at_election": 47,
+      "age_as_of": "2023年4月選挙時",
+      "source_url": "https://www.city.hirosaki.aomori.jp/gikai/giin.html",
+      "status": "current"
+    },
+    {
+      "id": "c_03",
+      "name": "須藤江利加",
+      "display_name": "須藤 江利加",
+      "kana": "すとう えりか",
+      "seat_number": 3,
+      "faction": "日本共産党",
+      "committees": [
+        "経済文教常任委員会"
+      ],
+      "council_role": null,
+      "age_at_election": 37,
+      "age_as_of": "2023年4月選挙時",
+      "source_url": "https://www.city.hirosaki.aomori.jp/gikai/giin.html",
+      "status": "current"
+    },
+    {
+      "id": "c_27",
+      "name": "清野一榮",
+      "display_name": "清野 一榮",
+      "kana": "せいの かずえい",
+      "seat_number": 27,
+      "faction": "創和・公明",
+      "committees": [
+        "総務常任委員会"
+      ],
+      "council_role": null,
+      "age_at_election": 73,
+      "age_as_of": "2023年4月選挙時",
+      "source_url": "https://www.city.hirosaki.aomori.jp/gikai/giin.html",
+      "status": "current"
+    },
+    {
+      "id": "c_08",
+      "name": "竹内博之",
+      "display_name": "竹内 博之",
+      "kana": "たけうち ひろゆき",
+      "seat_number": 8,
+      "faction": "弘前さくら未来",
+      "committees": [
+        "建設常任委員会",
+        "議会運営委員会",
+        "議会改革特別委員会"
+      ],
+      "council_role": null,
+      "age_at_election": 32,
+      "age_as_of": "2023年4月選挙時",
+      "source_url": "https://www.city.hirosaki.aomori.jp/gikai/giin.html",
+      "status": "current"
+    },
+    {
+      "id": "c_10",
+      "name": "竹浪敦",
+      "display_name": "竹浪 敦",
+      "kana": "たけなみ あつし",
+      "seat_number": 10,
+      "faction": "創和・公明",
+      "committees": [
+        "経済文教常任委員会",
+        "ひろさき市議会だより編集特別委員会（委員長）"
+      ],
+      "council_role": null,
+      "age_at_election": 46,
+      "age_as_of": "2023年4月選挙時",
+      "source_url": "https://www.city.hirosaki.aomori.jp/gikai/giin.html",
+      "status": "current"
+    },
+    {
+      "id": "c_28",
+      "name": "田中元",
+      "display_name": "田中 元",
+      "kana": "たなか げん",
+      "seat_number": 28,
+      "faction": "奏望会",
+      "committees": [
+        "経済文教常任委員会"
+      ],
+      "council_role": null,
+      "age_at_election": 75,
+      "age_as_of": "2023年4月選挙時",
+      "source_url": "https://www.city.hirosaki.aomori.jp/gikai/giin.html",
+      "status": "current"
+    },
+    {
+      "id": "c_18",
+      "name": "千葉浩規",
+      "display_name": "千葉 浩規",
+      "kana": "ちば こうき",
+      "seat_number": 18,
+      "faction": "日本共産党",
+      "committees": [
+        "総務常任委員会",
+        "議会運営委員会",
+        "議会改革特別委員会"
+      ],
+      "council_role": null,
+      "age_at_election": 61,
+      "age_as_of": "2023年4月選挙時",
+      "source_url": "https://www.city.hirosaki.aomori.jp/gikai/giin.html",
+      "status": "current"
+    },
+    {
+      "id": "c_09",
+      "name": "樋川篤子",
+      "display_name": "樋川 篤子",
+      "kana": "といかわ あつこ",
+      "seat_number": 9,
+      "faction": "弘前さくら未来",
+      "committees": [
+        "経済文教常任委員会（副委員長）"
+      ],
+      "council_role": null,
+      "age_at_election": 46,
+      "age_as_of": "2023年4月選挙時",
+      "source_url": "https://www.city.hirosaki.aomori.jp/gikai/giin.html",
+      "status": "current"
+    },
+    {
+      "id": "c_20",
+      "name": "外崎勝康",
+      "display_name": "外崎 勝康",
+      "kana": "とのさき かつやす",
+      "seat_number": 20,
+      "faction": "創和・公明",
+      "committees": [
+        "総務常任委員会（委員長）",
+        "議会運営委員会",
+        "議会改革特別委員会"
+      ],
+      "council_role": null,
+      "age_at_election": 62,
+      "age_as_of": "2023年4月選挙時",
+      "source_url": "https://www.city.hirosaki.aomori.jp/gikai/giin.html",
+      "status": "current"
+    },
+    {
+      "id": "c_11",
+      "name": "成田大介",
+      "display_name": "成田 大介",
+      "kana": "なりた だいすけ",
+      "seat_number": 11,
+      "faction": "弘前さくら未来",
+      "committees": [
+        "厚生常任委員会（委員長）",
+        "議会運営委員会"
+      ],
+      "council_role": null,
+      "age_at_election": 47,
+      "age_as_of": "2023年4月選挙時",
+      "source_url": "https://www.city.hirosaki.aomori.jp/gikai/giin.html",
+      "status": "current"
+    },
+    {
+      "id": "c_19",
+      "name": "野村太郎",
+      "display_name": "野村 太郎",
+      "kana": "のむら たろう",
+      "seat_number": 19,
+      "faction": "無所属（東雲）",
+      "committees": [
+        "建設常任委員会",
+        "ひろさき市議会だより編集特別委員会",
+        "議会改革特別委員会"
+      ],
+      "council_role": null,
+      "age_at_election": 40,
+      "age_as_of": "2023年4月選挙時",
+      "source_url": "https://www.city.hirosaki.aomori.jp/gikai/giin.html",
+      "status": "current"
+    },
+    {
+      "id": "c_15",
+      "name": "畑山聡",
+      "display_name": "畑山 聡",
+      "kana": "はたやま さとし",
+      "seat_number": 15,
+      "faction": "創和・公明",
+      "committees": [
+        "総務常任委員会"
+      ],
+      "council_role": null,
+      "age_at_election": 68,
+      "age_as_of": "2023年4月選挙時",
+      "source_url": "https://www.city.hirosaki.aomori.jp/gikai/giin.html",
+      "status": "current"
+    },
+    {
+      "id": "c_22",
+      "name": "蒔苗博英",
+      "display_name": "蒔苗 博英",
+      "kana": "まかなえ ひろひで",
+      "seat_number": 22,
+      "faction": "創和・公明",
+      "committees": [
+        "建設常任委員会",
+        "議会運営委員会（委員長）",
+        "議会改革特別委員会"
+      ],
+      "council_role": null,
+      "age_at_election": 65,
+      "age_as_of": "2023年4月選挙時",
+      "source_url": "https://www.city.hirosaki.aomori.jp/gikai/giin.html",
+      "status": "current"
+    },
+    {
+      "id": "c_23",
+      "name": "松橋武史",
+      "display_name": "松橋 武史",
+      "kana": "まつはし たけし",
+      "seat_number": 23,
+      "faction": "滄桑之会",
+      "committees": [
+        "建設常任委員会",
+        "議会運営委員会",
+        "ひろさき市議会だより編集特別委員会",
+        "議会改革特別委員会（副委員長）"
+      ],
+      "council_role": null,
+      "age_at_election": 51,
+      "age_as_of": "2023年4月選挙時",
+      "source_url": "https://www.city.hirosaki.aomori.jp/gikai/giin.html",
+      "status": "current"
+    },
+    {
+      "id": "c_06",
+      "name": "三浦行",
+      "display_name": "三浦 行",
+      "kana": "みうら こう",
+      "seat_number": 6,
+      "faction": "日本共産党",
+      "committees": [
+        "厚生常任委員会",
+        "ひろさき市議会だより編集特別委員会"
+      ],
+      "council_role": null,
+      "age_at_election": 50,
+      "age_as_of": "2023年4月選挙時",
+      "source_url": "https://www.city.hirosaki.aomori.jp/gikai/giin.html",
+      "status": "current"
+    },
+    {
+      "id": "c_24",
+      "name": "三上秋雄",
+      "display_name": "三上 秋雄",
+      "kana": "みかみ あきお",
+      "seat_number": 24,
+      "faction": "奏望会",
+      "committees": [
+        "経済文教常任委員会",
+        "議会運営委員会（副委員長）"
+      ],
+      "council_role": null,
+      "age_at_election": 69,
+      "age_as_of": "2023年4月選挙時",
+      "source_url": "https://www.city.hirosaki.aomori.jp/gikai/giin.html",
+      "status": "current"
+    },
+    {
+      "id": "c_01",
+      "name": "渡辺果歩",
+      "display_name": "渡辺 果歩",
+      "kana": "わたなべ かほ",
+      "seat_number": 1,
+      "faction": "弘前さくら未来",
+      "committees": [
+        "厚生常任委員会"
+      ],
+      "council_role": null,
+      "age_at_election": 35,
+      "age_as_of": "2026年4月補選時",
+      "source_url": "https://www.city.hirosaki.aomori.jp/gikai/giin.html",
+      "status": "current"
+    }
+  ],
+  "former_councilors": [
+    {
+      "id": "former_木村隆洋",
+      "name": "木村隆洋",
+      "display_name": "木村隆洋",
+      "status": "former",
+      "last_question_date": "2026-06-18",
+      "source_url": "https://www.city.hirosaki.aomori.jp/gikai/giin.html"
+    },
+    {
+      "id": "former_石岡千鶴子",
+      "name": "石岡千鶴子",
+      "display_name": "石岡千鶴子",
+      "status": "former",
+      "last_question_date": "2025-12-12",
+      "source_url": "https://www.city.hirosaki.aomori.jp/gikai/giin.html"
+    },
+    {
+      "id": "former_赤平泰衛",
+      "name": "赤平泰衛",
+      "display_name": "赤平泰衛",
+      "status": "former",
+      "last_question_date": "2024-06-21",
+      "source_url": "https://www.city.hirosaki.aomori.jp/gikai/giin.html"
+    }
+  ]
+}

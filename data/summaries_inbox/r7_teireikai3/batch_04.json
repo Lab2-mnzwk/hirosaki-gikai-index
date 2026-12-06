@@ -1,0 +1,133 @@
+{
+  "summary_notice": "この文章は、公式の会議録をもとにAIが短く整理した参考情報です。最初の質問と、それに対する市の最初の答弁までを扱っており、正確な内容は弘前市議会の公式会議録でご確認ください。",
+  "source_index_url": "https://www.kensakusystem.jp/hirosaki/cgi-bin3/See.exe?Code=jdos47sfsd973gseoq",
+  "questions": [
+    {
+      "id": "R070912A_q03",
+      "meeting": "令和7年第3回定例会（第5号）",
+      "date": "2025-09-12",
+      "councilor": "齋藤豪",
+      "source_url": "https://www.kensakusystem.jp/hirosaki/cgi-bin3/ResultFrame.exe?Code=jdos47sfsd973gseoq&fileName=R070912A&startPos=50120",
+      "topics": [
+        {
+          "item_number": 1,
+          "title": "人口減少と市の総合計画",
+          "themes": [
+            "city-government"
+          ],
+          "question_points": [
+            "人口減少に対応する計画の経緯と、少子化や移住への今後の取組を尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、2015年に人口ビジョンと総合戦略を策定し、2020年に改訂版の人口ビジョンと第2期総合戦略を策定したと説明した。",
+            "2025年3月には、市の総合計画後期基本計画が地方版総合戦略を兼ねる形にまとめ、子育て、商工業、都市基盤、移住・交流などの施策を進めているとした。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R070912A_q04",
+      "meeting": "令和7年第3回定例会（第5号）",
+      "date": "2025-09-12",
+      "councilor": "石岡千鶴子",
+      "source_url": "https://www.kensakusystem.jp/hirosaki/cgi-bin3/ResultFrame.exe?Code=jdos47sfsd973gseoq&fileName=R070912A&startPos=61588",
+      "topics": [
+        {
+          "item_number": 1,
+          "title": "町会連合会と地域の相談窓口",
+          "themes": [
+            "community-facilities"
+          ],
+          "question_points": [
+            "町会連合会の組織と町会の活動、市との関わりを尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、町会が自主的に活動する住民組織で、市町会連合会は312町会で構成され、26地区に地区町会連合会があると説明した。",
+            "市政懇談会や町会長向けの研修が行われており、市は全町会にエリア担当職員を置き、相談を担当課につないで対応結果を確認しているとした。"
+          ]
+        },
+        {
+          "item_number": 2,
+          "title": "嶽温泉の湯温・湯量と営業",
+          "themes": [
+            "parks-tourism-culture"
+          ],
+          "question_points": [
+            "源泉の温度と湧出量が低下した後の嶽温泉の営業状況を尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、2022年末から源泉の温度と湧出量の低下で旅館などの営業に影響があったと説明した。",
+            "関係者からの聞き取りでは、複数の源泉の組合せを調整し、営業できる状態まで回復して入浴客や宿泊客が戻りつつあるとした。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R070912A_q05",
+      "meeting": "令和7年第3回定例会（第5号）",
+      "date": "2025-09-12",
+      "councilor": "千葉浩規",
+      "source_url": "https://www.kensakusystem.jp/hirosaki/cgi-bin3/ResultFrame.exe?Code=jdos47sfsd973gseoq&fileName=R070912A&startPos=76144",
+      "topics": [
+        {
+          "item_number": 1,
+          "title": "中心市街地の計画と市民参加",
+          "themes": [
+            "city-government",
+            "community-facilities"
+          ],
+          "question_points": [
+            "弘前まちなか未来会議の開催状況と、市民の意見を第3期中心市街地活性化基本計画に取り入れる方法を尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、2025年8月29日の弘前まちなか未来会議に高校生、大学生、市民、関係団体など約150人が参加したと説明した。",
+            "9月から12月にかけてまちなか未来ラボを4回開き、意見や提案を協議会で検討して計画に盛り込み、2026年度中の国の認定を目指すとした。"
+          ]
+        },
+        {
+          "item_number": 2,
+          "title": "生活保護基準の引下げと市の対応",
+          "themes": [
+            "welfare-support"
+          ],
+          "question_points": [
+            "生活保護基準が引き下げられた期間の市内の受給世帯数・人数と生活扶助費の減額規模、最高裁判決を受けた市の対応を尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、受給世帯と実人員の月平均が2013年度は3681世帯・4556人、2014年度は3742世帯・4601人、2015年度は3786世帯・4615人だったと説明した。",
+            "生活扶助費について、2012年度と2013～2015年度の各年度との差額を合計すると1億937万3623円だったとした。",
+            "2025年6月27日の最高裁判決を受けた国の方針が示された際に、対象者への情報提供や相談支援を行うとした。"
+          ]
+        },
+        {
+          "item_number": 3,
+          "title": "大鰐線に代わる交通手段",
+          "themes": [
+            "snow-roads-transit"
+          ],
+          "question_points": [
+            "弘南鉄道大鰐線に代わる交通手段と経路の検討状況を尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、県や交通事業者などと、既存バス路線の経路変更やバスと乗合タクシーを組み合わせる案を検討していると説明した。",
+            "市は沿線の高校から意見を聞き、運賃収入、運行費用、行政負担や試走の結果などを踏まえて、大枠案の合意を目指すとした。"
+          ]
+        },
+        {
+          "item_number": 3,
+          "title": "弘南鉄道の観光列車と乗車券",
+          "themes": [
+            "parks-tourism-culture"
+          ],
+          "question_points": [
+            "弘南鉄道が観光庁の地域観光魅力向上事業に採択された後の取組を尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、弘南鉄道が2025年5月に採択され、ラッセル車やイベント列車を活用した商品の企画や、金魚ねぷた列車などの乗車券のオンライン販売を進めると説明した。",
+            "8月に観光客の受け入れに関する研修会を開き、10月の新商品の販売開始や台湾での商談に向けて準備しているとした。"
+          ]
+        }
+      ]
+    }
+  ]
+}
