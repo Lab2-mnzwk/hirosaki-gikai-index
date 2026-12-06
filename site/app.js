@@ -565,20 +565,20 @@ function renderTopics() {
           </div>
           <div class="card-footer">
             <div class="source-actions">
-              <a class="btn-source" href="${escapeHtml(item.sourceUrl)}" target="_blank" rel="noopener noreferrer">
-                公式会議録を読む ↗
-              </a>
               <button
                 type="button"
-                class="btn-orig"
+                class="btn-source"
                 data-open-original="${escapeHtml(item.questionId)}"
                 data-orig-councilor="${escapeHtml(item.councilor)}"
                 data-orig-date="${escapeHtml(formatDateJp(item.date))}"
                 data-orig-session="${escapeHtml(item.sessionName)}"
                 data-orig-url="${escapeHtml(item.sourceUrl)}"
               >
-                原文を見る
+                原文をこの場で表示
               </button>
+              <a class="btn-orig" href="${escapeHtml(item.sourceUrl)}" target="_blank" rel="noopener noreferrer">
+                公式会議録サイトへ ↗
+              </a>
               <span class="source-fallback">
                 開けない場合：<a href="${escapeHtml(indexUrl)}" target="_blank" rel="noopener noreferrer">会議録検索システム</a>で「${escapeHtml(item.sessionName)} → ${escapeHtml(monthDay)}」を開いてください
               </span>

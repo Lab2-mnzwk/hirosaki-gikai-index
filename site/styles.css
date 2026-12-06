@@ -658,6 +658,9 @@ a:hover {
 }
 
 .btn-source {
+  appearance: none;
+  border: none;
+  cursor: pointer;
   display: inline-flex;
   align-items: center;
   gap: 6px;
@@ -668,6 +671,7 @@ a:hover {
   border-radius: var(--radius-sm);
   font-size: 0.9rem;
   font-weight: 600;
+  white-space: nowrap;
 }
 
 .btn-source:hover {
@@ -683,6 +687,7 @@ a:hover {
   border: 1px solid var(--border-strong);
   background: var(--surface-subtle);
   color: var(--text);
+  text-decoration: none;
   padding: 8px 14px;
   border-radius: var(--radius-sm);
   font-size: 0.88rem;
@@ -695,6 +700,7 @@ a:hover {
 .btn-orig:hover {
   border-color: var(--accent);
   background: var(--accent-soft);
+  color: var(--text);
 }
 
 /* Original text modal */
