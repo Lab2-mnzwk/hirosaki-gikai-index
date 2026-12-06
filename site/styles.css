@@ -771,6 +771,12 @@ a:hover {
   margin-top: 0;
 }
 
+.about-article h3 {
+  margin: 18px 0 8px;
+  font-size: 0.98rem;
+  color: var(--text);
+}
+
 .about-article p {
   margin: 0 0 12px;
   font-size: 0.95rem;
@@ -780,6 +786,10 @@ a:hover {
   margin: 0 0 14px;
   padding-left: 1.4em;
   font-size: 0.94rem;
+}
+
+.about-article ul ul {
+  margin: 6px 0 4px;
 }
 
 .about-article li + li {
