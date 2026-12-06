@@ -1,19 +1,74 @@
 :root {
+  color-scheme: light;
   --bg: #faf8f5;
   --surface: #ffffff;
   --surface-subtle: #f5f1ea;
+  --surface-hover: #ebe4d9;
   --border: #e5dfd5;
   --border-strong: #cfc4b6;
   --text: #24211e;
   --text-muted: #59524a;
   --accent: #9b3b3b;
   --accent-hover: #7f2e2e;
+  --accent-text: #9b3b3b;
   --accent-soft: #fbf1f1;
+  --accent-border: #e7c8c8;
+  --question-soft: #fdfbfa;
   --answer-accent: #355d68;
+  --answer-text: #355d68;
   --answer-soft: #f1f7f8;
+  --link: #355d68;
   --radius: 12px;
   --radius-sm: 8px;
   --shadow-sm: 0 1px 3px rgba(36, 33, 30, 0.05);
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #15171a;
+  --surface: #1e2126;
+  --surface-subtle: #262a31;
+  --surface-hover: #30353e;
+  --border: #343840;
+  --border-strong: #4a505c;
+  --text: #e6e8eb;
+  --text-muted: #b4bac2;
+  --accent: #a84242;
+  --accent-hover: #8f3535;
+  --accent-text: #e58f8f;
+  --accent-soft: #2a2022;
+  --accent-border: #5a383a;
+  --question-soft: #231f20;
+  --answer-accent: #4c8393;
+  --answer-text: #8ec5d4;
+  --answer-soft: #1b272c;
+  --link: #8ec5d4;
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.3);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --bg: #15171a;
+    --surface: #1e2126;
+    --surface-subtle: #262a31;
+    --surface-hover: #30353e;
+    --border: #343840;
+    --border-strong: #4a505c;
+    --text: #e6e8eb;
+    --text-muted: #b4bac2;
+    --accent: #a84242;
+    --accent-hover: #8f3535;
+    --accent-text: #e58f8f;
+    --accent-soft: #2a2022;
+    --accent-border: #5a383a;
+    --question-soft: #231f20;
+    --answer-accent: #4c8393;
+    --answer-text: #8ec5d4;
+    --answer-soft: #1b272c;
+    --link: #8ec5d4;
+    --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.3);
+  }
 }
 
 *,
@@ -36,12 +91,12 @@ body {
 }
 
 a {
-  color: var(--answer-accent);
+  color: var(--link);
   text-underline-offset: 3px;
 }
 
 a:hover {
-  color: var(--accent);
+  color: var(--accent-text);
 }
 
 .container {
@@ -66,7 +121,7 @@ a:hover {
 .brand-kicker {
   margin: 0 0 4px;
   font-size: 0.85rem;
-  color: var(--accent);
+  color: var(--accent-text);
   font-weight: 700;
   letter-spacing: 0.02em;
 }
@@ -84,7 +139,7 @@ a:hover {
 }
 
 .brand-title-link:hover {
-  color: var(--accent);
+  color: var(--accent-text);
 }
 
 .brand-lead {
@@ -124,14 +179,58 @@ a:hover {
   color: #ffffff;
 }
 
-.nav-link-about {
+.nav-tools {
   margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.nav-link-about {
   font-size: 0.9rem;
   font-weight: 600;
   color: var(--text-muted);
   text-decoration: none;
   padding: 6px 10px;
   border-radius: var(--radius-sm);
+}
+
+.theme-switch {
+  display: inline-flex;
+  border: 1px solid var(--border-strong);
+  border-radius: 6px;
+  overflow: hidden;
+  background: var(--surface);
+}
+
+.theme-switch button {
+  appearance: none;
+  padding: 5px 10px;
+  font-size: 0.8rem;
+  line-height: 1.4;
+  border: 0;
+  border-right: 1px solid var(--border);
+  background: transparent;
+  color: var(--text-muted);
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color 0.15s, color 0.15s;
+}
+
+.theme-switch button:last-child {
+  border-right: 0;
+}
+
+.theme-switch button:hover {
+  background: var(--surface-subtle);
+  color: var(--text);
+}
+
+.theme-switch button[aria-pressed="true"] {
+  background: var(--accent);
+  color: #ffffff;
+  font-weight: 600;
 }
 
 .nav-link-about:hover {
@@ -196,7 +295,7 @@ a:hover {
   font-size: 1rem;
   border: 1px solid var(--border-strong);
   border-radius: var(--radius-sm);
-  background: #ffffff;
+  background: var(--surface);
   color: var(--text);
 }
 
@@ -219,7 +318,7 @@ a:hover {
 }
 
 .btn-secondary:hover {
-  background: #ebe4d9;
+  background: var(--surface-hover);
 }
 
 /* Theme & session chips */
@@ -269,7 +368,7 @@ a:hover {
   gap: 10px;
   flex-wrap: wrap;
   background: var(--accent-soft);
-  border: 1px solid #e7c8c8;
+  border: 1px solid var(--accent-border);
   border-radius: var(--radius-sm);
   padding: 10px 14px;
   margin-bottom: 16px;
@@ -287,8 +386,8 @@ a:hover {
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  background: #ffffff;
-  border: 1px solid #dfbaba;
+  background: var(--surface);
+  border: 1px solid var(--accent-border);
   border-radius: 999px;
   padding: 3px 10px;
   font-size: 0.84rem;
@@ -417,7 +516,7 @@ a:hover {
 }
 
 .qa-box--question {
-  background: #fdfbfa;
+  background: var(--question-soft);
   border-left: 4px solid var(--accent);
 }
 
@@ -434,11 +533,11 @@ a:hover {
 }
 
 .qa-box--question .qa-box-title {
-  color: var(--accent);
+  color: var(--accent-text);
 }
 
 .qa-box--answer .qa-box-title {
-  color: var(--answer-accent);
+  color: var(--answer-text);
 }
 
 .qa-list {
@@ -805,7 +904,7 @@ a:hover {
 }
 
 .report-card-ref {
-  background: #ffffff;
+  background: var(--surface);
   border: 1px solid var(--border-strong);
   border-radius: var(--radius-sm);
   padding: 10px 14px;
