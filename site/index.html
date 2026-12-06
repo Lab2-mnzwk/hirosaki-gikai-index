@@ -27,10 +27,10 @@
       </div>
       <nav class="main-nav" aria-label="サイト内メニュー">
         <button type="button" class="nav-tab is-active" data-tab="topics" aria-pressed="true">
-          質問と答弁を探す
+          質問と答弁
         </button>
         <button type="button" class="nav-tab" data-tab="councilors" aria-pressed="false">
-          議員から探す
+          議員一覧
         </button>
         <div class="nav-tools">
           <a href="about.html" class="nav-link-about">このサイトについて</a>
@@ -76,10 +76,13 @@
       </div>
 
       <div id="session-filter-panel" class="theme-panel" hidden>
-        <div class="panel-header">
-          <h2 class="section-heading">定例会で絞り込む</h2>
-        </div>
-        <div id="session-chips" class="theme-chips" role="group" aria-label="定例会"></div>
+        <details id="session-details" class="session-details">
+          <summary class="session-summary">
+            <span class="session-summary-title">定例会で絞り込む</span>
+            <span id="session-summary-status" class="session-summary-status"></span>
+          </summary>
+          <div id="session-chips" class="theme-chips session-chips-inner" role="group" aria-label="定例会"></div>
+        </details>
       </div>
 
       <div id="active-filter-bar" class="active-filter-bar" hidden></div>
