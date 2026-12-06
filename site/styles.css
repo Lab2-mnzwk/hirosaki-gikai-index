@@ -783,10 +783,15 @@ a:hover {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  flex-wrap: wrap;
   gap: 8px;
   padding-top: 10px;
   border-top: 1px solid var(--border);
-  font-size: 0.84rem;
+  font-size: 0.81rem;
+}
+
+.councilor-actions a {
+  white-space: nowrap;
 }
 
 .btn-link-filter {
@@ -794,11 +799,12 @@ a:hover {
   border: 1px solid var(--border-strong);
   background: var(--surface-subtle);
   color: var(--text);
-  padding: 6px 12px;
+  padding: 6px 10px;
   border-radius: var(--radius-sm);
-  font-size: 0.83rem;
+  font-size: 0.81rem;
   font-weight: 600;
   cursor: pointer;
+  white-space: nowrap;
 }
 
 .btn-link-filter:hover {
