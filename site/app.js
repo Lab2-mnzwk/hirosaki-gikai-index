@@ -1,0 +1,857 @@
+"use strict";
+
+const PAGE_SIZE = 20;
+
+const FACTION_KANA = {
+  "滄桑之会": "そうそうのかい",
+  "奏望会": "そうぼうかい",
+  "創和・公明": "そうわこうめい",
+  "日本共産党": "にほんきょうさんとう",
+  "弘前さくら未来": "ひろさきさくらみらい",
+};
+
+const state = {
+  activeTab: "topics",
+  selectedTheme: null,
+  selectedSession: null,
+  selectedCouncilor: null,
+  searchQuery: "",
+  dateSort: "desc",
+  visibleCount: PAGE_SIZE,
+  councilorSort: "kana",
+  themes: [],
+  themeById: new Map(),
+  sessions: [], // [{ name, label }]
+  councilorsMeta: null,
+  councilors: [],
+  formerCouncilors: [],
+  councilorByName: new Map(),
+  summaries: null,
+  flatTopics: [],
+  searchTimer: null,
+};
+
+function katakanaToHiragana(str) {
+  return str.replace(/[\u30a1-\u30f6]/g, (ch) =>
+    String.fromCharCode(ch.charCodeAt(0) - 0x60)
+  );
+}
+
+function normalizeForSearch(str) {
+  return katakanaToHiragana(String(str || "").normalize("NFKC").toLowerCase());
+}
+
+function escapeHtml(str) {
+  return String(str)
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;")
+    .replace(/'/g, "&#39;");
+}
+
+function formatDateJp(isoDate) {
+  const parts = String(isoDate || "").split("-");
+  if (parts.length !== 3) return isoDate || "";
+  return `${Number(parts[0])}年${Number(parts[1])}月${Number(parts[2])}日`;
+}
+
+function formatMonthDayJp(isoDate) {
+  const parts = String(isoDate || "").split("-");
+  if (parts.length !== 3) return isoDate || "";
+  return `${Number(parts[1])}月${Number(parts[2])}日`;
+}
+
+function formatYearMonthJp(isoDate) {
+  const parts = String(isoDate || "").split("-");
+  if (parts.length < 2) return isoDate || "";
+  return `${Number(parts[0])}年${Number(parts[1])}月`;
+}
+
+function extractSessionName(meeting) {
+  return String(meeting || "").replace(/（[^）]*）$/, "").trim();
+}
+
+function buildSessionDisplayLabel(sessionName, sampleDate) {
+  const ym = formatYearMonthJp(sampleDate);
+  return ym ? `${ym}定例会（${sessionName}）` : sessionName;
+}
+
+function getFactionSortKey(faction) {
+  const isIndependent = faction.startsWith("無所属") || faction === "その他";
+  const prefix = isIndependent ? "1_" : "0_";
+  const kana = FACTION_KANA[faction] || faction;
+  return `${prefix}${kana}`;
+}
+
+function readUrlState() {
+  const params = new URLSearchParams(window.location.search);
+  const tab = params.get("tab");
+  if (tab === "councilors") state.activeTab = "councilors";
+  if (params.get("theme")) state.selectedTheme = params.get("theme");
+  if (params.get("session")) state.selectedSession = params.get("session");
+  if (params.get("councilor")) state.selectedCouncilor = params.get("councilor");
+  if (params.get("q")) state.searchQuery = params.get("q");
+  if (params.get("sort") === "asc") state.dateSort = "asc";
+}
+
+function syncUrlState() {
+  const params = new URLSearchParams();
+  if (state.activeTab === "councilors") params.set("tab", "councilors");
+  if (state.selectedTheme) params.set("theme", state.selectedTheme);
+  if (state.selectedSession) params.set("session", state.selectedSession);
+  if (state.selectedCouncilor) params.set("councilor", state.selectedCouncilor);
+  if (state.searchQuery.trim()) params.set("q", state.searchQuery.trim());
+  if (state.dateSort === "asc") params.set("sort", "asc");
+
+  const qs = params.toString();
+  const hash = window.location.hash || "";
+  const nextUrl = `${window.location.pathname}${qs ? `?${qs}` : ""}${hash}`;
+  window.history.replaceState(null, "", nextUrl);
+}
+
+async function loadData() {
+  const [themesRes, councilorsRes, summariesRes] = await Promise.all([
+    fetch("data/themes.json"),
+    fetch("data/councilors.json"),
+    fetch("data/summaries.json"),
+  ]);
+
+  if (!themesRes.ok || !councilorsRes.ok || !summariesRes.ok) {
+    throw new Error("データを読み込めませんでした。時間をおいて再読み込みしてください。");
+  }
+
+  const themesData = await themesRes.json();
+  const councilorsData = await councilorsRes.json();
+  const summariesData = await summariesRes.json();
+
+  state.themes = themesData.themes || [];
+  state.themeById = new Map(state.themes.map((t) => [t.id, t]));
+
+  state.councilorsMeta = councilorsData;
+  state.councilors = councilorsData.councilors || [];
+  state.formerCouncilors = councilorsData.former_councilors || [];
+  state.councilorByName = new Map([
+    ...state.councilors.map((c) => [c.name, c]),
+    ...state.formerCouncilors.map((c) => [c.name, c]),
+  ]);
+
+  state.summaries = summariesData;
+  state.flatTopics = [];
+  const sessionMap = new Map();
+
+  for (const q of summariesData.questions || []) {
+    const sessionName = extractSessionName(q.meeting);
+    if (sessionName && !sessionMap.has(sessionName)) {
+      sessionMap.set(sessionName, buildSessionDisplayLabel(sessionName, q.date));
+    }
+    const topics = q.topics || [];
+    topics.forEach((topic, idx) => {
+      const cardId = topic.card_id || `${q.id}-${idx + 1}`;
+      const themeLabels = (topic.themes || [])
+        .map((id) => state.themeById.get(id)?.label || "")
+        .join(" ");
+      const searchBlob = normalizeForSearch(
+        [
+          topic.title,
+          q.councilor,
+          sessionName,
+          themeLabels,
+          ...(topic.question_points || []),
+          ...(topic.city_answer_points || []),
+        ].join(" ")
+      );
+      state.flatTopics.push({
+        cardId,
+        questionId: q.id,
+        sessionName,
+        meeting: q.meeting,
+        date: q.date,
+        councilor: q.councilor,
+        sourceUrl: q.source_url,
+        itemNumber: topic.item_number,
+        title: topic.title,
+        themes: topic.themes || [],
+        questionPoints: topic.question_points || [],
+        cityAnswerPoints: topic.city_answer_points || [],
+        searchBlob,
+      });
+    });
+  }
+
+  state.sessions = Array.from(sessionMap.entries()).map(([name, label]) => ({
+    name,
+    label,
+  }));
+
+  // Validate URL-loaded filters against actual data
+  if (state.selectedTheme && !state.themeById.has(state.selectedTheme)) {
+    state.selectedTheme = null;
+  }
+  if (state.selectedSession && !sessionMap.has(state.selectedSession)) {
+    state.selectedSession = null;
+  }
+
+  // Update footer & scope banner
+  const footerNoticeEl = document.getElementById("site-footer-notice");
+  if (footerNoticeEl && themesData.site_footer_notice) {
+    footerNoticeEl.textContent = themesData.site_footer_notice;
+  }
+  const footerMinutesLink = document.getElementById("footer-minutes-link");
+  if (footerMinutesLink && summariesData.source_index_url) {
+    footerMinutesLink.href = summariesData.source_index_url;
+  }
+
+  const scopeBanner = document.getElementById("scope-banner-text");
+  if (scopeBanner) {
+    const qCount = (summariesData.questions || []).length;
+    const tCount = state.flatTopics.length;
+    const coverage = summariesData.coverage_label || "";
+    const updated = summariesData.updated_at ? formatDateJp(summariesData.updated_at) : "";
+    const sessionCount = state.sessions.length;
+    const parts = [];
+    parts.push(
+      `収録範囲：${coverage ? `${coverage}の` : ""}${sessionCount}定例会の一般質問 ${qCount}件（話題ごとに${tCount}件）`
+    );
+    if (updated) parts.push(`最終更新 ${updated}`);
+    scopeBanner.textContent = parts.join(" ｜ ");
+  }
+}
+
+function switchTab(tabName) {
+  state.activeTab = tabName;
+  document.querySelectorAll(".nav-tab").forEach((btn) => {
+    const isActive = btn.dataset.tab === tabName;
+    btn.classList.toggle("is-active", isActive);
+    btn.setAttribute("aria-pressed", String(isActive));
+  });
+  document.getElementById("view-topics").hidden = tabName !== "topics";
+  document.getElementById("view-councilors").hidden = tabName !== "councilors";
+  syncUrlState();
+}
+
+function renderThemeChips() {
+  const container = document.getElementById("theme-chips");
+  container.innerHTML = "";
+
+  const allBtn = document.createElement("button");
+  allBtn.type = "button";
+  const allSelected = state.selectedTheme === null;
+  allBtn.className = `theme-chip${allSelected ? " is-selected" : ""}`;
+  allBtn.setAttribute("aria-pressed", String(allSelected));
+  allBtn.textContent = "すべて";
+  allBtn.addEventListener("click", () => {
+    state.selectedTheme = null;
+    state.visibleCount = PAGE_SIZE;
+    renderThemeChips();
+    renderTopics();
+  });
+  container.appendChild(allBtn);
+
+  for (const theme of state.themes) {
+    const btn = document.createElement("button");
+    btn.type = "button";
+    const isSelected = state.selectedTheme === theme.id;
+    btn.className = `theme-chip${isSelected ? " is-selected" : ""}`;
+    btn.setAttribute("aria-pressed", String(isSelected));
+    btn.textContent = theme.label;
+    btn.addEventListener("click", () => {
+      state.selectedTheme = isSelected ? null : theme.id;
+      state.visibleCount = PAGE_SIZE;
+      renderThemeChips();
+      renderTopics();
+    });
+    container.appendChild(btn);
+  }
+}
+
+function renderSessionChips() {
+  const panel = document.getElementById("session-filter-panel");
+  const container = document.getElementById("session-chips");
+  if (!panel || !container) return;
+
+  if (state.sessions.length < 2) {
+    panel.hidden = true;
+    return;
+  }
+
+  panel.hidden = false;
+  container.innerHTML = "";
+
+  const allBtn = document.createElement("button");
+  allBtn.type = "button";
+  const allSelected = state.selectedSession === null;
+  allBtn.className = `theme-chip${allSelected ? " is-selected" : ""}`;
+  allBtn.setAttribute("aria-pressed", String(allSelected));
+  allBtn.textContent = "すべての定例会";
+  allBtn.addEventListener("click", () => {
+    state.selectedSession = null;
+    state.visibleCount = PAGE_SIZE;
+    renderSessionChips();
+    renderTopics();
+  });
+  container.appendChild(allBtn);
+
+  for (const sess of state.sessions) {
+    const btn = document.createElement("button");
+    btn.type = "button";
+    const isSelected = state.selectedSession === sess.name;
+    btn.className = `theme-chip${isSelected ? " is-selected" : ""}`;
+    btn.setAttribute("aria-pressed", String(isSelected));
+    btn.textContent = sess.label;
+    btn.addEventListener("click", () => {
+      state.selectedSession = isSelected ? null : sess.name;
+      state.visibleCount = PAGE_SIZE;
+      renderSessionChips();
+      renderTopics();
+    });
+    container.appendChild(btn);
+  }
+}
+
+function getFilteredTopics() {
+  const tokens = normalizeForSearch(state.searchQuery)
+    .split(/[\s\u3000]+/)
+    .filter(Boolean);
+
+  const filtered = state.flatTopics.filter((item) => {
+    if (state.selectedTheme && !item.themes.includes(state.selectedTheme)) {
+      return false;
+    }
+    if (state.selectedSession && item.sessionName !== state.selectedSession) {
+      return false;
+    }
+    if (state.selectedCouncilor && item.councilor !== state.selectedCouncilor) {
+      return false;
+    }
+    if (tokens.length > 0) {
+      for (const tok of tokens) {
+        if (!item.searchBlob.includes(tok)) return false;
+      }
+    }
+    return true;
+  });
+
+  if (state.dateSort === "asc") {
+    return [...filtered].sort((a, b) => {
+      const d = a.date.localeCompare(b.date);
+      return d !== 0 ? d : a.cardId.localeCompare(b.cardId);
+    });
+  }
+  return filtered;
+}
+
+function renderActiveFilterBar() {
+  const bar = document.getElementById("active-filter-bar");
+  const clearBtn = document.getElementById("clear-filters");
+  const pills = [];
+
+  if (state.selectedTheme) {
+    const label = state.themeById.get(state.selectedTheme)?.label || state.selectedTheme;
+    pills.push({ key: "theme", text: `テーマ：${label}` });
+  }
+  if (state.selectedSession) {
+    pills.push({ key: "session", text: `定例会：${state.selectedSession}` });
+  }
+  if (state.selectedCouncilor) {
+    pills.push({ key: "councilor", text: `議員：${state.selectedCouncilor}` });
+  }
+  if (state.searchQuery.trim()) {
+    pills.push({ key: "q", text: `キーワード：「${state.searchQuery.trim()}」` });
+  }
+
+  const hasFilters = pills.length > 0;
+  clearBtn.hidden = !hasFilters;
+  bar.hidden = !hasFilters;
+
+  if (!hasFilters) {
+    bar.innerHTML = "";
+    return;
+  }
+
+  const pillsHtml = pills
+    .map(
+      (p) => `
+      <span class="active-pill">
+        <span>${escapeHtml(p.text)}</span>
+        <button type="button" class="pill-remove" data-remove="${p.key}" aria-label="${escapeHtml(p.text)}を解除">×</button>
+      </span>
+    `
+    )
+    .join("");
+
+  bar.innerHTML = `
+    <div class="filter-pills">${pillsHtml}</div>
+    <button type="button" class="btn-secondary" id="bar-clear-btn">条件をクリア</button>
+  `;
+
+  bar.querySelectorAll(".pill-remove").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const k = btn.dataset.remove;
+      if (k === "theme") state.selectedTheme = null;
+      if (k === "session") state.selectedSession = null;
+      if (k === "councilor") state.selectedCouncilor = null;
+      if (k === "q") {
+        state.searchQuery = "";
+        const input = document.getElementById("search-input");
+        if (input) input.value = "";
+      }
+      state.visibleCount = PAGE_SIZE;
+      renderThemeChips();
+      renderSessionChips();
+      renderTopics();
+    });
+  });
+
+  document.getElementById("bar-clear-btn").addEventListener("click", clearAllFilters);
+}
+
+function clearAllFilters() {
+  state.selectedTheme = null;
+  state.selectedSession = null;
+  state.selectedCouncilor = null;
+  state.searchQuery = "";
+  state.visibleCount = PAGE_SIZE;
+  const input = document.getElementById("search-input");
+  if (input) input.value = "";
+  renderThemeChips();
+  renderSessionChips();
+  renderTopics();
+}
+
+function renderEmptyState(listEl) {
+  const indexUrl =
+    state.summaries?.source_index_url ||
+    "https://www.kensakusystem.jp/hirosaki/index.html";
+  const coverage = state.summaries?.coverage_label || "収録期間";
+
+  // Dedicated neutral explanation when filtering by a councilor with 0 general questions
+  if (
+    state.selectedCouncilor &&
+    !state.selectedTheme &&
+    !state.selectedSession &&
+    !state.searchQuery.trim()
+  ) {
+    const cObj = state.councilorByName.get(state.selectedCouncilor);
+    const chairNote =
+      cObj?.council_role === "議長"
+        ? `<p>議長は会議を進める役のため、在任中は一般質問を行わないのが通例です。</p>`
+        : "";
+    listEl.innerHTML = `
+      <div class="empty-state">
+        <p>収録範囲（${escapeHtml(coverage)}の本会議）に、${escapeHtml(state.selectedCouncilor)} 議員の一般質問はありません。</p>
+        <p>このサイトは本会議の一般質問だけを収録しており、委員会での発言や議案の審議などは含みません。</p>
+        ${chairNote}
+        <p>
+          <a href="${escapeHtml(indexUrl)}" target="_blank" rel="noopener noreferrer">
+            弘前市議会の公式会議録検索システムで確認する ↗
+          </a>
+        </p>
+      </div>
+    `;
+    return;
+  }
+
+  listEl.innerHTML = `
+    <div class="empty-state">
+      <p>この条件に当てはまる一般質問は、収録範囲（${escapeHtml(coverage)}）にはありませんでした。</p>
+      <p>別の言葉で探すか、<a href="${escapeHtml(indexUrl)}" target="_blank" rel="noopener noreferrer">公式の会議録検索システム ↗</a> でもお探しいただけます。</p>
+    </div>
+  `;
+}
+
+function renderTopics() {
+  syncUrlState();
+  renderActiveFilterBar();
+
+  const items = getFilteredTopics();
+  const totalCount = state.flatTopics.length;
+  const countEl = document.getElementById("results-count");
+  const listEl = document.getElementById("topics-list");
+  const pagWrap = document.getElementById("pagination-wrap");
+  const loadMoreBtn = document.getElementById("load-more-btn");
+
+  const hasFilters = Boolean(
+    state.selectedTheme ||
+      state.selectedSession ||
+      state.selectedCouncilor ||
+      state.searchQuery.trim()
+  );
+
+  if (countEl) {
+    countEl.textContent = hasFilters
+      ? `${totalCount}件中 ${items.length}件を表示`
+      : `全${totalCount}件を表示`;
+  }
+
+  if (items.length === 0) {
+    pagWrap.hidden = true;
+    renderEmptyState(listEl);
+    return;
+  }
+
+  const visibleItems = items.slice(0, state.visibleCount);
+  const shortNotice =
+    state.summaries?.card_short_notice ||
+    "AIによる参考要約です。正確な内容は公式会議録でご確認ください。";
+  const indexUrl =
+    state.summaries?.source_index_url ||
+    "https://www.kensakusystem.jp/hirosaki/index.html";
+
+  listEl.innerHTML = visibleItems
+    .map((item) => {
+      const themeTagsHtml = item.themes
+        .map((tid) => {
+          const label = state.themeById.get(tid)?.label || tid;
+          return `<span class="card-theme-tag">${escapeHtml(label)}</span>`;
+        })
+        .join("");
+
+      const qListHtml = item.questionPoints
+        .map((pt) => `<li>${escapeHtml(pt)}</li>`)
+        .join("");
+
+      const aContentHtml =
+        item.cityAnswerPoints.length > 0
+          ? `<ul class="qa-list">${item.cityAnswerPoints
+              .map((pt) => `<li>${escapeHtml(pt)}</li>`)
+              .join("")}</ul>`
+          : `<p class="qa-empty">この項目の答弁は、要点にまとめていません。公式会議録でご確認ください。</p>`;
+
+      const monthDay = formatMonthDayJp(item.date);
+      const reportHref = `about.html?card=${encodeURIComponent(item.cardId)}#report`;
+
+      return `
+        <article class="topic-card" id="${escapeHtml(item.cardId)}">
+          <div class="topic-meta">
+            <span>${escapeHtml(formatDateJp(item.date))} 本会議（${escapeHtml(item.sessionName)}）</span>
+            <span>
+              質問：
+              <button type="button" class="councilor-link" data-councilor="${escapeHtml(item.councilor)}">
+                ${escapeHtml(item.councilor)} 議員
+              </button>
+            </span>
+          </div>
+          <h3 class="topic-title">${escapeHtml(item.title)}</h3>
+          <div class="card-themes">${themeTagsHtml}</div>
+          <div class="qa-grid">
+            <div class="qa-box qa-box--question">
+              <h4 class="qa-box-title">質問の要点</h4>
+              <ul class="qa-list">${qListHtml}</ul>
+            </div>
+            <div class="qa-box qa-box--answer">
+              <h4 class="qa-box-title">市の答弁の要点（最初の答弁）</h4>
+              ${aContentHtml}
+            </div>
+          </div>
+          <div class="card-footer">
+            <div class="source-actions">
+              <a class="btn-source" href="${escapeHtml(item.sourceUrl)}" target="_blank" rel="noopener noreferrer">
+                公式会議録を読む ↗
+              </a>
+              <span class="source-fallback">
+                開けない場合：<a href="${escapeHtml(indexUrl)}" target="_blank" rel="noopener noreferrer">会議録検索システム</a>で「${escapeHtml(item.sessionName)} → ${escapeHtml(monthDay)}」を開いてください
+              </span>
+            </div>
+            <div class="card-bottom-row">
+              <p class="card-notice">${escapeHtml(shortNotice)}</p>
+              <div class="card-utility-links">
+                <button type="button" class="btn-text-action" data-copy-card="${escapeHtml(item.cardId)}">
+                  このカードのリンクをコピー
+                </button>
+                <a class="report-link" href="${escapeHtml(reportHref)}">誤りを報告</a>
+              </div>
+            </div>
+          </div>
+        </article>
+      `;
+    })
+    .join("");
+
+  // Bind councilor quick-filter links
+  listEl.querySelectorAll(".councilor-link").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      state.selectedCouncilor = btn.dataset.councilor;
+      state.visibleCount = PAGE_SIZE;
+      renderTopics();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  });
+
+  // Bind copy card link buttons
+  listEl.querySelectorAll("[data-copy-card]").forEach((btn) => {
+    btn.addEventListener("click", async () => {
+      const cardId = btn.dataset.copyCard;
+      const url = `${window.location.origin}${window.location.pathname}#${cardId}`;
+      try {
+        await navigator.clipboard.writeText(url);
+        const orig = btn.textContent;
+        btn.textContent = "コピーしました";
+        setTimeout(() => {
+          btn.textContent = orig;
+        }, 1800);
+      } catch {
+        window.location.hash = cardId;
+      }
+    });
+  });
+
+  // Pagination button
+  const remaining = items.length - visibleItems.length;
+  if (remaining > 0) {
+    const nextBatch = Math.min(PAGE_SIZE, remaining);
+    loadMoreBtn.textContent = `さらに${nextBatch}件表示（残り${remaining}件）`;
+    pagWrap.hidden = false;
+  } else {
+    pagWrap.hidden = true;
+  }
+}
+
+function buildCouncilorCardHtml(c) {
+  const roleBadge = c.council_role
+    ? `<span class="role-badge">${escapeHtml(c.council_role)}</span>`
+    : "";
+  const committees = (c.committees || []).join("・") || "—";
+  const ageRow =
+    c.age_at_election != null && c.age_as_of
+      ? `<div>年齢：${escapeHtml(c.age_at_election)}歳（${escapeHtml(c.age_as_of)}）</div>`
+      : "";
+
+  return `
+    <article class="councilor-card">
+      <div>
+        <div class="councilor-name-row">
+          <h3 class="councilor-name">${escapeHtml(c.display_name || c.name)}</h3>
+          ${roleBadge}
+        </div>
+        <p class="councilor-kana">${escapeHtml(c.kana || "")}</p>
+        <div class="councilor-details">
+          ${ageRow}
+          <div>会派：${escapeHtml(c.faction || "—")}</div>
+          <div>委員会：${escapeHtml(committees)}</div>
+        </div>
+      </div>
+      <div class="councilor-actions">
+        <button type="button" class="btn-link-filter" data-councilor="${escapeHtml(c.name)}">
+          この議員の一般質問を見る
+        </button>
+        <a href="${escapeHtml(c.source_url)}" target="_blank" rel="noopener noreferrer">
+          公式名簿 ↗
+        </a>
+      </div>
+    </article>
+  `;
+}
+
+function buildFormerCouncilorCardHtml(c) {
+  const lastYm = c.last_question_date ? formatYearMonthJp(c.last_question_date) : "";
+  const periodRow = lastYm ? `<div>収録範囲の一般質問：${escapeHtml(lastYm)}まで</div>` : "";
+  return `
+    <article class="councilor-card">
+      <div>
+        <div class="councilor-name-row">
+          <h3 class="councilor-name">${escapeHtml(c.display_name || c.name)}</h3>
+          <span class="role-badge">前議員</span>
+        </div>
+        <div class="councilor-details">
+          ${periodRow}
+        </div>
+      </div>
+      <div class="councilor-actions">
+        <button type="button" class="btn-link-filter" data-councilor="${escapeHtml(c.name)}">
+          この方の一般質問を見る
+        </button>
+      </div>
+    </article>
+  `;
+}
+
+function renderCouncilors() {
+  const meta = state.councilorsMeta || {};
+  const headingEl = document.getElementById("councilors-heading");
+  const subtextEl = document.getElementById("councilors-subtext");
+
+  if (headingEl) {
+    const currentCount = meta.current_count ?? state.councilors.length;
+    const totalSeats = meta.total_seats ?? 28;
+    const vacantSeats = meta.vacant_seats ?? Math.max(0, totalSeats - currentCount);
+    const asOf = meta.as_of ? formatDateJp(meta.as_of) : "";
+    const seatInfo = vacantSeats > 0 ? `定数${totalSeats}・欠員${vacantSeats}` : `定数${totalSeats}`;
+    headingEl.textContent = `現職議員 ${currentCount}名（${seatInfo}${asOf ? `、${asOf}時点` : ""}）`;
+  }
+  if (subtextEl) {
+    subtextEl.textContent =
+      "弘前市議会の公式名簿をもとにした一覧です。並び順に意味はありません。";
+  }
+
+  const container = document.getElementById("councilors-container");
+  if (state.councilorSort === "kana") {
+    container.innerHTML = `<div class="councilors-grid">${state.councilors
+      .map(buildCouncilorCardHtml)
+      .join("")}</div>`;
+  } else {
+    const groups = new Map();
+    for (const c of state.councilors) {
+      const key = c.faction || "その他";
+      if (!groups.has(key)) groups.set(key, []);
+      groups.get(key).push(c);
+    }
+    const sortedEntries = Array.from(groups.entries()).sort(([a], [b]) =>
+      getFactionSortKey(a).localeCompare(getFactionSortKey(b), "ja")
+    );
+    container.innerHTML = sortedEntries
+      .map(
+        ([faction, members]) => `
+        <div class="faction-group">
+          <h3 class="faction-heading">${escapeHtml(faction)}</h3>
+          <div class="councilors-grid">${members.map(buildCouncilorCardHtml).join("")}</div>
+        </div>
+      `
+      )
+      .join("");
+  }
+
+  // Former councilors section
+  const formerSection = document.getElementById("former-councilors-section");
+  const formerSummary = document.getElementById("former-councilors-summary");
+  const formerContainer = document.getElementById("former-councilors-container");
+
+  if (formerSection && state.formerCouncilors.length > 0) {
+    formerSection.hidden = false;
+    formerSummary.textContent = `収録期間中に在任していた方（前議員・${state.formerCouncilors.length}名）`;
+    formerContainer.innerHTML = state.formerCouncilors
+      .map(buildFormerCouncilorCardHtml)
+      .join("");
+  }
+
+  // Bind "この議員の一般質問を見る" buttons across both current & former sections
+  document.querySelectorAll("#view-councilors .btn-link-filter").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      state.selectedCouncilor = btn.dataset.councilor;
+      state.selectedTheme = null;
+      state.selectedSession = null;
+      state.searchQuery = "";
+      state.visibleCount = PAGE_SIZE;
+      const input = document.getElementById("search-input");
+      if (input) input.value = "";
+      renderThemeChips();
+      renderSessionChips();
+      renderTopics();
+      switchTab("topics");
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  });
+}
+
+function focusCardFromHash() {
+  const hash = (window.location.hash || "").replace(/^#/, "");
+  if (!hash) return;
+
+  const items = getFilteredTopics();
+  const idx = items.findIndex((it) => it.cardId === hash);
+  if (idx === -1) return;
+
+  if (idx >= state.visibleCount) {
+    state.visibleCount = idx + PAGE_SIZE;
+    renderTopics();
+  }
+  const el = document.getElementById(hash);
+  if (el) {
+    el.classList.add("is-highlighted");
+    el.scrollIntoView({ behavior: "smooth", block: "start" });
+  }
+}
+
+function bindEvents() {
+  document.querySelectorAll(".nav-tab").forEach((btn) => {
+    btn.addEventListener("click", () => switchTab(btn.dataset.tab));
+  });
+
+  const searchInput = document.getElementById("search-input");
+  searchInput.addEventListener("input", (e) => {
+    const val = e.target.value;
+    clearTimeout(state.searchTimer);
+    state.searchTimer = setTimeout(() => {
+      state.searchQuery = val;
+      state.visibleCount = PAGE_SIZE;
+      renderTopics();
+    }, 200);
+  });
+
+  document.getElementById("clear-filters").addEventListener("click", clearAllFilters);
+
+  document.getElementById("load-more-btn").addEventListener("click", () => {
+    state.visibleCount += PAGE_SIZE;
+    renderTopics();
+  });
+
+  document.querySelectorAll("[data-date-sort]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      state.dateSort = btn.dataset.dateSort;
+      state.visibleCount = PAGE_SIZE;
+      document.querySelectorAll("[data-date-sort]").forEach((b) => {
+        const active = b.dataset.dateSort === state.dateSort;
+        b.classList.toggle("is-active", active);
+        b.setAttribute("aria-pressed", String(active));
+      });
+      renderTopics();
+    });
+  });
+
+  document.querySelectorAll("[data-sort]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      state.councilorSort = btn.dataset.sort;
+      document.querySelectorAll("[data-sort]").forEach((b) => {
+        const active = b.dataset.sort === state.councilorSort;
+        b.classList.toggle("is-active", active);
+        b.setAttribute("aria-pressed", String(active));
+      });
+      renderCouncilors();
+    });
+  });
+
+  const topBtn = document.getElementById("back-to-top");
+  window.addEventListener(
+    "scroll",
+    () => {
+      topBtn.hidden = window.scrollY < 480;
+    },
+    { passive: true }
+  );
+  topBtn.addEventListener("click", () => {
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  });
+}
+
+async function init() {
+  readUrlState();
+  bindEvents();
+
+  const searchInput = document.getElementById("search-input");
+  if (searchInput && state.searchQuery) {
+    searchInput.value = state.searchQuery;
+  }
+  document.querySelectorAll("[data-date-sort]").forEach((b) => {
+    const active = b.dataset.dateSort === state.dateSort;
+    b.classList.toggle("is-active", active);
+    b.setAttribute("aria-pressed", String(active));
+  });
+
+  try {
+    await loadData();
+    renderThemeChips();
+    renderSessionChips();
+    renderTopics();
+    renderCouncilors();
+    switchTab(state.activeTab);
+    focusCardFromHash();
+  } catch (err) {
+    document.getElementById("topics-list").innerHTML = `
+      <div class="empty-state">
+        <p>${escapeHtml(err.message)}</p>
+      </div>
+    `;
+  }
+}
+
+document.addEventListener("DOMContentLoaded", init);

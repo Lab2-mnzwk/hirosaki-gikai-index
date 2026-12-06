@@ -1,0 +1,309 @@
+{
+  "summary_notice": "この文章は、公式の会議録をもとにAIが短く整理した参考情報です。最初の質問と、それに対する市の最初の答弁までを扱っており、正確な内容は弘前市議会の公式会議録でご確認ください。",
+  "source_index_url": "https://www.kensakusystem.jp/hirosaki/cgi-bin3/See.exe?Code=jdos47sfsd973gseoq",
+  "questions": [
+    {
+      "id": "R080306A_q01",
+      "meeting": "令和8年第1回定例会（第4号）",
+      "date": "2026-03-06",
+      "councilor": "志村洋子",
+      "source_url": "https://www.kensakusystem.jp/hirosaki/cgi-bin3/ResultFrame.exe?Code=jdos47sfsd973gseoq&fileName=R080306A&startPos=3634",
+      "topics": [
+        {
+          "item_number": 1,
+          "title": "身寄りのない高齢者の終活支援",
+          "themes": [
+            "welfare-support"
+          ],
+          "question_points": [
+            "身寄りのない高齢者などを対象とする終活支援の内容と利用対象を尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、2026年4月から弘前市社会福祉協議会が、原則65歳以上の身寄りのない市民に無料相談と有料支援を提供すると説明した。有料支援には定期訪問、入退院時の身元保証に代わる支援、亡くなった後の手続などを含むとした。",
+            "市は、同月から、原則65歳以上の市民が緊急連絡先や延命治療に関する意思などを市に登録できる事業を始めると説明した。本人が意思を伝えにくくなった場合などに、関係機関からの照会に応じて情報を提供するとした。"
+          ]
+        },
+        {
+          "item_number": 2,
+          "title": "子どもの肥満予防と食育",
+          "themes": [
+            "health-medical",
+            "children-education"
+          ],
+          "question_points": [
+            "子どもの肥満に関係する要因についての市の考えと、健診や学校での予防の取組を尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、食事や運動に加え、遺伝、社会や生活環境など複数の要因が関係すると説明した。1歳6か月児健診と3歳児健診で対象の子どもの保護者に栄養士が助言し、学校では健康教育や給食を通じた食育を行っているとした。"
+          ]
+        },
+        {
+          "item_number": 3,
+          "title": "防災マップの改訂と配布",
+          "themes": [
+            "disaster-safety"
+          ],
+          "question_points": [
+            "市の防災マップを改訂する理由、活用方法と配布時期を尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、作成から5年が経ち、県による新たな洪水浸水想定区域の指定も予定されているため、2026年度の改訂に向け準備していると説明した。町会加入世帯への配布、学校や市役所窓口での配布、市のウェブサイトへの掲載を予定するとした。"
+          ]
+        },
+        {
+          "item_number": 3,
+          "title": "災害時の物資と避難所の協定",
+          "themes": [
+            "disaster-safety"
+          ],
+          "question_points": [
+            "企業や団体と結んだ災害時応援協定の支援内容と、避難や復旧にどう使うかを尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、食料や水、仮設トイレなどの供給や応急復旧を扱う協定に加え、2025年度に5件の協定を結んだと説明した。復旧用の資機材、畳、被害の状況を把握するための調査、電源車、避難所の間仕切りと段ボールベッドの提供などを取り決めたとした。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R080306A_q02",
+      "meeting": "令和8年第1回定例会（第4号）",
+      "date": "2026-03-06",
+      "councilor": "工藤裕介",
+      "source_url": "https://www.kensakusystem.jp/hirosaki/cgi-bin3/ResultFrame.exe?Code=jdos47sfsd973gseoq&fileName=R080306A&startPos=30793",
+      "topics": [
+        {
+          "item_number": 1,
+          "title": "学校給食の地元産・有機食材",
+          "themes": [
+            "children-education",
+            "agriculture"
+          ],
+          "question_points": [
+            "給食への地元産品や有機農産物の利用状況と今後の考えを尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、2024年度の給食食材は弘前産が14％で、弘前産を含む青森県産が64％だったと説明した。地元食材を使う給食の日や、規格外の野菜の利用を行っているとした。",
+            "市は、2026年度の1食当たり予算を小学校340円、中学校380円とし、有機農産物の使用は価格を踏まえて検討する必要があると説明した。"
+          ]
+        },
+        {
+          "item_number": 1,
+          "title": "給食食材と地元業者からの購入",
+          "themes": [
+            "agriculture",
+            "children-education"
+          ],
+          "question_points": [
+            "農家や地元食品加工業者からの給食食材・加工品の調達方法を尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、米・パン・牛乳は青森県学校給食会、弘前産ジャガイモは市内業者から購入し、ほかの約150品目は市内12者と県内のほかの4者による入札で決めていると説明した。りんごジュースの契約を給食センターごとに分ける案などを検討するとした。"
+          ]
+        },
+        {
+          "item_number": 2,
+          "title": "世代に応じた健診と健康づくり",
+          "themes": [
+            "health-medical"
+          ],
+          "question_points": [
+            "総合計画の「ひとの健康」で実施した取組と、市民の健康や健診の状況を尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、20代・30代の健診や高齢者の介護予防運動を行い、弘前大学と連携した岩木健康増進プロジェクトの対象を市内全域に広げていると説明した。ヒロロに健診の常設拠点を設け、地域や職場での出張健診も行っているとした。",
+            "市は、健診と食事・運動のプログラムを組み合わせる民間委託事業を始め、2024年度の国保の特定健診の受診率は上がったと説明した。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R080306A_q03",
+      "meeting": "令和8年第1回定例会（第4号）",
+      "date": "2026-03-06",
+      "councilor": "松橋武史",
+      "source_url": "https://www.kensakusystem.jp/hirosaki/cgi-bin3/ResultFrame.exe?Code=jdos47sfsd973gseoq&fileName=R080306A&startPos=67295",
+      "topics": [
+        {
+          "item_number": 1,
+          "title": "市長選への立候補表明",
+          "themes": [
+            "city-government"
+          ],
+          "question_points": [
+            "市長が3期目への立候補を決めた時期を尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、国の経済対策への対応や2026年度予算の編成に区切りがついた段階で、4月の市長選への立候補を表明したと説明した。"
+          ]
+        },
+        {
+          "item_number": 1,
+          "title": "総合計画と中心市街地の取組",
+          "themes": [
+            "city-government",
+            "community-facilities"
+          ],
+          "question_points": [
+            "市長が2期8年間の市政運営で行った主な施策を尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、総合計画について審議会で市民や専門家の意見を聞き、毎年度、事業の進み具合を確認してきたと説明した。企業立地の計画に基づく産業団地の整備や、第3期の中心市街地活性化基本計画の策定に着手したとした。"
+          ]
+        },
+        {
+          "item_number": 1,
+          "title": "学校の設備と子どもの医療費",
+          "themes": [
+            "children-education",
+            "health-medical"
+          ],
+          "question_points": [
+            "市長が2期8年間の市政運営で行った主な施策を尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、市立小中学校の教室や保健室などに冷房を設け、児童生徒に1人1台の端末を配備したと説明した。子どもの医療費は所得制限を撤廃し、18歳になる年度末までの保険診療分を無償とした。"
+          ]
+        },
+        {
+          "item_number": 1,
+          "title": "家庭ごみの指定袋と資源化",
+          "themes": [
+            "waste-environment-animals"
+          ],
+          "question_points": [
+            "市長が2期8年間の市政運営で行った主な施策を尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、予定していた家庭ごみの指定袋制度の導入を取りやめ、ごみの減量と資源化に取り組んだと説明した。"
+          ]
+        },
+        {
+          "item_number": 1,
+          "title": "パートナーシップ宣誓制度",
+          "themes": [
+            "rights-peace"
+          ],
+          "question_points": [
+            "市長が2期8年間の市政運営で行った主な施策を尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、性的少数者を対象としたパートナーシップ宣誓制度を導入したと説明した。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R080306A_q04",
+      "meeting": "令和8年第1回定例会（第4号）",
+      "date": "2026-03-06",
+      "councilor": "木村隆洋",
+      "source_url": "https://www.kensakusystem.jp/hirosaki/cgi-bin3/ResultFrame.exe?Code=jdos47sfsd973gseoq&fileName=R080306A&startPos=98889",
+      "topics": [
+        {
+          "item_number": 1,
+          "title": "2026年度予算案の組み方",
+          "themes": [
+            "city-government"
+          ],
+          "question_points": [
+            "市長選を控えた2026年度一般会計予算案をどのような方針で編成したかを尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、人件費や公共施設の維持費などに、総合計画に位置づけた新規・拡充事業の経費も加え、骨格予算として編成したと説明した。総額は前年度883億7,000万円に対して862億9,000万円とした。"
+          ]
+        },
+        {
+          "item_number": 2,
+          "title": "歴史的建物の宿泊利用と協定",
+          "themes": [
+            "parks-tourism-culture"
+          ],
+          "question_points": [
+            "歴史的建物を観光に使うための連携協定を終えることになった経緯を尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、市、プロクレアグループ、弘前商工会議所で、点在する歴史的建物を宿泊施設として使う案を調査したと説明した。調査が一区切りつき、2026年2月19日に2025年度末で協定を終えると合意し、調査結果を飲食や物販も含む活用の検討に生かすとした。"
+          ]
+        },
+        {
+          "item_number": 3,
+          "title": "健康づくりの健診と運動教室",
+          "themes": [
+            "health-medical"
+          ],
+          "question_points": [
+            "健康都市弘前の計画で実施した健康づくりの取組を尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、弘前大学との岩木健康増進プロジェクト健診の対象を市全域に広げ、ヒロロにQOL健診の常設拠点を設けたと説明した。地域や企業での出張健診のほか、運動教室や、健診と食事・運動を組み合わせるプログラムを実施しているとした。"
+          ]
+        },
+        {
+          "item_number": 3,
+          "title": "旧市立病院のまちなか拠点",
+          "themes": [
+            "community-facilities",
+            "health-medical",
+            "welfare-support"
+          ],
+          "question_points": [
+            "健康都市弘前の計画に基づき、これまで市が実施した取組を尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、健康や福祉、多世代の交流などの機能を集めるため、2024年度から旧市立病院の改修工事を行い、施設の利用開始に向け準備していると説明した。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R080306A_q05",
+      "meeting": "令和8年第1回定例会（第4号）",
+      "date": "2026-03-06",
+      "councilor": "工藤光志",
+      "source_url": "https://www.kensakusystem.jp/hirosaki/cgi-bin3/ResultFrame.exe?Code=jdos47sfsd973gseoq&fileName=R080306A&startPos=131791",
+      "topics": [
+        {
+          "item_number": 1,
+          "title": "前の冬と今冬の除排雪費",
+          "themes": [
+            "snow-roads-transit"
+          ],
+          "question_points": [
+            "前の冬と今冬の除排雪費の内訳や増額の理由についての市の見解を尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、前の冬の除排雪予算は補正後25億円、今冬は補正後28億円と説明した。うち除排雪業務の経費は約15億2,000万円から約19億円となり、降雪状況や物価、人件費に伴う作業単価の上昇などを理由に挙げた。"
+          ]
+        },
+        {
+          "item_number": 2,
+          "title": "学校教育の方針と学びの環境",
+          "themes": [
+            "children-education"
+          ],
+          "question_points": [
+            "教育長の義務教育に関する方針と、学校教育や学ぶ環境を整えた施策を尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、地域の歴史や文化も使って、自ら考える力や他者と協力する力を育てる方針を学校に示したと説明した。発達に配慮が必要な子どもへの対応、学校給食の無償化やアレルギー対応食、小中一体型の石川の校舎整備などを行ったとした。"
+          ]
+        },
+        {
+          "item_number": 2,
+          "title": "図書館と郷土の文化財の活用",
+          "themes": [
+            "parks-tourism-culture",
+            "children-education"
+          ],
+          "question_points": [
+            "教育長が就任時から掲げた義務教育の方針と、それを踏まえた施策を尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、図書館システムを更新し、市立小学校の5・6年生向けに大森勝山遺跡や堀越城跡などの見学会を実施したと説明した。旧弘前偕行社も公開し、貸館として利用できるようにしたとした。"
+          ]
+        }
+      ]
+    }
+  ]
+}

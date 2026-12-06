@@ -1,0 +1,314 @@
+{
+  "summary_notice": "この文章は、公式の会議録をもとにAIが短く整理した参考情報です。最初の質問と、それに対する市の最初の答弁までを扱っており、正確な内容は弘前市議会の公式会議録でご確認ください。",
+  "source_index_url": "https://www.kensakusystem.jp/hirosaki/cgi-bin3/See.exe?Code=jdos47sfsd973gseoq",
+  "questions": [
+    {
+      "id": "R070909A_q01",
+      "meeting": "令和7年第3回定例会（第2号）",
+      "date": "2025-09-09",
+      "councilor": "志村洋子",
+      "source_url": "https://www.kensakusystem.jp/hirosaki/cgi-bin3/ResultFrame.exe?Code=jdos47sfsd973gseoq&fileName=R070909A&startPos=3627",
+      "topics": [
+        {
+          "item_number": 1,
+          "title": "プラスチック資源の出し方",
+          "themes": [
+            "waste-environment-animals"
+          ],
+          "question_points": [
+            "プラスチック資源の分別開始に向けた準備、収集回数や袋、外国人住民への案内を尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、2026年4月からプラスチック製品などを分別して週1回集める予定で、無色透明の袋を使う方法を検討していると説明した。ごみ収集アプリは2025年7月に英語に対応させ、町会の説明会や配布物でも周知するとした。"
+          ]
+        },
+        {
+          "item_number": 2,
+          "title": "中央分離帯と歩道の植栽",
+          "themes": [
+            "snow-roads-transit",
+            "waste-environment-animals"
+          ],
+          "question_points": [
+            "道路の植樹帯が果たす役割、中央分離帯の植栽の管理と今後の対応を尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、道路の緑化には車線を分けたり視線を誘導したりする役割があり、住民団体や企業による清掃や植栽も支援していると説明した。中央分離帯ではラベンダーを植える土や時期を変えてきたほか、一部区間で別の植物を試すとした。"
+          ]
+        },
+        {
+          "item_number": 3,
+          "title": "城北公園交通広場の再整備",
+          "themes": [
+            "community-facilities",
+            "children-education"
+          ],
+          "question_points": [
+            "城北公園交通広場の再整備を行う経緯と工事・利用開始の時期を尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、開園から45年以上経過し、利用者から自転車練習や休憩場所の要望があったと説明した。有料施設の延べ利用は2019年度約2万9,000人、2024年度約3万8,000人とした。",
+            "市は、2025年度に基本計画と詳細設計を進め、2026〜2027年度に工事を行い、2028年度の利用開始を予定すると説明した。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R070909A_q02",
+      "meeting": "令和7年第3回定例会（第2号）",
+      "date": "2025-09-09",
+      "councilor": "松橋武史",
+      "source_url": "https://www.kensakusystem.jp/hirosaki/cgi-bin3/ResultFrame.exe?Code=jdos47sfsd973gseoq&fileName=R070909A&startPos=37189",
+      "topics": [
+        {
+          "item_number": 1,
+          "title": "下水道の管理と民間委託",
+          "themes": [
+            "other"
+          ],
+          "question_points": [
+            "下水道事業で官民連携を導入する目的と、更新計画を支援する方式を選んだ理由を尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、施設の運営権を市に残し、民間事業者が既存施設の状態把握や更新計画案づくりを支援する方式を想定していると説明した。工事まで委ねる方式には予算を伴う長期の更新計画が必要で、市はまず点検と計画づくりを進めるとした。"
+          ]
+        },
+        {
+          "item_number": 2,
+          "title": "公共施設の時間単位の貸出し",
+          "themes": [
+            "community-facilities",
+            "city-government"
+          ],
+          "question_points": [
+            "公共施設を1時間単位で借りられるようにするための条例や利用ルールの見直しを尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、貸館を行う市の104施設347室のうち、数時間単位が12施設64室、午前・午後などの時間帯単位が13施設49室と説明した。施設ごとに利用時間や条例改正の時期を検討し、指定管理者とも協議するとした。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R070909A_q03",
+      "meeting": "令和7年第3回定例会（第2号）",
+      "date": "2025-09-09",
+      "councilor": "野村太郎",
+      "source_url": "https://www.kensakusystem.jp/hirosaki/cgi-bin3/ResultFrame.exe?Code=jdos47sfsd973gseoq&fileName=R070909A&startPos=50895",
+      "topics": [
+        {
+          "item_number": 1,
+          "title": "大鰐線休止後のバスとタクシー",
+          "themes": [
+            "snow-roads-transit"
+          ],
+          "question_points": [
+            "弘南鉄道大鰐線の代替交通の候補と検討の進み具合を尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、既存バスの経路変更や、バスと乗合タクシーを組み合わせる案を県や事業者と検討していると説明した。2026年度中に本数や時刻表などを公表し、2028年4月からの代替交通を目指すとした。"
+          ]
+        },
+        {
+          "item_number": 2,
+          "title": "市街地のクマ出没と被害防止",
+          "themes": [
+            "disaster-safety"
+          ],
+          "question_points": [
+            "市内でクマの被害を防ぐために行っている取組を尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、2025年8月末時点で目撃86件、捕獲103頭で、2023年度の同時期と比べてそれぞれ約1.4倍、約1.8倍と説明した。大和沢で人身被害があり、福村・福田地区でも目撃されたため、関係機関の会議を開き、対策担当の職員を増やしたとした。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R070909A_q04",
+      "meeting": "令和7年第3回定例会（第2号）",
+      "date": "2025-09-09",
+      "councilor": "蛯名正樹",
+      "source_url": "https://www.kensakusystem.jp/hirosaki/cgi-bin3/ResultFrame.exe?Code=jdos47sfsd973gseoq&fileName=R070909A&startPos=78015",
+      "topics": [
+        {
+          "item_number": 1,
+          "title": "幹線農道の除雪と相談窓口",
+          "themes": [
+            "agriculture"
+          ],
+          "question_points": [
+            "昨冬の雪害を受けた幹線農道の除雪開始時期、農家への支援と相談先を尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、従来1月下旬だった幹線農道の除雪委託契約を12月中に結び、前の冬は直営分の完了が4月4日だったため、次は3月中旬の完了を目標としたと説明した。作業予定を公表し、農村整備課に相談窓口を設けるとした。"
+          ]
+        },
+        {
+          "item_number": 1,
+          "title": "生活道路の除雪時刻と作業区域",
+          "themes": [
+            "snow-roads-transit"
+          ],
+          "question_points": [
+            "夜明け前の大雪に備えた道路の除排雪や作業区域の見直し、県との分担を尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、午前1時出動の方式では未明や明け方の雪に対応しづらいため、事業者や住民の意見を踏まえて開始時刻と作業区域を見直すと説明した。県道と市道の出動基準の統一は難しいため、交差点の排雪で県と連携を続けるとした。"
+          ]
+        },
+        {
+          "item_number": 2,
+          "title": "保護猫と飼い主の相談",
+          "themes": [
+            "waste-environment-animals"
+          ],
+          "question_points": [
+            "保護猫や飼い主のいない猫への市の支援と、今後の相談対応を尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、県の動物愛護事業を広報し、多頭飼育や飼い主のいない猫の餌やりの情報を県の弘前の相談窓口につないでいると説明した。飼い主が亡くなった場合などの相談窓口を検討しているとした。"
+          ]
+        },
+        {
+          "item_number": 3,
+          "title": "宿泊税の使い道と公表",
+          "themes": [
+            "parks-tourism-culture",
+            "city-government"
+          ],
+          "question_points": [
+            "宿泊税を何に使うかを定める条例、事業の計画と使い道の確認方法を尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、宿泊税を観光施策に使う目的税とし、夜の観光、観光事業者の研修、観光施設のトイレや案内板の整備などを例に挙げたと説明した。当年度の対象事業に充てることを基本とし、使い道を毎年度公表して決算と合わせて議会に報告するとした。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R070909A_q05",
+      "meeting": "令和7年第3回定例会（第2号）",
+      "date": "2025-09-09",
+      "councilor": "樋川篤子",
+      "source_url": "https://www.kensakusystem.jp/hirosaki/cgi-bin3/ResultFrame.exe?Code=jdos47sfsd973gseoq&fileName=R070909A&startPos=105642",
+      "topics": [
+        {
+          "item_number": 1,
+          "title": "子どもの主体性を育てる授業",
+          "themes": [
+            "children-education"
+          ],
+          "question_points": [
+            "子どもが自ら考え、周囲と協力する力を育てる教育の方針を尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、主体性や粘り強さ、協働力などを育てる取組を各校で進めていると説明した。校長向けと教員向けの研修を行い、2025年11月にはコミュニケーションを扱う研修も予定するとした。"
+          ]
+        },
+        {
+          "item_number": 1,
+          "title": "学校の体育館と校庭の開放",
+          "themes": [
+            "community-facilities",
+            "children-education"
+          ],
+          "question_points": [
+            "地域の団体に学校施設を開放している学校数、利用時間の決め方と利用状況を尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、2025年度は小学校32校中30校、中学校16校中11校で体育館や校庭などを開放し、計290団体が登録したと説明した。各校と利用団体で構成する委員会が利用時間帯やルールを決めるとした。"
+          ]
+        },
+        {
+          "item_number": 2,
+          "title": "身寄りのない人の終活相談",
+          "themes": [
+            "welfare-support"
+          ],
+          "question_points": [
+            "身寄りのない単身者などへの終活支援と、相談体制の整備方針を尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、弘前市社会福祉協議会に委託して相談・調整窓口を整備していると説明した。身元保証に代わる支援、日常生活や死後の手続、葬儀費用などを事前に預ける仕組みを組み合わせ、2026年度の提供開始を目指すとした。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R070909A_q06",
+      "meeting": "令和7年第3回定例会（第2号）",
+      "date": "2025-09-09",
+      "councilor": "工藤裕介",
+      "source_url": "https://www.kensakusystem.jp/hirosaki/cgi-bin3/ResultFrame.exe?Code=jdos47sfsd973gseoq&fileName=R070909A&startPos=140795",
+      "topics": [
+        {
+          "item_number": 1,
+          "title": "ロマントピアの宿泊施設",
+          "themes": [
+            "parks-tourism-culture"
+          ],
+          "question_points": [
+            "星と森のロマントピアの運営の経緯と、宿泊機能の今後の検討状況や観光への影響を尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、施設の譲渡を含めて約40事業者と意見交換したが、譲渡希望者はいなかったと説明した。市内の宿泊施設は5年前より7施設少ない52施設、客室は239室少ない2,102室で、同施設の宿泊を継続できなければさらに29室減ると見込んだとした。"
+          ]
+        },
+        {
+          "item_number": 1,
+          "title": "ロマントピアの遊び場と交流",
+          "themes": [
+            "community-facilities",
+            "children-education"
+          ],
+          "question_points": [
+            "ロマントピアを地域住民と子育て世帯の居場所として使う考えを尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、温水プールや天文台などが地域住民や学校行事に使われる一方、運営費や設備の改修が必要と説明した。近隣町会などと意見を交換し、現在の管理者が運営を続けられない場合の施設利用について検討するとした。"
+          ]
+        },
+        {
+          "item_number": 2,
+          "title": "通学路やバス路線の雪対策",
+          "themes": [
+            "snow-roads-transit"
+          ],
+          "question_points": [
+            "前の冬の豪雪を踏まえた幹線道路・バス路線・通学路の除排雪計画を尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、歩道のない通学路やバス路線など、すれ違いにくい場所を重点箇所とし、見回りと拡幅・排雪を行っていると説明した。重点箇所の追加や、県と市町村間の除排雪情報・機材の共有も検討するとした。"
+          ]
+        },
+        {
+          "item_number": 2,
+          "title": "自力での除雪が難しい世帯",
+          "themes": [
+            "welfare-support"
+          ],
+          "question_points": [
+            "除雪が難しい世帯への支援、雪の相談先と地域や学生の協力を尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、社会福祉協議会への補助で高齢者や障がいのある人の家の出入口の除雪を支援していると説明した。雪の問合せ窓口の一本化を検討し、学生の除雪ボランティアや有償作業の仲介も周知するとした。"
+          ]
+        },
+        {
+          "item_number": 2,
+          "title": "冬の農道除雪の前倒し",
+          "themes": [
+            "agriculture"
+          ],
+          "question_points": [
+            "前の冬の豪雪を踏まえた、今冬の除排雪計画の全体像を尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、幹線農道の除雪委託契約を早め、直営の作業が遅れる見込みの場合は一部を事業者に任せると説明した。農家による除雪に報奨金を出し、幹線農道の作業予定も公表するとした。"
+          ]
+        }
+      ]
+    }
+  ]
+}

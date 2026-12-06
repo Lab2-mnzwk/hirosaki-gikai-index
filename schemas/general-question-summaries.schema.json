@@ -1,0 +1,147 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "弘前市議会の一般質問要約",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["summary_notice", "source_index_url", "questions"],
+  "properties": {
+    "summary_notice": {
+      "$ref": "#/$defs/text",
+      "description": "全カード共通の固定文（質問ごとに生成しない）。「この文章は、公式の会議録をもとにAIが短く整理した参考情報です。最初の質問と、それに対する市の最初の答弁までを扱っており、正確な内容は弘前市議会の公式会議録でご確認ください。」を使用する。"
+    },
+    "source_index_url": {
+      "$ref": "#/$defs/https_url",
+      "description": "個別リンクで本文を表示できないときの公式会議録検索ページ。"
+    },
+    "questions": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/general_question" }
+    }
+  },
+  "$defs": {
+    "text": { "type": "string", "minLength": 1 },
+    "https_url": { "type": "string", "format": "uri", "pattern": "^https://" },
+    "theme": {
+      "oneOf": [
+        {
+          "const": "children-education",
+          "title": "子育て・学校・大学",
+          "description": "入れる：産後のケア、虐待の相談、宿題、学校に行きづらい子ども、先生の勤務、学生。入れない：市役所職員の残業。"
+        },
+        {
+          "const": "health-medical",
+          "title": "医療・健康",
+          "description": "入れる：インフルエンザ、健診、病院。入れない：産後ケアの主タグ（子育て側。健康は併記可）。"
+        },
+        {
+          "const": "welfare-support",
+          "title": "介護・障がい・生活相談",
+          "description": "入れる：市民向けの介護、障がい福祉、給付、犯罪被害の見舞金や相談。入れない：市役所の障がい者雇用。"
+        },
+        {
+          "const": "snow-roads-transit",
+          "title": "雪・道路・交通",
+          "description": "入れる：除排雪、道路、バスの乗り放題、タクシーの配車。入れない：りんごの雪害。"
+        },
+        {
+          "const": "agriculture",
+          "title": "りんご・農業",
+          "description": "入れる：りんご、米、資材、農地、木の雪害、園地の鳥獣害。入れない：道路の除雪。"
+        },
+        {
+          "const": "waste-environment-animals",
+          "title": "ごみ・環境・動物",
+          "description": "入れる：分別、無色の袋、飼い主のいない猫。入れない：クマの出没。"
+        },
+        {
+          "const": "parks-tourism-culture",
+          "title": "公園・まつり・観光",
+          "description": "入れる：弘前公園、さくらまつり、ぼんぼり、岩木山・相馬の観光。入れない：学校のプール、廃校、町会。"
+        },
+        {
+          "const": "community-facilities",
+          "title": "町会・地域の施設",
+          "description": "入れる：町会、地域の運営、廃校、スポーツ施設、学校のプール。入れない：弘前公園そのもの。"
+        },
+        {
+          "const": "disaster-safety",
+          "title": "災害・身の安全",
+          "description": "入れる：地震・豪雪・感染症への体制、防犯、市街地のクマ、人への被害。入れない：園地の食害だけの話。"
+        },
+        {
+          "const": "rights-peace",
+          "title": "人権・平和・男女共同参画",
+          "description": "入れる：憲法と平和の取組、男女共同参画、生理用品、施設を使う女性の視点。入れない：1枚のカードに平和と男女の話題を一緒に載せること。"
+        },
+        {
+          "const": "city-government",
+          "title": "市役所の仕事・市の計画",
+          "description": "入れる：計画の作り方、窓口、残業、暴言対応、1年任期の職員、市役所の障がい者雇用。入れない：先生の勤務、災害対応の中身、市民向け福祉。"
+        },
+        {
+          "const": "other",
+          "title": "その他",
+          "description": "入れる：上の11テーマのどれにも当てはまらない話題。入れない：既存11テーマに該当する話題。"
+        }
+      ]
+    },
+    "general_question": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "meeting", "date", "councilor", "source_url", "topics"],
+      "properties": {
+        "id": { "$ref": "#/$defs/text", "description": "一般質問の識別子。" },
+        "meeting": { "$ref": "#/$defs/text", "description": "会議名と号数の表示名。" },
+        "date": { "type": "string", "format": "date" },
+        "councilor": { "$ref": "#/$defs/text", "description": "質問した議員の氏名。" },
+        "source_url": {
+          "$ref": "#/$defs/https_url",
+          "description": "この一般質問の開始位置を示す公式会議録URL。各トピックの表示から参照する。"
+        },
+        "topics": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "$ref": "#/$defs/topic" },
+          "description": "通告順に並べる。1つの大項目に別の暮らしのテーマが同居する場合はカードを分け、item_numberは同じ番号のままとする。"
+        }
+      }
+    },
+    "topic": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["item_number", "title", "themes", "question_points", "city_answer_points"],
+      "properties": {
+        "item_number": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "通告上の大項目番号。1つの大項目を複数カードに分けた場合も元の番号を保持する。"
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 20,
+          "description": "暮らしの場面が分かる名詞句。20字以内。「強化」「推進」「課題」「あるべき姿」は使わない。"
+        },
+        "themes": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": { "$ref": "#/$defs/theme" },
+          "description": "質問・答弁で実質的に扱うテーマID。各テーマの「入れない」条件に反するタグは付けない。"
+        },
+        "question_points": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "$ref": "#/$defs/text" },
+          "description": "議員が尋ねたことだけを「〜を尋ねた」で話題順に書く。議員の評価・比喩・答弁が確認していない百分比は入れない。"
+        },
+        "city_answer_points": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/text" },
+          "description": "市が述べた数値・制度・手続だけを「市は〜と説明した」「〜するとした」で書く。決意や危機感は落とす。市が対で述べた比較数字は片側だけにしない。確認できなければ空配列。"
+        }
+      }
+    }
+  }
+}

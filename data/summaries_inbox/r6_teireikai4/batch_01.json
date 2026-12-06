@@ -1,0 +1,249 @@
+{
+  "summary_notice": "この文章は、公式の会議録をもとにAIが短く整理した参考情報です。最初の質問と、それに対する市の最初の答弁までを扱っており、正確な内容は弘前市議会の公式会議録でご確認ください。",
+  "source_index_url": "https://www.kensakusystem.jp/hirosaki/cgi-bin3/See.exe?Code=jdos47sfsd973gseoq",
+  "questions": [
+    {
+      "id": "R061210A_q01",
+      "meeting": "令和6年第4回定例会（第2号）",
+      "date": "2024-12-10",
+      "councilor": "工藤裕介",
+      "source_url": "https://www.kensakusystem.jp/hirosaki/cgi-bin3/ResultFrame.exe?Code=jdos47sfsd973gseoq&fileName=R061210A&startPos=3695",
+      "topics": [
+        {
+          "item_number": 1,
+          "title": "市の工事や委託の入札方法",
+          "themes": [
+            "city-government"
+          ],
+          "question_points": [
+            "市が工事や業務委託の契約相手を決める入札方式とそれぞれの内容を尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、工事などの内容に応じて一般競争入札、指名競争入札、随意契約を使うと説明した。",
+            "土木一式工事では、原則として予定価格500万円以上は一般競争入札、500万円未満は指名競争入札を用い、130万円以下では随意契約を用いるとした。"
+          ]
+        },
+        {
+          "item_number": 2,
+          "title": "下水道の管理と官民連携",
+          "themes": [
+            "city-government"
+          ],
+          "question_points": [
+            "下水道で民間事業者と連携するウオーターPPPの導入検討を尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、2027年度以降の下水道改築に対する国庫補助の要件を踏まえ、2024年度に国の支援を使って導入可能性調査を始めたと説明した。",
+            "老朽施設の更新や災害時の対応を含め、連携方式とリスクを検討するとした。"
+          ]
+        },
+        {
+          "item_number": 3,
+          "title": "岩木山の登山記念と登山道整備",
+          "themes": [
+            "parks-tourism-culture"
+          ],
+          "question_points": [
+            "登山の記念となる「山印」を販売し、収益を岩木山の登山道や環境の整備に活用できるかを尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、他地域で山印の収益を登山道や山小屋の整備費に充てた例があり、岩木山観光協会などに事例を知らせると説明した。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R061210A_q02",
+      "meeting": "令和6年第4回定例会（第2号）",
+      "date": "2024-12-10",
+      "councilor": "志村洋子",
+      "source_url": "https://www.kensakusystem.jp/hirosaki/cgi-bin3/ResultFrame.exe?Code=jdos47sfsd973gseoq&fileName=R061210A&startPos=32277",
+      "topics": [
+        {
+          "item_number": 1,
+          "title": "医療的ケア児の預かりと家族支援",
+          "themes": [
+            "children-education",
+            "welfare-support"
+          ],
+          "question_points": [
+            "日常的に医療的ケアが必要な子どもの預かりと、家族が休息を取るために利用できるサービスを尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、2024年11月時点で訪問看護が4か所、放課後等デイサービスと児童発達支援が各5か所で利用でき、市内の短期入所や日中一時支援に受け入れ先はなかったと説明した。",
+            "ヒロロの2024年度の障がい福祉イベントで医療的ケア児に関する展示を行うとした。"
+          ]
+        },
+        {
+          "item_number": 2,
+          "title": "複数の生活の悩みを受ける相談",
+          "themes": [
+            "welfare-support"
+          ],
+          "question_points": [
+            "介護、障がい、子育て、生活困窮などが重なる世帯を支援する事業と市の準備を尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、既存の相談窓口や支援機関が分野を越えて連携するため、2024年度に福祉部、健康こども部、教育委員会による準備委員会を設けたと説明した。",
+            "各窓口の対応や民間の地域活動を調べ、複数の問題を抱える世帯を支援する体制を検討しているとした。"
+          ]
+        },
+        {
+          "item_number": 3,
+          "title": "地域の防犯カメラと見守り",
+          "themes": [
+            "disaster-safety"
+          ],
+          "question_points": [
+            "市の防犯カメラや地域の見守りの取組と今後の方針を尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、弘前大学周辺や市立小中学校、東地区などに防犯カメラを設置し、住民と設置場所を検討してきたと説明した。",
+            "県に防犯カメラ整備の財政支援を求め、警察や地域住民と防犯対策を続けるとした。"
+          ]
+        },
+        {
+          "item_number": 4,
+          "title": "結婚を希望する人の出会い支援",
+          "themes": [
+            "children-education"
+          ],
+          "question_points": [
+            "結婚を希望する若者への支援、利用実績と今後の取組を尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、圏域8市町村でひろさき広域出愛サポートセンターを設け、18歳以上60歳未満の独身者に登録制のお見合いやイベントを提供していると説明した。",
+            "2014年度の事業開始から2024年11月までにお見合い903件のうち483件で連絡先を交換し、37組が成婚したとした。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R061210A_q03",
+      "meeting": "令和6年第4回定例会（第2号）",
+      "date": "2024-12-10",
+      "councilor": "野村太郎",
+      "source_url": "https://www.kensakusystem.jp/hirosaki/cgi-bin3/ResultFrame.exe?Code=jdos47sfsd973gseoq&fileName=R061210A&startPos=64867",
+      "topics": [
+        {
+          "item_number": 1,
+          "title": "大鰐線の運行継続を巡る協議",
+          "themes": [
+            "snow-roads-transit"
+          ],
+          "question_points": [
+            "弘南鉄道が大鰐線の運行継続は難しいと説明するまでの経緯と市の対応を尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、会社が2024年9月末に経営計画の見直し案を示し、市は収支目標の根拠などを求めたと説明した。",
+            "11月27日に会社から赤字や人員不足などで運行継続は難しいとの説明があり、会社は2027年度末まで運行する意向で、市は国・県と休止時期や代替交通を協議するとした。"
+          ]
+        },
+        {
+          "item_number": 2,
+          "title": "百沢と相馬のスキー場利用",
+          "themes": [
+            "community-facilities"
+          ],
+          "question_points": [
+            "岩木山百沢とそうまロマントピアのスキー場の利用、学校の教室や競技団体の練習状況を尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、2023年度の利用者が岩木山百沢31万6903人で前年度より5万4937人増、そうまロマントピア9万4823人で5万6774人減だったと説明した。",
+            "小学校の教室は百沢で25校・延べ2464人、そうまロマントピアで4校・延べ1310人が利用し、百沢では市内の競技団体が平日に練習したとした。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R061210A_q04",
+      "meeting": "令和6年第4回定例会（第2号）",
+      "date": "2024-12-10",
+      "councilor": "成田大介",
+      "source_url": "https://www.kensakusystem.jp/hirosaki/cgi-bin3/ResultFrame.exe?Code=jdos47sfsd973gseoq&fileName=R061210A&startPos=91395",
+      "topics": [
+        {
+          "item_number": 1,
+          "title": "身寄りのない高齢者の相談窓口",
+          "themes": [
+            "welfare-support"
+          ],
+          "question_points": [
+            "身寄りのない高齢者の身元保証、生活上の手続、終活を支える市の方針を尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、見守り、財産管理、終活や死後の手続を市内の事業者と調整できる相談窓口を整備し、支援をまとめて契約できる体制も検討すると説明した。",
+            "エンディングノート「これからノート」に記した本人の希望などを市に登録する事業の準備を進めるとした。"
+          ]
+        },
+        {
+          "item_number": 2,
+          "title": "フレンドシップルームの通室支援",
+          "themes": [
+            "children-education"
+          ],
+          "question_points": [
+            "学校に通いづらい児童生徒を支援するフレンドシップルームの経緯と利用方法を尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、1993年に学校適応指導教室として開き、総合学習センターへ移転した後に現在の名称に変えたと説明した。",
+            "学校や保護者からの相談を受け、面談・見学・体験通室を経て、個別の学習や体験活動を支援し、岩木地区でも出張での取組を試すとした。"
+          ]
+        },
+        {
+          "item_number": 3,
+          "title": "パートナーと家族の宣誓制度",
+          "themes": [
+            "rights-peace"
+          ],
+          "question_points": [
+            "性的マイノリティに関する市の取組と、新たなファミリーシップの内容を尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、市の書類の性別欄見直しや企業登録制度に取り組み、2024年12月10日からパートナーシップ宣誓書受領証に法律上の親や子も記載できるようにしたと説明した。",
+            "住所要件を、双方が市内在住または3か月以内に転入予定であることから、いずれか一方がこの条件を満たせばよい形に改めたとした。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R061210A_q05",
+      "meeting": "令和6年第4回定例会（第2号）",
+      "date": "2024-12-10",
+      "councilor": "松橋武史",
+      "source_url": "https://www.kensakusystem.jp/hirosaki/cgi-bin3/ResultFrame.exe?Code=jdos47sfsd973gseoq&fileName=R061210A&startPos=118027",
+      "topics": [
+        {
+          "item_number": 1,
+          "title": "障害物レースの常設施設",
+          "themes": [
+            "community-facilities"
+          ],
+          "question_points": [
+            "オブスタクルスポーツの常設コースの誘致・設置についての市の考えを尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、2028年ロサンゼルス五輪の近代五種に障害物レースが加わると説明した。",
+            "競技の動向を確認し、公式コースを常設するには場所、規模、利用の見込みを整理する必要があるとした。"
+          ]
+        },
+        {
+          "item_number": 2,
+          "title": "小中学生の飲酒・喫煙と薬物予防",
+          "themes": [
+            "children-education",
+            "health-medical"
+          ],
+          "question_points": [
+            "小中学生の飲酒・喫煙や薬物使用に関する指導状況、予防授業と高校との連携を尋ねた。"
+          ],
+          "city_answer_points": [
+            "市は、小学校と中学校の授業で健康への影響を扱い、全市立中学校で年1回、医師、薬剤師、警察署員などによる薬物乱用防止教室を行うと説明した。",
+            "2019～2023年度の学校報告では、飲酒・喫煙・薬物使用で指導した小学生はおらず、中学生には飲酒や医薬品の不適切な使用などでの指導があったとした。",
+            "小中学校と中南地域の高校などが事案について情報交換し、必要に応じて医療機関や児童相談所と連携するとした。"
+          ]
+        }
+      ]
+    }
+  ]
+}

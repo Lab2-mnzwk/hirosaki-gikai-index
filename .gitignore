@@ -1,0 +1,13 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Local cache (raw HTML / responses)
+cache/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
