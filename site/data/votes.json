@@ -1,0 +1,4059 @@
+{
+  "updated_at": "2026-12-07",
+  "source_teireikai_url": "https://www.city.hirosaki.aomori.jp/gikai/teireikai.html",
+  "source_dayori_url": "https://www.city.hirosaki.aomori.jp/gikai/gikaidayori.html",
+  "total_sessions": 14,
+  "total_bills": 485,
+  "total_split": 52,
+  "sessions": [
+    {
+      "id": "r8_teireikai3",
+      "session_name": "令和8年第3回定例会",
+      "label": "2026年9月定例会（令和8年第3回定例会）",
+      "ym": "2026-09",
+      "kekka_url": "https://www.city.hirosaki.aomori.jp/gikai/2026-3_kekka.pdf",
+      "dayori_issue": "第88号（令和8年12月）",
+      "dayori_pages_label": "4〜5ページ",
+      "dayori_url": "https://www.city.hirosaki.aomori.jp/gikai/dayori0812.pdf#page=4",
+      "bills": [
+        {
+          "id": "r8_teireikai3_b01",
+          "category": "市長提出議案",
+          "number": "議案第65号",
+          "title": "令和８年度弘前市一般会計補正予算（第３号）",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r8_teireikai3_b02",
+          "category": "市長提出議案",
+          "number": "議案第66号",
+          "title": "令和８年度弘前市一般会計補正予算（第４号）",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r8_teireikai3_b03",
+          "category": "市長提出議案",
+          "number": "議案第67号",
+          "title": "令和８年度弘前市国民健康保険特別会計補正予算（第１号）",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r8_teireikai3_b04",
+          "category": "市長提出議案",
+          "number": "議案第68号",
+          "title": "令和８年度弘前市後期高齢者医療特別会計補正予算（第１号）",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r8_teireikai3_b05",
+          "category": "市長提出議案",
+          "number": "議案第69号",
+          "title": "令和８年度弘前市介護保険特別会計補正予算（第２号）",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r8_teireikai3_b06",
+          "category": "市長提出議案",
+          "number": "議案第70号",
+          "title": "令和８年度弘前市水道事業会計補正予算（第２号）",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r8_teireikai3_b07",
+          "category": "市長提出議案",
+          "number": "議案第71号",
+          "title": "令和８年度弘前市下水道事業会計補正予算（第２号）",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r8_teireikai3_b08",
+          "category": "市長提出議案",
+          "number": "議案第72号",
+          "title": "令和７年度弘前市一般会計歳入歳出決算の認定について",
+          "result": "原案認定",
+          "is_split": true
+        },
+        {
+          "id": "r8_teireikai3_b09",
+          "category": "市長提出議案",
+          "number": "議案第73号",
+          "title": "令和７年度弘前市国民健康保険特別会計歳入歳出決算の認定について",
+          "result": "原案認定",
+          "is_split": false
+        },
+        {
+          "id": "r8_teireikai3_b10",
+          "category": "市長提出議案",
+          "number": "議案第74号",
+          "title": "令和７年度弘前市後期高齢者医療特別会計歳入歳出決算の認定について",
+          "result": "原案認定",
+          "is_split": false
+        },
+        {
+          "id": "r8_teireikai3_b11",
+          "category": "市長提出議案",
+          "number": "議案第75号",
+          "title": "令和７年度弘前市介護保険特別会計歳入歳出決算の認定について",
+          "result": "原案認定",
+          "is_split": true
+        },
+        {
+          "id": "r8_teireikai3_b12",
+          "category": "市長提出議案",
+          "number": "議案第76号",
+          "title": "令和７年度弘前市水道事業会計利益の処分及び決算の認定について",
+          "result": "原案可決及び認定",
+          "is_split": true
+        },
+        {
+          "id": "r8_teireikai3_b13",
+          "category": "市長提出議案",
+          "number": "議案第77号",
+          "title": "令和７年度弘前市下水道事業会計利益の処分及び決算の認定について",
+          "result": "原案可決及び認定",
+          "is_split": true
+        },
+        {
+          "id": "r8_teireikai3_b14",
+          "category": "市長提出議案",
+          "number": "議案第78号",
+          "title": "弘前市職員の特殊勤務手当に関する条例の一部を改正する条例案",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r8_teireikai3_b15",
+          "category": "市長提出議案",
+          "number": "議案第79号",
+          "title": "弘前市消防団員等公務災害補償条例の一部を改正する条例案",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r8_teireikai3_b16",
+          "category": "市長提出議案",
+          "number": "議案第80号",
+          "title": "弘前市行政手続における特定の個人を識別するための番号の利用等に関する法律に基づく個人番号の利用及び特定個人情報の提供に関する条例の一部を改正する条例案",
+          "result": "原案可決",
+          "is_split": true
+        },
+        {
+          "id": "r8_teireikai3_b17",
+          "category": "市長提出議案",
+          "number": "議案第81号",
+          "title": "弘前市子ども医療費給付条例及び弘前市ひとり親家庭等医療費給付条例の一部を改正する条例案",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r8_teireikai3_b18",
+          "category": "市長提出議案",
+          "number": "議案第82号",
+          "title": "弘前市景観条例の一部を改正する条例案",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r8_teireikai3_b19",
+          "category": "市長提出議案",
+          "number": "議案第83号",
+          "title": "弘前市水道事業及び下水道事業の設置等に関する条例の一部を改正する条例案",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r8_teireikai3_b20",
+          "category": "市長提出議案",
+          "number": "議案第84号",
+          "title": "弘前市下水道条例等の一部を改正する条例案",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r8_teireikai3_b21",
+          "category": "市長提出議案",
+          "number": "議案第85号",
+          "title": "工事請負契約の締結について",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r8_teireikai3_b22",
+          "category": "市長提出議案",
+          "number": "議案第86号",
+          "title": "工事請負契約の締結について",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r8_teireikai3_b23",
+          "category": "市長提出議案",
+          "number": "議案第87号",
+          "title": "工事請負契約の締結について",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r8_teireikai3_b24",
+          "category": "市長提出議案",
+          "number": "議案第88号",
+          "title": "工事請負契約の締結について",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r8_teireikai3_b25",
+          "category": "市長提出議案",
+          "number": "議案第89号",
+          "title": "動産の取得について",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r8_teireikai3_b26",
+          "category": "市長提出議案",
+          "number": "議案第90号",
+          "title": "物損事故に係る和解及び損害賠償の額の決定について",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r8_teireikai3_b27",
+          "category": "市長提出議案",
+          "number": "議案第91号",
+          "title": "自動車事故に係る和解及び損害賠償の額の決定について",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r8_teireikai3_b28",
+          "category": "市長提出議案",
+          "number": "議案第92号",
+          "title": "令和８年度弘前市一般会計補正予算（第５号）",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r8_teireikai3_b29",
+          "category": "市長提出議案",
+          "number": "議案第93号",
+          "title": "令和８年度弘前市一般会計補正予算（第６号）",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r8_teireikai3_b30",
+          "category": "市長提出議案",
+          "number": "議案第94号",
+          "title": "工事請負契約の締結についての議決の一部変更について",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r8_teireikai3_b31",
+          "category": "市長提出議案",
+          "number": "議案第95号",
+          "title": "令和８年度弘前市一般会計補正予算（第７号）",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r8_teireikai3_b32",
+          "category": "市長提出議案",
+          "number": "議案第96号",
+          "title": "人権擁護委員候補者の推薦について",
+          "result": "同意",
+          "is_split": false
+        },
+        {
+          "id": "r8_teireikai3_b33",
+          "category": "議員提出議案",
+          "number": "議員提出議案第３号",
+          "title": "弘前市議会の会期等に関する条例案",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r8_teireikai3_b34",
+          "category": "議員提出議案",
+          "number": "議員提出議案第４号",
+          "title": "弘前市議会会議規則の一部を改正する規則案",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r8_teireikai3_b35",
+          "category": "議員提出議案",
+          "number": "議員提出議案第５号",
+          "title": "専決処分事項の指定について",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r8_teireikai3_b36",
+          "category": "議員提出議案",
+          "number": "発議第２号",
+          "title": "西十和田トンネル（仮称）の早期建設について（意見書）",
+          "result": "原案可決",
+          "is_split": false
+        }
+      ]
+    },
+    {
+      "id": "r8_teireikai2",
+      "session_name": "令和8年第2回定例会",
+      "label": "2026年6月定例会（令和8年第2回定例会）",
+      "ym": "2026-06",
+      "kekka_url": "https://www.city.hirosaki.aomori.jp/gikai/2026-2_kekka.pdf",
+      "dayori_issue": "第87号（令和8年9月）",
+      "dayori_pages_label": "6〜7ページ",
+      "dayori_url": "https://www.city.hirosaki.aomori.jp/gikai/dayori0809.pdf#page=6",
+      "bills": [
+        {
+          "id": "r8_teireikai2_b01",
+          "category": "市長提出議案",
+          "number": "議案第47号",
+          "title": "令和８年度弘前市一般会計補正予算（第２号）",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r8_teireikai2_b02",
+          "category": "市長提出議案",
+          "number": "議案第48号",
+          "title": "令和８年度弘前市介護保険特別会計補正予算（第１号）",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r8_teireikai2_b03",
+          "category": "市長提出議案",
+          "number": "議案第49号",
+          "title": "令和８年度弘前市水道事業会計補正予算（第１号）",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r8_teireikai2_b04",
+          "category": "市長提出議案",
+          "number": "議案第50号",
+          "title": "令和８年度弘前市下水道事業会計補正予算（第１号）",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r8_teireikai2_b05",
+          "category": "市長提出議案",
+          "number": "議案第51号",
+          "title": "弘前市税条例及び弘前市特別災害による被害者に対する市税減免の特別措置に関する条例の一部を改正する条例案",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r8_teireikai2_b06",
+          "category": "市長提出議案",
+          "number": "議案第52号",
+          "title": "弘前市交流センター条例の一部を改正する条例案",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r8_teireikai2_b07",
+          "category": "市長提出議案",
+          "number": "議案第53号",
+          "title": "弘前市社会福祉センター条例の一部を改正する条例案",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r8_teireikai2_b08",
+          "category": "市長提出議案",
+          "number": "議案第54号",
+          "title": "弘前市重度心身障害者医療費支給条例の一部を改正する条例案",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r8_teireikai2_b09",
+          "category": "市長提出議案",
+          "number": "議案第55号",
+          "title": "弘前市国民健康保険条例の一部を改正する条例案",
+          "result": "原案可決",
+          "is_split": true
+        },
+        {
+          "id": "r8_teireikai2_b10",
+          "category": "市長提出議案",
+          "number": "議案第56号",
+          "title": "弘前市地方活力向上地域に係る固定資産税の特別措置に関する条例の一部を改正する条例案",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r8_teireikai2_b11",
+          "category": "市長提出議案",
+          "number": "議案第57号",
+          "title": "指定管理者の指定についての議決の一部変更について",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r8_teireikai2_b12",
+          "category": "市長提出議案",
+          "number": "議案第58号",
+          "title": "自動車事故に係る和解及び損害賠償の額の決定について",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r8_teireikai2_b13",
+          "category": "市長提出議案",
+          "number": "議案第59号",
+          "title": "物損事故に係る和解及び損害賠償の額の決定について",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r8_teireikai2_b14",
+          "category": "市長提出議案",
+          "number": "議案第60号",
+          "title": "工事請負契約の締結について",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r8_teireikai2_b15",
+          "category": "市長提出議案",
+          "number": "議案第61号",
+          "title": "工事請負契約の締結についての議決の一部変更について",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r8_teireikai2_b16",
+          "category": "市長提出議案",
+          "number": "議案第62号",
+          "title": "物損事故に係る和解及び損害賠償の額の決定について",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r8_teireikai2_b17",
+          "category": "市長提出議案",
+          "number": "議案第63号",
+          "title": "弘前市監査委員の選任について",
+          "result": "同意",
+          "is_split": false
+        },
+        {
+          "id": "r8_teireikai2_b18",
+          "category": "市長提出議案",
+          "number": "議案第64号",
+          "title": "弘前市教育委員会の委員の任命について",
+          "result": "同意",
+          "is_split": false
+        }
+      ]
+    },
+    {
+      "id": "r8_teireikai1",
+      "session_name": "令和8年第1回定例会",
+      "label": "2026年3月定例会（令和8年第1回定例会）",
+      "ym": "2026-03",
+      "kekka_url": "https://www.city.hirosaki.aomori.jp/gikai/2026-1_kekka.pdf",
+      "dayori_issue": "第86号（令和8年6月）",
+      "dayori_pages_label": "6〜7ページ",
+      "dayori_url": "https://www.city.hirosaki.aomori.jp/gikai/dayori0806.pdf#page=6",
+      "bills": [
+        {
+          "id": "r8_teireikai1_b01",
+          "category": "市長提出議案",
+          "number": "議案第１号",
+          "title": "事件処分の報告及び承認について（事件処分第１号）",
+          "result": "原案承認",
+          "is_split": false
+        },
+        {
+          "id": "r8_teireikai1_b02",
+          "category": "市長提出議案",
+          "number": "議案第２号",
+          "title": "事件処分の報告及び承認について（事件処分第２号）",
+          "result": "原案承認",
+          "is_split": false
+        },
+        {
+          "id": "r8_teireikai1_b03",
+          "category": "市長提出議案",
+          "number": "議案第３号",
+          "title": "事件処分の報告及び承認について（事件処分第３号）",
+          "result": "原案承認",
+          "is_split": false
+        },
+        {
+          "id": "r8_teireikai1_b04",
+          "category": "市長提出議案",
+          "number": "議案第４号",
+          "title": "令和７年度弘前市一般会計補正予算（第14号）",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r8_teireikai1_b05",
+          "category": "市長提出議案",
+          "number": "議案第５号",
+          "title": "令和７年度弘前市一般会計補正予算（第15号）",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r8_teireikai1_b06",
+          "category": "市長提出議案",
+          "number": "議案第６号",
+          "title": "令和７年度弘前市国民健康保険特別会計補正予算（第４号）",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r8_teireikai1_b07",
+          "category": "市長提出議案",
+          "number": "議案第７号",
+          "title": "令和７年度弘前市後期高齢者医療特別会計補正予算（第３号）",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r8_teireikai1_b08",
+          "category": "市長提出議案",
+          "number": "議案第８号",
+          "title": "令和７年度弘前市介護保険特別会計補正予算（第４号）",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r8_teireikai1_b09",
+          "category": "市長提出議案",
+          "number": "議案第９号",
+          "title": "令和７年度弘前市水道事業会計補正予算（第４号）",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r8_teireikai1_b10",
+          "category": "市長提出議案",
+          "number": "議案第10号",
+          "title": "令和７年度弘前市下水道事業会計補正予算（第５号）",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r8_teireikai1_b11",
+          "category": "市長提出議案",
+          "number": "議案第11号",
+          "title": "令和８年度弘前市一般会計予算",
+          "result": "原案可決",
+          "is_split": true
+        },
+        {
+          "id": "r8_teireikai1_b12",
+          "category": "市長提出議案",
+          "number": "議案第12号",
+          "title": "令和８年度弘前市国民健康保険特別会計予算",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r8_teireikai1_b13",
+          "category": "市長提出議案",
+          "number": "議案第13号",
+          "title": "令和８年度弘前市後期高齢者医療特別会計予算",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r8_teireikai1_b14",
+          "category": "市長提出議案",
+          "number": "議案第14号",
+          "title": "令和８年度弘前市介護保険特別会計予算",
+          "result": "原案可決",
+          "is_split": true
+        },
+        {
+          "id": "r8_teireikai1_b15",
+          "category": "市長提出議案",
+          "number": "議案第15号",
+          "title": "令和８年度弘前市水道事業会計予算",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r8_teireikai1_b16",
+          "category": "市長提出議案",
+          "number": "議案第16号",
+          "title": "令和８年度弘前市下水道事業会計予算",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r8_teireikai1_b17",
+          "category": "市長提出議案",
+          "number": "議案第17号",
+          "title": "弘前市事務分掌条例の一部を改正する条例案",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r8_teireikai1_b18",
+          "category": "市長提出議案",
+          "number": "議案第18号",
+          "title": "弘前市長等の損害賠償責任の一部免責に関する条例の一部を改正する条例案",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r8_teireikai1_b19",
+          "category": "市長提出議案",
+          "number": "議案第19号",
+          "title": "弘前市消防団条例の一部を改正する条例案",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r8_teireikai1_b20",
+          "category": "市長提出議案",
+          "number": "議案第20号",
+          "title": "弘前市消防団員等公務災害補償条例の一部を改正する条例案",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r8_teireikai1_b21",
+          "category": "市長提出議案",
+          "number": "議案第21号",
+          "title": "弘前市議会議員及び弘前市長の選挙における選挙運動の公費負担に関する条例の一部を改正する条例案",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r8_teireikai1_b22",
+          "category": "市長提出議案",
+          "number": "議案第22号",
+          "title": "弘前市交流センター条例及び弘前市昴地区集会所条例の一部を改正する条例案",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r8_teireikai1_b23",
+          "category": "市長提出議案",
+          "number": "議案第23号",
+          "title": "弘前市老人福祉センター条例及び弘前市生きがいセンター条例の一部を改正する条例案",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r8_teireikai1_b24",
+          "category": "市長提出議案",
+          "number": "議案第24号",
+          "title": "弘前市介護保険条例の一部を改正する条例案",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r8_teireikai1_b25",
+          "category": "市長提出議案",
+          "number": "議案第25号",
+          "title": "弘前市附属機関設置条例の一部を改正する条例案",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r8_teireikai1_b26",
+          "category": "市長提出議案",
+          "number": "議案第26号",
+          "title": "屋内ゲートボール場すぱーく弘前条例の一部を改正する条例案",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r8_teireikai1_b27",
+          "category": "市長提出議案",
+          "number": "議案第27号",
+          "title": "弘前市特定乳児等通園支援事業の運営に関する基準を定める条例案",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r8_teireikai1_b28",
+          "category": "市長提出議案",
+          "number": "議案第28号",
+          "title": "弘前市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例等の一部を改正する条例案",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r8_teireikai1_b29",
+          "category": "市長提出議案",
+          "number": "議案第29号",
+          "title": "弘前市国民健康保険条例の一部を改正する条例案",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r8_teireikai1_b30",
+          "category": "市長提出議案",
+          "number": "議案第30号",
+          "title": "弘前市火入規制条例の一部を改正する条例案",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r8_teireikai1_b31",
+          "category": "市長提出議案",
+          "number": "議案第31号",
+          "title": "弘前職業能力開発校条例の一部を改正する条例案",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r8_teireikai1_b32",
+          "category": "市長提出議案",
+          "number": "議案第32号",
+          "title": "弘前市立郷土文学館条例の一部を改正する条例案",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r8_teireikai1_b33",
+          "category": "市長提出議案",
+          "number": "議案第33号",
+          "title": "弘前市天文台条例案",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r8_teireikai1_b34",
+          "category": "市長提出議案",
+          "number": "議案第34号",
+          "title": "弘前市旧相馬村区域過疎地域持続的発展計画案について",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r8_teireikai1_b35",
+          "category": "市長提出議案",
+          "number": "議案第35号",
+          "title": "工事請負契約の締結について",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r8_teireikai1_b36",
+          "category": "市長提出議案",
+          "number": "議案第36号",
+          "title": "市道路線の認定について",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r8_teireikai1_b37",
+          "category": "市長提出議案",
+          "number": "議案第37号",
+          "title": "事件処分の報告及び承認について（事件処分第４号）",
+          "result": "原案承認",
+          "is_split": false
+        },
+        {
+          "id": "r8_teireikai1_b38",
+          "category": "市長提出議案",
+          "number": "議案第38号",
+          "title": "令和７年度弘前市一般会計補正予算（第17号）",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r8_teireikai1_b39",
+          "category": "市長提出議案",
+          "number": "議案第39号",
+          "title": "令和８年度弘前市一般会計補正予算（第１号）",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r8_teireikai1_b40",
+          "category": "市長提出議案",
+          "number": "議案第40号",
+          "title": "人権擁護委員候補者の推薦について",
+          "result": "同意",
+          "is_split": false
+        },
+        {
+          "id": "r8_teireikai1_b41",
+          "category": "議員提出議案",
+          "number": "議員提出議案第１号",
+          "title": "弘前市議会議員定数条例の一部を改正する条例案",
+          "result": "原案可決",
+          "is_split": true
+        },
+        {
+          "id": "r8_teireikai1_b42",
+          "category": "議員提出議案",
+          "number": "議員提出議案第２号",
+          "title": "弘前市議会等に出頭する証人及び公聴会に参加した者の要した実費の弁償に関する条例の一部を改正する条例案",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r8_teireikai1_b43",
+          "category": "議員提出議案第１号原案可決",
+          "number": "発議第１号",
+          "title": "議案第11号令和８年度弘前市一般会計予算についての附帯決議案",
+          "result": "原案否決",
+          "is_split": true
+        }
+      ]
+    },
+    {
+      "id": "r7_teireikai4",
+      "session_name": "令和7年第4回定例会",
+      "label": "2025年12月定例会（令和7年第4回定例会）",
+      "ym": "2025-12",
+      "kekka_url": "https://www.city.hirosaki.aomori.jp/gikai/2025-4_kekka.pdf",
+      "dayori_issue": "第85号（令和8年3月）",
+      "dayori_pages_label": "6〜7ページ",
+      "dayori_url": "https://www.city.hirosaki.aomori.jp/gikai/dayori0802.pdf#page=6",
+      "bills": [
+        {
+          "id": "r7_teireikai4_b01",
+          "category": "市長提出議案",
+          "number": "議案第117号",
+          "title": "令和７年度弘前市一般会計補正予算（第８号）",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai4_b02",
+          "category": "市長提出議案",
+          "number": "議案第118号",
+          "title": "令和７年度弘前市国民健康保険特別会計補正予算（第２号）",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai4_b03",
+          "category": "市長提出議案",
+          "number": "議案第119号",
+          "title": "令和７年度弘前市介護保険特別会計補正予算（第２号）",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai4_b04",
+          "category": "市長提出議案",
+          "number": "議案第120号",
+          "title": "令和７年度弘前市水道事業会計補正予算（第２号）",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai4_b05",
+          "category": "市長提出議案",
+          "number": "議案第121号",
+          "title": "令和７年度弘前市下水道事業会計補正予算（第３号）",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai4_b06",
+          "category": "市長提出議案",
+          "number": "議案第122号",
+          "title": "弘前市長期継続契約を締結することができる契約に関する条例の一部を改正する条例案",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai4_b07",
+          "category": "市長提出議案",
+          "number": "議案第123号",
+          "title": "弘前市手数料条例及び弘前市行政手続における特定の個人を識別するための番号の利用等に関する法律に基づく個人番号の利用及び特定個人情報の提供に関する条例の一部を改正する条例案",
+          "result": "原案可決",
+          "is_split": true
+        },
+        {
+          "id": "r7_teireikai4_b08",
+          "category": "市長提出議案",
+          "number": "議案第124号",
+          "title": "弘前市印鑑条例の一部を改正する条例案",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai4_b09",
+          "category": "市長提出議案",
+          "number": "議案第125号",
+          "title": "弘前市災害弔慰金の支給等に関する条例の一部を改正する条例案",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai4_b10",
+          "category": "市長提出議案",
+          "number": "議案第126号",
+          "title": "弘前市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例等の一部を改正する条例案",
+          "result": "原案可決",
+          "is_split": true
+        },
+        {
+          "id": "r7_teireikai4_b11",
+          "category": "市長提出議案",
+          "number": "議案第127号",
+          "title": "弘前市立博物館条例及び高岡の森弘前藩歴史館条例の一部を改正する条例案",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai4_b12",
+          "category": "市長提出議案",
+          "number": "議案第128号",
+          "title": "工事請負契約の締結について",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai4_b13",
+          "category": "市長提出議案",
+          "number": "議案第129号",
+          "title": "工事請負契約の締結について",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai4_b14",
+          "category": "市長提出議案",
+          "number": "議案第130号",
+          "title": "工事請負契約の締結について",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai4_b15",
+          "category": "市長提出議案",
+          "number": "議案第131号",
+          "title": "指定管理者の指定について",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai4_b16",
+          "category": "市長提出議案",
+          "number": "議案第132号",
+          "title": "物損事故に係る和解及び損害賠償の額の決定について",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai4_b17",
+          "category": "市長提出議案",
+          "number": "議案第133号",
+          "title": "青森県市町村総合事務組合を組織する地方公共団体の数の減少及び青森県市町村総合事務組合規約の変更について",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai4_b18",
+          "category": "市長提出議案",
+          "number": "議案第134号",
+          "title": "令和７年度弘前市一般会計補正予算（第９号）",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai4_b19",
+          "category": "市長提出議案",
+          "number": "議案第135号",
+          "title": "令和７年度弘前市国民健康保険特別会計補正予算（第３号）",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai4_b20",
+          "category": "市長提出議案",
+          "number": "議案第136号",
+          "title": "令和７年度弘前市後期高齢者医療特別会計補正予算（第２号）",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai4_b21",
+          "category": "市長提出議案",
+          "number": "議案第137号",
+          "title": "令和７年度弘前市介護保険特別会計補正予算（第３号）",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai4_b22",
+          "category": "市長提出議案",
+          "number": "議案第138号",
+          "title": "令和７年度弘前市水道事業会計補正予算（第３号）",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai4_b23",
+          "category": "市長提出議案",
+          "number": "議案第139号",
+          "title": "令和７年度弘前市下水道事業会計補正予算（第４号）",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai4_b24",
+          "category": "市長提出議案",
+          "number": "議案第140号",
+          "title": "弘前市議員報酬、費用弁償等の額及びその支給方法条例の一部を改正する条例案",
+          "result": "原案可決",
+          "is_split": true
+        },
+        {
+          "id": "r7_teireikai4_b25",
+          "category": "市長提出議案",
+          "number": "議案第141号",
+          "title": "弘前市議員報酬、費用弁償等の額及びその支給方法条例及び弘前市職員等の旅費に関する条例の一部を改正する条例案",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai4_b26",
+          "category": "市長提出議案",
+          "number": "議案第142号",
+          "title": "弘前市特別職の職員の給料等に関する条例の一部を改正する条例案",
+          "result": "原案可決",
+          "is_split": true
+        },
+        {
+          "id": "r7_teireikai4_b27",
+          "category": "市長提出議案",
+          "number": "議案第143号",
+          "title": "弘前市職員給与条例等の一部を改正する条例案",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai4_b28",
+          "category": "市長提出議案",
+          "number": "議案第144号",
+          "title": "弘前市教育関係職員の給与等に関する条例の一部を改正する条例案",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai4_b29",
+          "category": "市長提出議案",
+          "number": "議案第145号",
+          "title": "指定管理者の指定について",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai4_b30",
+          "category": "市長提出議案",
+          "number": "議案第146号",
+          "title": "令和７年度弘前市一般会計補正予算（第10号）",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai4_b31",
+          "category": "請願",
+          "number": "議案第２号",
+          "title": "地域の医師不足解消に関する請願書",
+          "result": "不採択",
+          "is_split": true
+        },
+        {
+          "id": "r7_teireikai4_b32",
+          "category": "請願",
+          "number": "議案第３号",
+          "title": "地域医療を守るための社会保障制度の拡充を求める請願書",
+          "result": "不採択",
+          "is_split": true
+        }
+      ]
+    },
+    {
+      "id": "r7_teireikai3",
+      "session_name": "令和7年第3回定例会",
+      "label": "2025年9月定例会（令和7年第3回定例会）",
+      "ym": "2025-09",
+      "kekka_url": "https://www.city.hirosaki.aomori.jp/gikai/2025-3_kekka.pdf",
+      "dayori_issue": "第84号（令和7年12月）",
+      "dayori_pages_label": "6〜7ページ",
+      "dayori_url": "https://www.city.hirosaki.aomori.jp/gikai/dayori0712.pdf#page=6",
+      "bills": [
+        {
+          "id": "r7_teireikai3_b01",
+          "category": "市長提出議案",
+          "number": "議案第93号",
+          "title": "令和７年度弘前市一般会計補正予算（第５号）",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai3_b02",
+          "category": "市長提出議案",
+          "number": "議案第94号",
+          "title": "令和７年度弘前市一般会計補正予算（第６号）",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai3_b03",
+          "category": "市長提出議案",
+          "number": "議案第95号",
+          "title": "令和７年度弘前市国民健康保険特別会計補正予算（第１号）",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai3_b04",
+          "category": "市長提出議案",
+          "number": "議案第96号",
+          "title": "令和７年度弘前市後期高齢者医療特別会計補正予算（第１号）",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai3_b05",
+          "category": "市長提出議案",
+          "number": "議案第97号",
+          "title": "令和７年度弘前市介護保険特別会計補正予算（第１号）",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai3_b06",
+          "category": "市長提出議案",
+          "number": "議案第98号",
+          "title": "令和７年度弘前市下水道事業会計補正予算（第２号）",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai3_b07",
+          "category": "市長提出議案",
+          "number": "議案第99号",
+          "title": "令和６年度弘前市一般会計歳入歳出決算の認定について",
+          "result": "原案認定",
+          "is_split": true
+        },
+        {
+          "id": "r7_teireikai3_b08",
+          "category": "市長提出議案",
+          "number": "議案第100号",
+          "title": "令和６年度弘前市国民健康保険特別会計歳入歳出決算の認定について",
+          "result": "原案認定",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai3_b09",
+          "category": "市長提出議案",
+          "number": "議案第101号",
+          "title": "令和６年度弘前市後期高齢者医療特別会計歳入歳出決算の認定について",
+          "result": "原案認定",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai3_b10",
+          "category": "市長提出議案",
+          "number": "議案第102号",
+          "title": "令和６年度弘前市介護保険特別会計歳入歳出決算の認定について",
+          "result": "原案認定",
+          "is_split": true
+        },
+        {
+          "id": "r7_teireikai3_b11",
+          "category": "市長提出議案",
+          "number": "議案第103号",
+          "title": "令和６年度弘前市水道事業会計利益の処分及び決算の認定について",
+          "result": "原案可決及び認定",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai3_b12",
+          "category": "市長提出議案",
+          "number": "議案第104号",
+          "title": "令和６年度弘前市下水道事業会計利益の処分及び決算の認定について",
+          "result": "原案可決及び認定",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai3_b13",
+          "category": "市長提出議案",
+          "number": "議案第105号",
+          "title": "弘前市廃棄物の処理及び清掃に関する条例の一部を改正する条例案",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai3_b14",
+          "category": "市長提出議案",
+          "number": "議案第106号",
+          "title": "弘前市移動等円滑化のために必要な特定公園施設の設置に関する基準を定める条例の一部を改正する条例案",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai3_b15",
+          "category": "市長提出議案",
+          "number": "議案第107号",
+          "title": "工事請負契約の締結について",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai3_b16",
+          "category": "市長提出議案",
+          "number": "議案第108号",
+          "title": "工事請負契約の締結について",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai3_b17",
+          "category": "市長提出議案",
+          "number": "議案第109号",
+          "title": "工事請負契約の締結について",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai3_b18",
+          "category": "市長提出議案",
+          "number": "議案第110号",
+          "title": "工事請負契約の締結について",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai3_b19",
+          "category": "市長提出議案",
+          "number": "議案第111号",
+          "title": "動産の取得について",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai3_b20",
+          "category": "市長提出議案",
+          "number": "議案第112号",
+          "title": "動産の取得について",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai3_b21",
+          "category": "市長提出議案",
+          "number": "議案第113号",
+          "title": "動産の取得について",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai3_b22",
+          "category": "市長提出議案",
+          "number": "議案第114号",
+          "title": "指定管理者の指定について",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai3_b23",
+          "category": "市長提出議案",
+          "number": "議案第115号",
+          "title": "令和７年度弘前市一般会計補正予算（第７号）",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai3_b24",
+          "category": "市長提出議案",
+          "number": "議案第116号",
+          "title": "人権擁護委員候補者の推薦について",
+          "result": "同意",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai3_b25",
+          "category": "市長提出議案",
+          "number": "発議第１号",
+          "title": "西十和田トンネル（仮称）の早期建設について（意見書）",
+          "result": "原案可決",
+          "is_split": false
+        }
+      ]
+    },
+    {
+      "id": "r7_teireikai2",
+      "session_name": "令和7年第2回定例会",
+      "label": "2025年6月定例会（令和7年第2回定例会）",
+      "ym": "2025-06",
+      "kekka_url": "https://www.city.hirosaki.aomori.jp/gikai/2025-2_kekka.pdf",
+      "dayori_issue": "第83号（令和7年9月）",
+      "dayori_pages_label": "6〜7ページ",
+      "dayori_url": "https://www.city.hirosaki.aomori.jp/gikai/dayori0709.pdf#page=6",
+      "bills": [
+        {
+          "id": "r7_teireikai2_b01",
+          "category": "市長提出議案",
+          "number": "議案第77号",
+          "title": "事件処分の報告及び承認について（事件処分第７号）",
+          "result": "原案承認",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai2_b02",
+          "category": "市長提出議案",
+          "number": "議案第78号",
+          "title": "事件処分の報告及び承認について（事件処分第８号）",
+          "result": "原案承認",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai2_b03",
+          "category": "市長提出議案",
+          "number": "議案第79号",
+          "title": "令和７年度弘前市一般会計補正予算（第３号）",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai2_b04",
+          "category": "市長提出議案",
+          "number": "議案第80号",
+          "title": "令和７年度弘前市水道事業会計補正予算（第１号）",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai2_b05",
+          "category": "市長提出議案",
+          "number": "議案第81号",
+          "title": "令和７年度弘前市下水道事業会計補正予算（第１号）",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai2_b06",
+          "category": "市長提出議案",
+          "number": "議案第82号",
+          "title": "弘前市職員の勤務時間、休暇等に関する条例等の一部を改正する条例案",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai2_b07",
+          "category": "市長提出議案",
+          "number": "議案第83号",
+          "title": "弘前市附属機関設置条例の一部を改正する条例案",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai2_b08",
+          "category": "市長提出議案",
+          "number": "議案第84号",
+          "title": "弘前市税条例の一部を改正する条例案",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai2_b09",
+          "category": "市長提出議案",
+          "number": "議案第85号",
+          "title": "弘前市国民健康保険条例及び弘前市特別災害による被害者に対する国民健康保険料減免の特別措置に関する条例の一部を改正する条例案",
+          "result": "原案可決",
+          "is_split": true
+        },
+        {
+          "id": "r7_teireikai2_b10",
+          "category": "市長提出議案",
+          "number": "議案第86号",
+          "title": "弘前市地域の成長発展の基盤強化のための固定資産税の特別措置に関する条例の一部を改正する条例案",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai2_b11",
+          "category": "市長提出議案",
+          "number": "議案第87号",
+          "title": "弘前市私立学校助成条例の一部を改正する条例案",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai2_b12",
+          "category": "市長提出議案",
+          "number": "議案第88号",
+          "title": "弘前市名誉市民の決定について",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai2_b13",
+          "category": "市長提出議案",
+          "number": "議案第89号",
+          "title": "工事請負契約の締結について",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai2_b14",
+          "category": "市長提出議案",
+          "number": "議案第90号",
+          "title": "弘前地区環境整備事務組合を組織する地方公共団体の数の増加及び弘前地区環境整備事務組合規約の変更について",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai2_b15",
+          "category": "市長提出議案",
+          "number": "議案第91号",
+          "title": "弘前地区環境整備事務組合を組織する地方公共団体の数の増加及び弘前地区環境整備事務組合規約の変更に伴う財産処分について",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai2_b16",
+          "category": "市長提出議案",
+          "number": "議案第92号",
+          "title": "令和７年度弘前市一般会計補正予算（第４号）",
+          "result": "原案可決",
+          "is_split": false
+        }
+      ]
+    },
+    {
+      "id": "r7_teireikai1",
+      "session_name": "令和7年第1回定例会",
+      "label": "2025年3月定例会（令和7年第1回定例会）",
+      "ym": "2025-03",
+      "kekka_url": "https://www.city.hirosaki.aomori.jp/gikai/2025-1_kekka.pdf",
+      "dayori_issue": "第82号（令和7年6月）",
+      "dayori_pages_label": "6〜7ページ",
+      "dayori_url": "https://www.city.hirosaki.aomori.jp/gikai/dayori0706.pdf#page=6",
+      "bills": [
+        {
+          "id": "r7_teireikai1_b01",
+          "category": "市長提出議案",
+          "number": "議案第１号",
+          "title": "事件処分の報告及び承認について（事件処分第１号）",
+          "result": "原案承認",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai1_b02",
+          "category": "市長提出議案",
+          "number": "議案第２号",
+          "title": "事件処分の報告及び承認について（事件処分第２号）",
+          "result": "原案承認",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai1_b03",
+          "category": "市長提出議案",
+          "number": "議案第３号",
+          "title": "事件処分の報告及び承認について（事件処分第３号）",
+          "result": "原案承認",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai1_b04",
+          "category": "市長提出議案",
+          "number": "議案第４号",
+          "title": "事件処分の報告及び承認について（事件処分第４号）",
+          "result": "原案承認",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai1_b05",
+          "category": "市長提出議案",
+          "number": "議案第５号",
+          "title": "事件処分の報告及び承認について（事件処分第５号）",
+          "result": "原案承認",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai1_b06",
+          "category": "市長提出議案",
+          "number": "議案第６号",
+          "title": "事件処分の報告及び承認について（事件処分第６号）",
+          "result": "原案承認",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai1_b07",
+          "category": "市長提出議案",
+          "number": "議案第７号",
+          "title": "令和６年度弘前市一般会計補正予算（第15号）",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai1_b08",
+          "category": "市長提出議案",
+          "number": "議案第８号",
+          "title": "令和６年度弘前市国民健康保険特別会計補正予算（第５号）",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai1_b09",
+          "category": "市長提出議案",
+          "number": "議案第９号",
+          "title": "令和６年度弘前市後期高齢者医療特別会計補正予算（第４号）",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai1_b10",
+          "category": "市長提出議案",
+          "number": "議案第10号",
+          "title": "令和６年度弘前市介護保険特別会計補正予算（第５号）",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai1_b11",
+          "category": "市長提出議案",
+          "number": "議案第11号",
+          "title": "令和６年度弘前市水道事業会計補正予算（第４号）",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai1_b12",
+          "category": "市長提出議案",
+          "number": "議案第12号",
+          "title": "令和６年度弘前市下水道事業会計補正予算（第４号）",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai1_b13",
+          "category": "市長提出議案",
+          "number": "議案第13号",
+          "title": "令和７年度弘前市一般会計予算",
+          "result": "原案可決",
+          "is_split": true
+        },
+        {
+          "id": "r7_teireikai1_b14",
+          "category": "市長提出議案",
+          "number": "議案第14号",
+          "title": "令和７年度弘前市国民健康保険特別会計予算",
+          "result": "原案可決",
+          "is_split": true
+        },
+        {
+          "id": "r7_teireikai1_b15",
+          "category": "市長提出議案",
+          "number": "議案第15号",
+          "title": "令和７年度弘前市後期高齢者医療特別会計予算",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai1_b16",
+          "category": "市長提出議案",
+          "number": "議案第16号",
+          "title": "令和７年度弘前市介護保険特別会計予算",
+          "result": "原案可決",
+          "is_split": true
+        },
+        {
+          "id": "r7_teireikai1_b17",
+          "category": "市長提出議案",
+          "number": "議案第17号",
+          "title": "令和７年度弘前市水道事業会計予算",
+          "result": "原案可決",
+          "is_split": true
+        },
+        {
+          "id": "r7_teireikai1_b18",
+          "category": "市長提出議案",
+          "number": "議案第18号",
+          "title": "令和７年度弘前市下水道事業会計予算",
+          "result": "原案可決",
+          "is_split": true
+        },
+        {
+          "id": "r7_teireikai1_b19",
+          "category": "市長提出議案",
+          "number": "議案第19号",
+          "title": "弘前市職員の勤務時間、休暇等に関する条例の一部を改正する条例案",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai1_b20",
+          "category": "市長提出議案",
+          "number": "議案第20号",
+          "title": "弘前市職員の分限に関する条例等の一部を改正する条例案",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai1_b21",
+          "category": "市長提出議案",
+          "number": "議案第21号",
+          "title": "弘前市職員給与条例等の一部を改正する条例案",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai1_b22",
+          "category": "市長提出議案",
+          "number": "議案第22号",
+          "title": "弘前市消防団条例の一部を改正する条例案",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai1_b23",
+          "category": "市長提出議案",
+          "number": "議案第23号",
+          "title": "弘前市非常勤消防団員に係る退職報償金の支給に関する条例の一部を改正する条例案",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai1_b24",
+          "category": "市長提出議案",
+          "number": "議案第24号",
+          "title": "弘前市行政手続における特定の個人を識別するための番号の利用等に関する法律に基づく個人番号の利用及び特定個人情報の提供に関する条例の一部を改正する条例案",
+          "result": "原案可決",
+          "is_split": true
+        },
+        {
+          "id": "r7_teireikai1_b25",
+          "category": "市長提出議案",
+          "number": "議案第25号",
+          "title": "弘前市税条例の一部を改正する条例案",
+          "result": "原案可決",
+          "is_split": true
+        },
+        {
+          "id": "r7_teireikai1_b26",
+          "category": "市長提出議案",
+          "number": "議案第26号",
+          "title": "弘前市監査委員条例等の一部を改正する条例案",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai1_b27",
+          "category": "市長提出議案",
+          "number": "議案第27号",
+          "title": "弘前市指定地域密着型サービスの事業の人員、設備及び運営に関する基準等を定める条例の一部を改正する条例案",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai1_b28",
+          "category": "市長提出議案",
+          "number": "議案第28号",
+          "title": "弘前市指定介護予防支援等の事業の人員及び運営並びに指定介護予防支援等に係る介護予防のための効果的な支援の方法に関する基準等を定める条例及び弘前市地域包括支援センターの包括的支援事業の実施に係る基準を定める条例の一部を改正する条例案",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai1_b29",
+          "category": "市長提出議案",
+          "number": "議案第29号",
+          "title": "弘前市乳児等通園支援事業の設備及び運営に関する基準を定める条例案",
+          "result": "原案可決",
+          "is_split": true
+        },
+        {
+          "id": "r7_teireikai1_b30",
+          "category": "市長提出議案",
+          "number": "議案第30号",
+          "title": "弘前市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例及び弘前市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例案",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai1_b31",
+          "category": "市長提出議案",
+          "number": "議案第31号",
+          "title": "弘前市伝統産業会館条例の一部を改正する条例案",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai1_b32",
+          "category": "市長提出議案",
+          "number": "議案第32号",
+          "title": "弘前市立公民館条例の一部を改正する条例案",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai1_b33",
+          "category": "市長提出議案",
+          "number": "議案第33号",
+          "title": "弘前市手数料条例の一部を改正する条例案",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai1_b34",
+          "category": "市長提出議案",
+          "number": "議案第34号",
+          "title": "弘前市水道法施行条例等の一部を改正する条例案",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai1_b35",
+          "category": "市長提出議案",
+          "number": "議案第35号",
+          "title": "工事請負契約の締結について",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai1_b36",
+          "category": "市長提出議案",
+          "number": "議案第36号",
+          "title": "指定管理者の指定について",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai1_b37",
+          "category": "市長提出議案",
+          "number": "議案第37号",
+          "title": "指定管理者の指定についての議決の一部変更について",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai1_b38",
+          "category": "市長提出議案",
+          "number": "議案第38号",
+          "title": "指定管理者の指定についての議決の一部変更について",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai1_b39",
+          "category": "市長提出議案",
+          "number": "議案第39号",
+          "title": "市道路線の廃止について",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai1_b40",
+          "category": "市長提出議案",
+          "number": "議案第40号",
+          "title": "市道路線の認定について",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai1_b41",
+          "category": "市長提出議案",
+          "number": "議案第41号",
+          "title": "令和６年度弘前市一般会計補正予算（第16号）",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai1_b42",
+          "category": "市長提出議案",
+          "number": "議案第42号",
+          "title": "令和６年度弘前市一般会計補正予算（第17号）",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai1_b43",
+          "category": "市長提出議案",
+          "number": "議案第43号",
+          "title": "弘前市消防団員等公務災害補償条例の一部を改正する条例案",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai1_b44",
+          "category": "市長提出議案",
+          "number": "議案第44号",
+          "title": "弘前市宿泊税条例案",
+          "result": "原案可決",
+          "is_split": true
+        },
+        {
+          "id": "r7_teireikai1_b45",
+          "category": "市長提出議案",
+          "number": "議案第45号",
+          "title": "弘前市教育関係職員の給与等に関する条例の一部を改正する条例案",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai1_b46",
+          "category": "市長提出議案",
+          "number": "議案第46号",
+          "title": "令和６年度弘前市一般会計補正予算（第18号）",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai1_b47",
+          "category": "市長提出議案",
+          "number": "議案第47号",
+          "title": "令和７年度弘前市一般会計補正予算（第１号）",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai1_b48",
+          "category": "市長提出議案",
+          "number": "議案第48号",
+          "title": "弘前市農業委員会の委員の任命について",
+          "result": "同意",
+          "is_split": true,
+          "split_note": "一部（石岡千鶴子氏）で賛否が分かれました"
+        },
+        {
+          "id": "r7_teireikai1_b49",
+          "category": "市長提出議案",
+          "number": "議案第49号",
+          "title": "弘前市農業委員会の委員の任命について",
+          "result": "同意",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai1_b50",
+          "category": "市長提出議案",
+          "number": "議案第50号",
+          "title": "弘前市農業委員会の委員の任命について",
+          "result": "同意",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai1_b51",
+          "category": "市長提出議案",
+          "number": "議案第51号",
+          "title": "弘前市農業委員会の委員の任命について",
+          "result": "同意",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai1_b52",
+          "category": "市長提出議案",
+          "number": "議案第52号",
+          "title": "弘前市農業委員会の委員の任命について",
+          "result": "同意",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai1_b53",
+          "category": "市長提出議案",
+          "number": "議案第53号",
+          "title": "弘前市農業委員会の委員の任命について",
+          "result": "同意",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai1_b54",
+          "category": "市長提出議案",
+          "number": "議案第54号",
+          "title": "弘前市農業委員会の委員の任命について",
+          "result": "同意",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai1_b55",
+          "category": "市長提出議案",
+          "number": "議案第55号",
+          "title": "弘前市農業委員会の委員の任命について",
+          "result": "同意",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai1_b56",
+          "category": "市長提出議案",
+          "number": "議案第56号",
+          "title": "弘前市農業委員会の委員の任命について",
+          "result": "同意",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai1_b57",
+          "category": "市長提出議案",
+          "number": "議案第57号",
+          "title": "弘前市農業委員会の委員の任命について",
+          "result": "同意",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai1_b58",
+          "category": "市長提出議案",
+          "number": "議案第58号",
+          "title": "弘前市農業委員会の委員の任命について",
+          "result": "同意",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai1_b59",
+          "category": "市長提出議案",
+          "number": "議案第59号",
+          "title": "弘前市農業委員会の委員の任命について",
+          "result": "同意",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai1_b60",
+          "category": "市長提出議案",
+          "number": "議案第60号",
+          "title": "弘前市農業委員会の委員の任命について",
+          "result": "同意",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai1_b61",
+          "category": "市長提出議案",
+          "number": "議案第61号",
+          "title": "弘前市農業委員会の委員の任命について",
+          "result": "同意",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai1_b62",
+          "category": "市長提出議案",
+          "number": "議案第62号",
+          "title": "弘前市農業委員会の委員の任命について",
+          "result": "同意",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai1_b63",
+          "category": "市長提出議案",
+          "number": "議案第63号",
+          "title": "弘前市農業委員会の委員の任命について",
+          "result": "同意",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai1_b64",
+          "category": "市長提出議案",
+          "number": "議案第64号",
+          "title": "弘前市農業委員会の委員の任命について",
+          "result": "同意",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai1_b65",
+          "category": "市長提出議案",
+          "number": "議案第65号",
+          "title": "弘前市農業委員会の委員の任命について",
+          "result": "同意",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai1_b66",
+          "category": "市長提出議案",
+          "number": "議案第66号",
+          "title": "弘前市農業委員会の委員の任命について",
+          "result": "同意",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai1_b67",
+          "category": "市長提出議案",
+          "number": "議案第67号",
+          "title": "弘前市農業委員会の委員の任命について",
+          "result": "同意",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai1_b68",
+          "category": "市長提出議案",
+          "number": "議案第68号",
+          "title": "弘前市農業委員会の委員の任命について",
+          "result": "同意",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai1_b69",
+          "category": "市長提出議案",
+          "number": "議案第69号",
+          "title": "弘前市農業委員会の委員の任命について",
+          "result": "同意",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai1_b70",
+          "category": "市長提出議案",
+          "number": "議案第70号",
+          "title": "弘前市農業委員会の委員の任命について",
+          "result": "同意",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai1_b71",
+          "category": "市長提出議案",
+          "number": "議案第71号",
+          "title": "弘前市農業委員会の委員の任命について",
+          "result": "同意",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai1_b72",
+          "category": "市長提出議案",
+          "number": "議案第72号",
+          "title": "弘前市農業委員会の委員の任命について",
+          "result": "同意",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai1_b73",
+          "category": "市長提出議案",
+          "number": "議案第73号",
+          "title": "弘前市農業委員会の委員の任命について",
+          "result": "同意",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai1_b74",
+          "category": "市長提出議案",
+          "number": "議案第74号",
+          "title": "弘前市教育委員会の委員の任命について",
+          "result": "同意",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai1_b75",
+          "category": "市長提出議案",
+          "number": "議案第75号",
+          "title": "人権擁護委員候補者の推薦について",
+          "result": "同意",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai1_b76",
+          "category": "市長提出議案",
+          "number": "議案第76号",
+          "title": "令和７年度弘前市一般会計補正予算（第２号）",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai1_b77",
+          "category": "議員提出議案",
+          "number": "議員提出議案第１号",
+          "title": "弘前市議会の個人情報の保護に関する条例の一部を改正する条例案",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r7_teireikai1_b78",
+          "category": "請願",
+          "number": "議案第１号",
+          "title": "弘前市宿泊税条例（案）に関する請願書",
+          "result": "不採択",
+          "is_split": true
+        }
+      ]
+    },
+    {
+      "id": "r6_teireikai4",
+      "session_name": "令和6年第4回定例会",
+      "label": "2024年12月定例会（令和6年第4回定例会）",
+      "ym": "2024-12",
+      "kekka_url": "https://www.city.hirosaki.aomori.jp/gikai/2024-4_kekka.pdf",
+      "dayori_issue": "第81号（令和7年3月）",
+      "dayori_pages_label": "6〜7ページ",
+      "dayori_url": "https://www.city.hirosaki.aomori.jp/gikai/dayori0703.pdf#page=6",
+      "bills": [
+        {
+          "id": "r6_teireikai4_b01",
+          "category": "市長提出議案",
+          "number": "議案第88号",
+          "title": "事件処分の報告及び承認について（事件処分第６号）",
+          "result": "原案承認",
+          "is_split": false
+        },
+        {
+          "id": "r6_teireikai4_b02",
+          "category": "市長提出議案",
+          "number": "議案第89号",
+          "title": "令和６年度弘前市一般会計補正予算（第６号）",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r6_teireikai4_b03",
+          "category": "市長提出議案",
+          "number": "議案第90号",
+          "title": "令和６年度弘前市国民健康保険特別会計補正予算（第３号）",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r6_teireikai4_b04",
+          "category": "市長提出議案",
+          "number": "議案第91号",
+          "title": "令和６年度弘前市後期高齢者医療特別会計補正予算（第２号）",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r6_teireikai4_b05",
+          "category": "市長提出議案",
+          "number": "議案第92号",
+          "title": "令和６年度弘前市介護保険特別会計補正予算（第３号）",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r6_teireikai4_b06",
+          "category": "市長提出議案",
+          "number": "議案第93号",
+          "title": "令和６年度弘前市水道事業会計補正予算（第２号）",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r6_teireikai4_b07",
+          "category": "市長提出議案",
+          "number": "議案第94号",
+          "title": "令和６年度弘前市下水道事業会計補正予算（第２号）",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r6_teireikai4_b08",
+          "category": "市長提出議案",
+          "number": "議案第95号",
+          "title": "弘前市行政手続における特定の個人を識別するための番号の利用等に関する法律に基づく個人番号の利用及び特定個人情報の提供に関する条例の一部を改正する条例案",
+          "result": "原案可決",
+          "is_split": true
+        },
+        {
+          "id": "r6_teireikai4_b09",
+          "category": "市長提出議案",
+          "number": "議案第96号",
+          "title": "弘前市岩木保健福祉センター条例を廃止する条例案",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r6_teireikai4_b10",
+          "category": "市長提出議案",
+          "number": "議案第97号",
+          "title": "弘前市都市公園条例の一部を改正する条例案",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r6_teireikai4_b11",
+          "category": "市長提出議案",
+          "number": "議案第98号",
+          "title": "工事請負契約の締結について",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r6_teireikai4_b12",
+          "category": "市長提出議案",
+          "number": "議案第99号",
+          "title": "動産の取得について",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r6_teireikai4_b13",
+          "category": "市長提出議案",
+          "number": "議案第100号",
+          "title": "動産の取得について",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r6_teireikai4_b14",
+          "category": "市長提出議案",
+          "number": "議案第101号",
+          "title": "指定管理者の指定について",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r6_teireikai4_b15",
+          "category": "市長提出議案",
+          "number": "議案第102号",
+          "title": "指定管理者の指定について",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r6_teireikai4_b16",
+          "category": "市長提出議案",
+          "number": "議案第103号",
+          "title": "指定管理者の指定について",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r6_teireikai4_b17",
+          "category": "市長提出議案",
+          "number": "議案第104号",
+          "title": "指定管理者の指定について",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r6_teireikai4_b18",
+          "category": "市長提出議案",
+          "number": "議案第105号",
+          "title": "青森県市町村総合事務組合を組織する地方公共団体の数の減少及び青森県市町村総合事務組合規約の変更について",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r6_teireikai4_b19",
+          "category": "市長提出議案",
+          "number": "議案第106号",
+          "title": "令和６年度弘前市一般会計補正予算（第７号）",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r6_teireikai4_b20",
+          "category": "市長提出議案",
+          "number": "議案第107号",
+          "title": "令和６年度弘前市国民健康保険特別会計補正予算（第４号）",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r6_teireikai4_b21",
+          "category": "市長提出議案",
+          "number": "議案第108号",
+          "title": "令和６年度弘前市後期高齢者医療特別会計補正予算（第３号）",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r6_teireikai4_b22",
+          "category": "市長提出議案",
+          "number": "議案第109号",
+          "title": "令和６年度弘前市介護保険特別会計補正予算（第４号）",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r6_teireikai4_b23",
+          "category": "市長提出議案",
+          "number": "議案第110号",
+          "title": "令和６年度弘前市水道事業会計補正予算（第３号）",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r6_teireikai4_b24",
+          "category": "市長提出議案",
+          "number": "議案第111号",
+          "title": "令和６年度弘前市下水道事業会計補正予算（第３号）",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r6_teireikai4_b25",
+          "category": "市長提出議案",
+          "number": "議案第112号",
+          "title": "弘前市議員報酬、費用弁償等の額及びその支給方法条例の一部を改正する条例案",
+          "result": "原案可決",
+          "is_split": true
+        },
+        {
+          "id": "r6_teireikai4_b26",
+          "category": "市長提出議案",
+          "number": "議案第113号",
+          "title": "弘前市特別職の職員の給料等に関する条例の一部を改正する条例案",
+          "result": "原案可決",
+          "is_split": true
+        },
+        {
+          "id": "r6_teireikai4_b27",
+          "category": "市長提出議案",
+          "number": "議案第114号",
+          "title": "弘前市職員給与条例及び弘前市一般職の任期付職員の採用等に関する条例の一部を改正する条例案",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r6_teireikai4_b28",
+          "category": "市長提出議案",
+          "number": "議案第115号",
+          "title": "弘前市教育関係職員の給与等に関する条例の一部を改正する条例案",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r6_teireikai4_b29",
+          "category": "市長提出議案",
+          "number": "議案第116号",
+          "title": "令和６年度弘前市一般会計補正予算（第８号）",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r6_teireikai4_b30",
+          "category": "議員提出議案",
+          "number": "議員提出議案第２号",
+          "title": "弘前市議会会議規則の一部を改正する規則案",
+          "result": "原案可決",
+          "is_split": false
+        }
+      ]
+    },
+    {
+      "id": "r6_teireikai3",
+      "session_name": "令和6年第3回定例会",
+      "label": "2024年9月定例会（令和6年第3回定例会）",
+      "ym": "2024-09",
+      "kekka_url": "https://www.city.hirosaki.aomori.jp/gikai/2024-3_kekka.pdf",
+      "dayori_issue": "第80号（令和6年12月）",
+      "dayori_pages_label": "6〜7ページ",
+      "dayori_url": "https://www.city.hirosaki.aomori.jp/gikai/dayori0612.pdf#page=6",
+      "bills": [
+        {
+          "id": "r6_teireikai3_b01",
+          "category": "市長提出議案",
+          "number": "議案第68号",
+          "title": "令和６年度弘前市一般会計補正予算（第４号）",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r6_teireikai3_b02",
+          "category": "市長提出議案",
+          "number": "議案第69号",
+          "title": "令和６年度弘前市国民健康保険特別会計補正予算（第２号）",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r6_teireikai3_b03",
+          "category": "市長提出議案",
+          "number": "議案第70号",
+          "title": "令和６年度弘前市後期高齢者医療特別会計補正予算（第１号）",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r6_teireikai3_b04",
+          "category": "市長提出議案",
+          "number": "議案第71号",
+          "title": "令和６年度弘前市介護保険特別会計補正予算（第２号）",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r6_teireikai3_b05",
+          "category": "市長提出議案",
+          "number": "議案第72号",
+          "title": "令和６年度弘前市下水道事業会計補正予算（第１号）",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r6_teireikai3_b06",
+          "category": "市長提出議案",
+          "number": "議案第73号",
+          "title": "令和５年度弘前市一般会計歳入歳出決算の認定について",
+          "result": "原案認定",
+          "is_split": true
+        },
+        {
+          "id": "r6_teireikai3_b07",
+          "category": "市長提出議案",
+          "number": "議案第74号",
+          "title": "令和５年度弘前市国民健康保険特別会計歳入歳出決算の認定について",
+          "result": "原案認定",
+          "is_split": false
+        },
+        {
+          "id": "r6_teireikai3_b08",
+          "category": "市長提出議案",
+          "number": "議案第75号",
+          "title": "令和５年度弘前市後期高齢者医療特別会計歳入歳出決算の認定について",
+          "result": "原案認定",
+          "is_split": false
+        },
+        {
+          "id": "r6_teireikai3_b09",
+          "category": "市長提出議案",
+          "number": "議案第76号",
+          "title": "令和５年度弘前市介護保険特別会計歳入歳出決算の認定について",
+          "result": "原案認定",
+          "is_split": true
+        },
+        {
+          "id": "r6_teireikai3_b10",
+          "category": "市長提出議案",
+          "number": "議案第77号",
+          "title": "令和５年度弘前市水道事業会計利益の処分及び決算の認定について",
+          "result": "原案可決及び認定",
+          "is_split": false
+        },
+        {
+          "id": "r6_teireikai3_b11",
+          "category": "市長提出議案",
+          "number": "議案第78号",
+          "title": "令和５年度弘前市下水道事業会計利益の処分及び決算の認定について",
+          "result": "原案可決及び認定",
+          "is_split": false
+        },
+        {
+          "id": "r6_teireikai3_b12",
+          "category": "市長提出議案",
+          "number": "議案第79号",
+          "title": "弘前市行政手続における特定の個人を識別するための番号の利用等に関する法律に基づく個人番号の利用及び特定個人情報の提供に関する条例の一部を改正する条例案",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r6_teireikai3_b13",
+          "category": "市長提出議案",
+          "number": "議案第80号",
+          "title": "弘前市地方活力向上地域に係る固定資産税の特別措置に関する条例の一部を改正する条例案",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r6_teireikai3_b14",
+          "category": "市長提出議案",
+          "number": "議案第81号",
+          "title": "弘前市手数料条例の一部を改正する条例案",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r6_teireikai3_b15",
+          "category": "市長提出議案",
+          "number": "議案第82号",
+          "title": "弘前市下水道条例等の一部を改正する条例案",
+          "result": "原案可決",
+          "is_split": true
+        },
+        {
+          "id": "r6_teireikai3_b16",
+          "category": "市長提出議案",
+          "number": "議案第83号",
+          "title": "青森県後期高齢者医療広域連合規約の変更について",
+          "result": "原案可決",
+          "is_split": true
+        },
+        {
+          "id": "r6_teireikai3_b17",
+          "category": "市長提出議案",
+          "number": "議案第84号",
+          "title": "弘前市文化財施設条例の一部を改正する条例案",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r6_teireikai3_b18",
+          "category": "市長提出議案",
+          "number": "議案第85号",
+          "title": "不動産の取得について",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r6_teireikai3_b19",
+          "category": "市長提出議案",
+          "number": "議案第86号",
+          "title": "自動車事故に係る和解及び損害賠償の額の決定について",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r6_teireikai3_b20",
+          "category": "市長提出議案",
+          "number": "議案第87号",
+          "title": "人権擁護委員候補者の推薦について",
+          "result": "同意",
+          "is_split": false
+        },
+        {
+          "id": "r6_teireikai3_b21",
+          "category": "市長提出議案",
+          "number": "発議第１号",
+          "title": "西十和田トンネル（仮称）の早期建設について（意見書）",
+          "result": "原案可決",
+          "is_split": false
+        }
+      ]
+    },
+    {
+      "id": "r6_teireikai2",
+      "session_name": "令和6年第2回定例会",
+      "label": "2024年6月定例会（令和6年第2回定例会）",
+      "ym": "2024-06",
+      "kekka_url": "https://www.city.hirosaki.aomori.jp/gikai/2024-2_kekka.pdf",
+      "dayori_issue": "第79号（令和6年9月）",
+      "dayori_pages_label": "6〜7ページ",
+      "dayori_url": "https://www.city.hirosaki.aomori.jp/gikai/dayori0820.pdf#page=6",
+      "bills": [
+        {
+          "id": "r6_teireikai2_b01",
+          "category": "市長提出議案",
+          "number": "議案第47号",
+          "title": "事件処分の報告及び承認について（事件処分第３号）",
+          "result": "原案承認",
+          "is_split": false
+        },
+        {
+          "id": "r6_teireikai2_b02",
+          "category": "市長提出議案",
+          "number": "議案第48号",
+          "title": "事件処分の報告及び承認について（事件処分第４号）",
+          "result": "原案承認",
+          "is_split": false
+        },
+        {
+          "id": "r6_teireikai2_b03",
+          "category": "市長提出議案",
+          "number": "議案第49号",
+          "title": "事件処分の報告及び承認について（事件処分第５号）",
+          "result": "原案承認",
+          "is_split": false
+        },
+        {
+          "id": "r6_teireikai2_b04",
+          "category": "市長提出議案",
+          "number": "議案第50号",
+          "title": "令和６年度弘前市一般会計補正予算（第３号）",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r6_teireikai2_b05",
+          "category": "市長提出議案",
+          "number": "議案第51号",
+          "title": "令和６年度弘前市国民健康保険特別会計補正予算（第１号）",
+          "result": "原案可決",
+          "is_split": true
+        },
+        {
+          "id": "r6_teireikai2_b06",
+          "category": "市長提出議案",
+          "number": "議案第52号",
+          "title": "令和６年度弘前市介護保険特別会計補正予算（第１号）",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r6_teireikai2_b07",
+          "category": "市長提出議案",
+          "number": "議案第53号",
+          "title": "令和６年度弘前市水道事業会計補正予算（第１号）",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r6_teireikai2_b08",
+          "category": "市長提出議案",
+          "number": "議案第54号",
+          "title": "弘前市税条例等の一部を改正する条例案",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r6_teireikai2_b09",
+          "category": "市長提出議案",
+          "number": "議案第55号",
+          "title": "弘前市産業振興促進区域における固定資産税の特別措置に関する条例及び弘前市地方活力向上地域に係る固定資産税の特別措置に関する条例の一部を改正する条例案",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r6_teireikai2_b10",
+          "category": "市長提出議案",
+          "number": "議案第56号",
+          "title": "弘前市出張所設置条例及び弘前市児童館条例の一部を改正する条例案",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r6_teireikai2_b11",
+          "category": "市長提出議案",
+          "number": "議案第57号",
+          "title": "弘前市災害弔慰金の支給等に関する条例の一部を改正する条例案",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r6_teireikai2_b12",
+          "category": "市長提出議案",
+          "number": "議案第58号",
+          "title": "弘前市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例案",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r6_teireikai2_b13",
+          "category": "市長提出議案",
+          "number": "議案第59号",
+          "title": "弘前市国民健康保険条例の一部を改正する条例案",
+          "result": "原案可決",
+          "is_split": true
+        },
+        {
+          "id": "r6_teireikai2_b14",
+          "category": "市長提出議案",
+          "number": "議案第60号",
+          "title": "工事請負契約の締結について",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r6_teireikai2_b15",
+          "category": "市長提出議案",
+          "number": "議案第61号",
+          "title": "工事請負契約の締結について",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r6_teireikai2_b16",
+          "category": "市長提出議案",
+          "number": "議案第62号",
+          "title": "工事請負契約の締結について",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r6_teireikai2_b17",
+          "category": "市長提出議案",
+          "number": "議案第63号",
+          "title": "工事請負契約の締結について",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r6_teireikai2_b18",
+          "category": "市長提出議案",
+          "number": "議案第64号",
+          "title": "動産の取得について",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r6_teireikai2_b19",
+          "category": "市長提出議案",
+          "number": "議案第65号",
+          "title": "青森県市町村総合事務組合の共同処理する事務の変更及び青森県市町村総合事務組合規約の変更について",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r6_teireikai2_b20",
+          "category": "市長提出議案",
+          "number": "議案第66号",
+          "title": "物損事故に係る和解及び損害賠償の額の決定について",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r6_teireikai2_b21",
+          "category": "市長提出議案",
+          "number": "議案第67号",
+          "title": "物損事故に係る和解及び損害賠償の額の決定について",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r6_teireikai2_b22",
+          "category": "請願",
+          "number": "請願第１号",
+          "title": "「健康保険証の存続を求める意見書」の採択を求める請願について",
+          "result": "不採択",
+          "is_split": true
+        }
+      ]
+    },
+    {
+      "id": "r6_teireikai1",
+      "session_name": "令和6年第1回定例会",
+      "label": "2024年3月定例会（令和6年第1回定例会）",
+      "ym": "2024-03",
+      "kekka_url": "https://www.city.hirosaki.aomori.jp/gikai/2024-1_kekka.pdf",
+      "dayori_issue": "第78号（令和6年6月）",
+      "dayori_pages_label": "6〜7ページ",
+      "dayori_url": "https://www.city.hirosaki.aomori.jp/gikai/dayori0606.pdf#page=6",
+      "bills": [
+        {
+          "id": "r6_teireikai1_b01",
+          "category": "市長提出議案",
+          "number": "議案第１号",
+          "title": "事件処分の報告及び承認について（事件処分第１号）",
+          "result": "原案承認",
+          "is_split": false
+        },
+        {
+          "id": "r6_teireikai1_b02",
+          "category": "市長提出議案",
+          "number": "議案第２号",
+          "title": "事件処分の報告及び承認について（事件処分第２号）",
+          "result": "原案承認",
+          "is_split": false
+        },
+        {
+          "id": "r6_teireikai1_b03",
+          "category": "市長提出議案",
+          "number": "議案第３号",
+          "title": "令和５年度弘前市一般会計補正予算（第13号）",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r6_teireikai1_b04",
+          "category": "市長提出議案",
+          "number": "議案第４号",
+          "title": "令和５年度弘前市国民健康保険特別会計補正予算（第４号）",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r6_teireikai1_b05",
+          "category": "市長提出議案",
+          "number": "議案第５号",
+          "title": "令和５年度弘前市後期高齢者医療特別会計補正予算（第３号）",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r6_teireikai1_b06",
+          "category": "市長提出議案",
+          "number": "議案第６号",
+          "title": "令和５年度弘前市介護保険特別会計補正予算（第６号）",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r6_teireikai1_b07",
+          "category": "市長提出議案",
+          "number": "議案第７号",
+          "title": "令和５年度弘前市水道事業会計補正予算（第６号）",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r6_teireikai1_b08",
+          "category": "市長提出議案",
+          "number": "議案第８号",
+          "title": "令和５年度弘前市下水道事業会計補正予算（第６号）",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r6_teireikai1_b09",
+          "category": "市長提出議案",
+          "number": "議案第９号",
+          "title": "令和６年度弘前市一般会計予算",
+          "result": "原案可決",
+          "is_split": true
+        },
+        {
+          "id": "r6_teireikai1_b10",
+          "category": "市長提出議案",
+          "number": "議案第10号",
+          "title": "令和６年度弘前市国民健康保険特別会計予算",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r6_teireikai1_b11",
+          "category": "市長提出議案",
+          "number": "議案第11号",
+          "title": "令和６年度弘前市後期高齢者医療特別会計予算",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r6_teireikai1_b12",
+          "category": "市長提出議案",
+          "number": "議案第12号",
+          "title": "令和６年度弘前市介護保険特別会計予算",
+          "result": "原案可決",
+          "is_split": true
+        },
+        {
+          "id": "r6_teireikai1_b13",
+          "category": "市長提出議案",
+          "number": "議案第13号",
+          "title": "令和６年度弘前市水道事業会計予算",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r6_teireikai1_b14",
+          "category": "市長提出議案",
+          "number": "議案第14号",
+          "title": "令和６年度弘前市下水道事業会計予算",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r6_teireikai1_b15",
+          "category": "市長提出議案",
+          "number": "議案第15号",
+          "title": "弘前市事務分掌条例の一部を改正する条例案",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r6_teireikai1_b16",
+          "category": "市長提出議案",
+          "number": "議案第16号",
+          "title": "弘前市職員の育児休業等に関する条例等の一部を改正する条例案",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r6_teireikai1_b17",
+          "category": "市長提出議案",
+          "number": "議案第17号",
+          "title": "弘前市長等の損害賠償責任の一部免責に関する条例の一部を改正する条例案",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r6_teireikai1_b18",
+          "category": "市長提出議案",
+          "number": "議案第18号",
+          "title": "弘前市消防団条例の一部を改正する条例案",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r6_teireikai1_b19",
+          "category": "市長提出議案",
+          "number": "議案第19号",
+          "title": "弘前市行政手続における特定の個人を識別するための番号の利用等に関する法律に基づく個人番号の利用及び特定個人情報の提供に関する条例の一部を改正する条例案",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r6_teireikai1_b20",
+          "category": "市長提出議案",
+          "number": "議案第20号",
+          "title": "弘前市税条例及び弘前市手数料条例の一部を改正する条例案",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r6_teireikai1_b21",
+          "category": "市長提出議案",
+          "number": "議案第21号",
+          "title": "弘前市交流センター条例の一部を改正する条例案",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r6_teireikai1_b22",
+          "category": "市長提出議案",
+          "number": "議案第22号",
+          "title": "弘前市身体障害者福祉センター条例の一部を改正する条例案",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r6_teireikai1_b23",
+          "category": "市長提出議案",
+          "number": "議案第23号",
+          "title": "弘前市介護保険条例の一部を改正する条例案",
+          "result": "原案可決",
+          "is_split": true
+        },
+        {
+          "id": "r6_teireikai1_b24",
+          "category": "市長提出議案",
+          "number": "議案第24号",
+          "title": "弘前市指定地域密着型サービスの事業の人員、設備及び運営に関する基準等を定める条例等の一部を改正する条例案",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r6_teireikai1_b25",
+          "category": "市長提出議案",
+          "number": "議案第25号",
+          "title": "弘前市ひとり親家庭等医療費給付条例及び弘前市営住宅条例の一部を改正する条例案",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r6_teireikai1_b26",
+          "category": "市長提出議案",
+          "number": "議案第26号",
+          "title": "弘前市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例案",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r6_teireikai1_b27",
+          "category": "市長提出議案",
+          "number": "議案第27号",
+          "title": "弘前市手数料条例の一部を改正する条例案",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r6_teireikai1_b28",
+          "category": "市長提出議案",
+          "number": "議案第28号",
+          "title": "弘前市水道事業給水条例の一部を改正する条例案",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r6_teireikai1_b29",
+          "category": "市長提出議案",
+          "number": "議案第29号",
+          "title": "負担付きの贈与の受入れについて",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r6_teireikai1_b30",
+          "category": "市長提出議案",
+          "number": "議案第30号",
+          "title": "指定管理者の指定について",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r6_teireikai1_b31",
+          "category": "市長提出議案",
+          "number": "議案第31号",
+          "title": "指定管理者の指定についての議決の一部変更について",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r6_teireikai1_b32",
+          "category": "市長提出議案",
+          "number": "議案第32号",
+          "title": "指定管理者の指定について",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r6_teireikai1_b33",
+          "category": "市長提出議案",
+          "number": "議案第33号",
+          "title": "指定管理者の指定について",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r6_teireikai1_b34",
+          "category": "市長提出議案",
+          "number": "議案第34号",
+          "title": "市道路線の廃止について",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r6_teireikai1_b35",
+          "category": "市長提出議案",
+          "number": "議案第35号",
+          "title": "市道路線の認定について",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r6_teireikai1_b36",
+          "category": "市長提出議案",
+          "number": "議案第36号",
+          "title": "令和５年度弘前市一般会計補正予算（第14号）",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r6_teireikai1_b37",
+          "category": "市長提出議案",
+          "number": "議案第37号",
+          "title": "令和５年度弘前市介護保険特別会計補正予算（第７号）",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r6_teireikai1_b38",
+          "category": "市長提出議案",
+          "number": "議案第38号",
+          "title": "令和６年度弘前市一般会計補正予算（第１号）",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r6_teireikai1_b39",
+          "category": "市長提出議案",
+          "number": "議案第39号",
+          "title": "弘前市消防団員等公務災害補償条例の一部を改正する条例案",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r6_teireikai1_b40",
+          "category": "市長提出議案",
+          "number": "議案第40号",
+          "title": "弘前市副市長の選任について",
+          "result": "同意",
+          "is_split": false
+        },
+        {
+          "id": "r6_teireikai1_b41",
+          "category": "市長提出議案",
+          "number": "議案第41号",
+          "title": "弘前市教育委員会の教育長の任命について",
+          "result": "同意",
+          "is_split": false
+        },
+        {
+          "id": "r6_teireikai1_b42",
+          "category": "市長提出議案",
+          "number": "議案第42号",
+          "title": "弘前市教育委員会の委員の任命について",
+          "result": "同意",
+          "is_split": false
+        },
+        {
+          "id": "r6_teireikai1_b43",
+          "category": "市長提出議案",
+          "number": "議案第43号",
+          "title": "弘前市固定資産評価審査委員会の委員の選任について",
+          "result": "同意",
+          "is_split": false
+        },
+        {
+          "id": "r6_teireikai1_b44",
+          "category": "市長提出議案",
+          "number": "議案第44号",
+          "title": "弘前市固定資産評価審査委員会の委員の選任について",
+          "result": "同意",
+          "is_split": false
+        },
+        {
+          "id": "r6_teireikai1_b45",
+          "category": "市長提出議案",
+          "number": "議案第45号",
+          "title": "弘前市固定資産評価審査委員会の委員の選任について",
+          "result": "同意",
+          "is_split": false
+        },
+        {
+          "id": "r6_teireikai1_b46",
+          "category": "市長提出議案",
+          "number": "議案第46号",
+          "title": "人権擁護委員候補者の推薦について",
+          "result": "同意",
+          "is_split": false
+        },
+        {
+          "id": "r6_teireikai1_b47",
+          "category": "議員提出議案",
+          "number": "議員提出議案第１号",
+          "title": "弘前市地酒等による乾杯を推奨する条例案",
+          "result": "原案可決",
+          "is_split": false
+        }
+      ]
+    },
+    {
+      "id": "r5_teireikai4",
+      "session_name": "令和5年第4回定例会",
+      "label": "2023年12月定例会（令和5年第4回定例会）",
+      "ym": "2023-12",
+      "kekka_url": "https://www.city.hirosaki.aomori.jp/gikai/2023-4_kekka.pdf",
+      "dayori_issue": "第77号（令和6年3月）",
+      "dayori_pages_label": "6〜7ページ",
+      "dayori_url": "https://www.city.hirosaki.aomori.jp/gikai/dayori0603.pdf#page=6",
+      "bills": [
+        {
+          "id": "r5_teireikai4_b01",
+          "category": "市長提出議案",
+          "number": "議案第75号",
+          "title": "令和５年度弘前市一般会計補正予算（第７号）",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r5_teireikai4_b02",
+          "category": "市長提出議案",
+          "number": "議案第76号",
+          "title": "令和５年度弘前市一般会計補正予算（第８号）",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r5_teireikai4_b03",
+          "category": "市長提出議案",
+          "number": "議案第77号",
+          "title": "令和５年度弘前市国民健康保険特別会計補正予算（第２号）",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r5_teireikai4_b04",
+          "category": "市長提出議案",
+          "number": "議案第78号",
+          "title": "令和５年度弘前市介護保険特別会計補正予算（第４号）",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r5_teireikai4_b05",
+          "category": "市長提出議案",
+          "number": "議案第79号",
+          "title": "令和５年度弘前市水道事業会計補正予算（第３号）",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r5_teireikai4_b06",
+          "category": "市長提出議案",
+          "number": "議案第80号",
+          "title": "令和５年度弘前市水道事業会計補正予算（第４号）",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r5_teireikai4_b07",
+          "category": "市長提出議案",
+          "number": "議案第81号",
+          "title": "令和５年度弘前市下水道事業会計補正予算（第３号）",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r5_teireikai4_b08",
+          "category": "市長提出議案",
+          "number": "議案第82号",
+          "title": "令和５年度弘前市下水道事業会計補正予算（第４号）",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r5_teireikai4_b09",
+          "category": "市長提出議案",
+          "number": "議案第83号",
+          "title": "弘前市行政財産使用料徴収条例等の一部を改正する条例案",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r5_teireikai4_b10",
+          "category": "市長提出議案",
+          "number": "議案第84号",
+          "title": "弘前市監査委員条例等の一部を改正する条例案",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r5_teireikai4_b11",
+          "category": "市長提出議案",
+          "number": "議案第85号",
+          "title": "弘前市印鑑条例の一部を改正する条例案",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r5_teireikai4_b12",
+          "category": "市長提出議案",
+          "number": "議案第86号",
+          "title": "弘前市社会福祉センター条例案",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r5_teireikai4_b13",
+          "category": "市長提出議案",
+          "number": "議案第87号",
+          "title": "屋内ゲートボール場すぱーく弘前条例案",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r5_teireikai4_b14",
+          "category": "市長提出議案",
+          "number": "議案第88号",
+          "title": "弘前市行政手続における特定の個人を識別するための番号の利用等に関する法律に基づく個人番号の利用及び特定個人情報の提供に関する条例の一部を改正する条例案",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r5_teireikai4_b15",
+          "category": "市長提出議案",
+          "number": "議案第89号",
+          "title": "弘前市国民健康保険条例の一部を改正する条例案",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r5_teireikai4_b16",
+          "category": "市長提出議案",
+          "number": "議案第90号",
+          "title": "弘前市勤労青少年ホーム条例を廃止する条例案",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r5_teireikai4_b17",
+          "category": "市長提出議案",
+          "number": "議案第91号",
+          "title": "弘前市附属機関設置条例の一部を改正する条例案",
+          "result": "原案可決",
+          "is_split": true
+        },
+        {
+          "id": "r5_teireikai4_b18",
+          "category": "市長提出議案",
+          "number": "議案第92号",
+          "title": "弘前市道路占用料徴収条例の一部を改正する条例案",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r5_teireikai4_b19",
+          "category": "市長提出議案",
+          "number": "議案第93号",
+          "title": "弘前市都市改造記念会館条例の一部を改正する条例案",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r5_teireikai4_b20",
+          "category": "市長提出議案",
+          "number": "議案第94号",
+          "title": "動産の取得について",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r5_teireikai4_b21",
+          "category": "市長提出議案",
+          "number": "議案第95号",
+          "title": "動産の取得について",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r5_teireikai4_b22",
+          "category": "市長提出議案",
+          "number": "議案第96号",
+          "title": "指定管理者の指定について",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r5_teireikai4_b23",
+          "category": "市長提出議案",
+          "number": "議案第97号",
+          "title": "指定管理者の指定について",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r5_teireikai4_b24",
+          "category": "市長提出議案",
+          "number": "議案第98号",
+          "title": "指定管理者の指定について",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r5_teireikai4_b25",
+          "category": "市長提出議案",
+          "number": "議案第99号",
+          "title": "指定管理者の指定について",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r5_teireikai4_b26",
+          "category": "市長提出議案",
+          "number": "議案第100号",
+          "title": "指定管理者の指定について",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r5_teireikai4_b27",
+          "category": "市長提出議案",
+          "number": "議案第101号",
+          "title": "指定管理者の指定について",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r5_teireikai4_b28",
+          "category": "市長提出議案",
+          "number": "議案第102号",
+          "title": "指定管理者の指定について",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r5_teireikai4_b29",
+          "category": "市長提出議案",
+          "number": "議案第103号",
+          "title": "指定管理者の指定について",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r5_teireikai4_b30",
+          "category": "市長提出議案",
+          "number": "議案第104号",
+          "title": "指定管理者の指定について",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r5_teireikai4_b31",
+          "category": "市長提出議案",
+          "number": "議案第105号",
+          "title": "指定管理者の指定について",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r5_teireikai4_b32",
+          "category": "市長提出議案",
+          "number": "議案第106号",
+          "title": "指定管理者の指定について",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r5_teireikai4_b33",
+          "category": "市長提出議案",
+          "number": "議案第107号",
+          "title": "指定管理者の指定について",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r5_teireikai4_b34",
+          "category": "市長提出議案",
+          "number": "議案第108号",
+          "title": "指定管理者の指定について",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r5_teireikai4_b35",
+          "category": "市長提出議案",
+          "number": "議案第109号",
+          "title": "指定管理者の指定について",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r5_teireikai4_b36",
+          "category": "市長提出議案",
+          "number": "議案第110号",
+          "title": "指定管理者の指定について",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r5_teireikai4_b37",
+          "category": "市長提出議案",
+          "number": "議案第111号",
+          "title": "指定管理者の指定について",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r5_teireikai4_b38",
+          "category": "市長提出議案",
+          "number": "議案第112号",
+          "title": "指定管理者の指定について",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r5_teireikai4_b39",
+          "category": "市長提出議案",
+          "number": "議案第113号",
+          "title": "指定管理者の指定について",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r5_teireikai4_b40",
+          "category": "市長提出議案",
+          "number": "議案第114号",
+          "title": "指定管理者の指定について",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r5_teireikai4_b41",
+          "category": "市長提出議案",
+          "number": "議案第115号",
+          "title": "指定管理者の指定について",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r5_teireikai4_b42",
+          "category": "市長提出議案",
+          "number": "議案第116号",
+          "title": "指定管理者の指定について",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r5_teireikai4_b43",
+          "category": "市長提出議案",
+          "number": "議案第117号",
+          "title": "指定管理者の指定について",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r5_teireikai4_b44",
+          "category": "市長提出議案",
+          "number": "議案第118号",
+          "title": "指定管理者の指定について",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r5_teireikai4_b45",
+          "category": "市長提出議案",
+          "number": "議案第119号",
+          "title": "指定管理者の指定について",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r5_teireikai4_b46",
+          "category": "市長提出議案",
+          "number": "議案第120号",
+          "title": "指定管理者の指定について",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r5_teireikai4_b47",
+          "category": "市長提出議案",
+          "number": "議案第121号",
+          "title": "指定管理者の指定について",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r5_teireikai4_b48",
+          "category": "市長提出議案",
+          "number": "議案第122号",
+          "title": "指定管理者の指定について",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r5_teireikai4_b49",
+          "category": "市長提出議案",
+          "number": "議案第123号",
+          "title": "指定管理者の指定について",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r5_teireikai4_b50",
+          "category": "市長提出議案",
+          "number": "議案第124号",
+          "title": "指定管理者の指定について",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r5_teireikai4_b51",
+          "category": "市長提出議案",
+          "number": "議案第125号",
+          "title": "指定管理者の指定について",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r5_teireikai4_b52",
+          "category": "市長提出議案",
+          "number": "議案第126号",
+          "title": "指定管理者の指定について",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r5_teireikai4_b53",
+          "category": "市長提出議案",
+          "number": "議案第127号",
+          "title": "指定管理者の指定について",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r5_teireikai4_b54",
+          "category": "市長提出議案",
+          "number": "議案第128号",
+          "title": "指定管理者の指定について",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r5_teireikai4_b55",
+          "category": "市長提出議案",
+          "number": "議案第129号",
+          "title": "指定管理者の指定について",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r5_teireikai4_b56",
+          "category": "市長提出議案",
+          "number": "議案第130号",
+          "title": "指定管理者の指定について",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r5_teireikai4_b57",
+          "category": "市長提出議案",
+          "number": "議案第131号",
+          "title": "指定管理者の指定について",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r5_teireikai4_b58",
+          "category": "市長提出議案",
+          "number": "議案第132号",
+          "title": "指定管理者の指定について",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r5_teireikai4_b59",
+          "category": "市長提出議案",
+          "number": "議案第133号",
+          "title": "指定管理者の指定について",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r5_teireikai4_b60",
+          "category": "市長提出議案",
+          "number": "議案第134号",
+          "title": "指定管理者の指定について",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r5_teireikai4_b61",
+          "category": "市長提出議案",
+          "number": "議案第135号",
+          "title": "指定管理者の指定について",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r5_teireikai4_b62",
+          "category": "市長提出議案",
+          "number": "議案第136号",
+          "title": "指定管理者の指定について",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r5_teireikai4_b63",
+          "category": "市長提出議案",
+          "number": "議案第137号",
+          "title": "指定管理者の指定について",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r5_teireikai4_b64",
+          "category": "市長提出議案",
+          "number": "議案第138号",
+          "title": "指定管理者の指定について",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r5_teireikai4_b65",
+          "category": "市長提出議案",
+          "number": "議案第139号",
+          "title": "指定管理者の指定について",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r5_teireikai4_b66",
+          "category": "市長提出議案",
+          "number": "議案第140号",
+          "title": "指定管理者の指定について",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r5_teireikai4_b67",
+          "category": "市長提出議案",
+          "number": "議案第141号",
+          "title": "令和５年度弘前市一般会計補正予算（第９号）",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r5_teireikai4_b68",
+          "category": "市長提出議案",
+          "number": "議案第142号",
+          "title": "令和５年度弘前市国民健康保険特別会計補正予算（第３号）",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r5_teireikai4_b69",
+          "category": "市長提出議案",
+          "number": "議案第143号",
+          "title": "令和５年度弘前市後期高齢者医療特別会計補正予算（第２号）",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r5_teireikai4_b70",
+          "category": "市長提出議案",
+          "number": "議案第144号",
+          "title": "令和５年度弘前市介護保険特別会計補正予算（第５号）",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r5_teireikai4_b71",
+          "category": "市長提出議案",
+          "number": "議案第145号",
+          "title": "令和５年度弘前市水道事業会計補正予算（第５号）",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r5_teireikai4_b72",
+          "category": "市長提出議案",
+          "number": "議案第146号",
+          "title": "令和５年度弘前市下水道事業会計補正予算（第５号）",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r5_teireikai4_b73",
+          "category": "市長提出議案",
+          "number": "議案第147号",
+          "title": "弘前市議員報酬、費用弁償等の額及びその支給方法条例の一部を改正する条例案",
+          "result": "原案可決",
+          "is_split": true
+        },
+        {
+          "id": "r5_teireikai4_b74",
+          "category": "市長提出議案",
+          "number": "議案第148号",
+          "title": "弘前市特別職の職員の給料等に関する条例の一部を改正する条例案",
+          "result": "原案可決",
+          "is_split": true
+        },
+        {
+          "id": "r5_teireikai4_b75",
+          "category": "市長提出議案",
+          "number": "議案第149号",
+          "title": "弘前市職員給与条例等の一部を改正する条例案",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r5_teireikai4_b76",
+          "category": "市長提出議案",
+          "number": "議案第150号",
+          "title": "弘前市教育関係職員の給与等に関する条例の一部を改正する条例案",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r5_teireikai4_b77",
+          "category": "市長提出議案",
+          "number": "議案第151号",
+          "title": "令和５年度弘前市一般会計補正予算（第10号）",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r5_teireikai4_b78",
+          "category": "市長提出議案",
+          "number": "議案第152号",
+          "title": "弘前市手数料条例の一部を改正する条例案",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r5_teireikai4_b79",
+          "category": "市長提出議案",
+          "number": "議案第153号",
+          "title": "国家賠償請求事件に係る和解について",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r5_teireikai4_b80",
+          "category": "市長提出議案",
+          "number": "発議第１号",
+          "title": "西十和田トンネル（仮称）の早期建設について（意見書）",
+          "result": "原案可決",
+          "is_split": false
+        }
+      ]
+    },
+    {
+      "id": "r5_teireikai3",
+      "session_name": "令和5年第3回定例会",
+      "label": "2023年9月定例会（令和5年第3回定例会）",
+      "ym": "2023-09",
+      "kekka_url": "https://www.city.hirosaki.aomori.jp/gikai/2023-3_kekka.pdf",
+      "dayori_issue": "第76号（令和5年12月）",
+      "dayori_pages_label": "6〜7ページ",
+      "dayori_url": "https://www.city.hirosaki.aomori.jp/gikai/dayori0512.pdf#page=6",
+      "bills": [
+        {
+          "id": "r5_teireikai3_b01",
+          "category": "市長提出議案",
+          "number": "議案第53号",
+          "title": "令和５年度弘前市一般会計補正予算（第５号）",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r5_teireikai3_b02",
+          "category": "市長提出議案",
+          "number": "議案第54号",
+          "title": "令和５年度弘前市国民健康保険特別会計補正予算（第１号）",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r5_teireikai3_b03",
+          "category": "市長提出議案",
+          "number": "議案第55号",
+          "title": "令和５年度弘前市後期高齢者医療特別会計補正予算（第１号）",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r5_teireikai3_b04",
+          "category": "市長提出議案",
+          "number": "議案第56号",
+          "title": "令和５年度弘前市介護保険特別会計補正予算（第２号）",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r5_teireikai3_b05",
+          "category": "市長提出議案",
+          "number": "議案第57号",
+          "title": "令和５年度弘前市水道事業会計補正予算（第１号）",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r5_teireikai3_b06",
+          "category": "市長提出議案",
+          "number": "議案第58号",
+          "title": "令和５年度弘前市下水道事業会計補正予算（第１号）",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r5_teireikai3_b07",
+          "category": "市長提出議案",
+          "number": "議案第59号",
+          "title": "令和４年度弘前市一般会計歳入歳出決算の認定について",
+          "result": "原案認定",
+          "is_split": true
+        },
+        {
+          "id": "r5_teireikai3_b08",
+          "category": "市長提出議案",
+          "number": "議案第60号",
+          "title": "令和４年度弘前市国民健康保険特別会計歳入歳出決算の認定について",
+          "result": "原案認定",
+          "is_split": false
+        },
+        {
+          "id": "r5_teireikai3_b09",
+          "category": "市長提出議案",
+          "number": "議案第61号",
+          "title": "令和４年度弘前市後期高齢者医療特別会計歳入歳出決算の認定について",
+          "result": "原案認定",
+          "is_split": false
+        },
+        {
+          "id": "r5_teireikai3_b10",
+          "category": "市長提出議案",
+          "number": "議案第62号",
+          "title": "令和４年度弘前市介護保険特別会計歳入歳出決算の認定について",
+          "result": "原案認定",
+          "is_split": true
+        },
+        {
+          "id": "r5_teireikai3_b11",
+          "category": "市長提出議案",
+          "number": "議案第63号",
+          "title": "令和４年度弘前市病院事業清算費特別会計歳入歳出決算の認定について",
+          "result": "原案認定",
+          "is_split": false
+        },
+        {
+          "id": "r5_teireikai3_b12",
+          "category": "市長提出議案",
+          "number": "議案第64号",
+          "title": "令和４年度弘前市水道事業会計利益の処分及び決算の認定について",
+          "result": "原案可決及び認定",
+          "is_split": false
+        },
+        {
+          "id": "r5_teireikai3_b13",
+          "category": "市長提出議案",
+          "number": "議案第65号",
+          "title": "令和４年度弘前市下水道事業会計利益の処分及び決算の認定について",
+          "result": "原案可決及び認定",
+          "is_split": false
+        },
+        {
+          "id": "r5_teireikai3_b14",
+          "category": "市長提出議案",
+          "number": "議案第66号",
+          "title": "弘前市弥生荘条例等の一部を改正する条例案",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r5_teireikai3_b15",
+          "category": "市長提出議案",
+          "number": "議案第67号",
+          "title": "弘前市空き家等の活用、適正管理等に関する条例の一部を改正する条例案",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r5_teireikai3_b16",
+          "category": "市長提出議案",
+          "number": "議案第68号",
+          "title": "動産の取得について",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r5_teireikai3_b17",
+          "category": "市長提出議案",
+          "number": "議案第69号",
+          "title": "自動車事故に係る和解及び損害賠償の額の決定について",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r5_teireikai3_b18",
+          "category": "市長提出議案",
+          "number": "議案第70号",
+          "title": "令和５年度弘前市介護保険特別会計補正予算（第３号）",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r5_teireikai3_b19",
+          "category": "市長提出議案",
+          "number": "議案第71号",
+          "title": "令和５年度弘前市一般会計補正予算（第６号）",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r5_teireikai3_b20",
+          "category": "市長提出議案",
+          "number": "議案第72号",
+          "title": "令和５年度弘前市水道事業会計補正予算（第２号）",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r5_teireikai3_b21",
+          "category": "市長提出議案",
+          "number": "議案第73号",
+          "title": "令和５年度弘前市下水道事業会計補正予算（第２号）",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r5_teireikai3_b22",
+          "category": "市長提出議案",
+          "number": "議案第74号",
+          "title": "人権擁護委員候補者の推薦について",
+          "result": "同意",
+          "is_split": false
+        },
+        {
+          "id": "r5_teireikai3_b23",
+          "category": "請願",
+          "number": "請願第３号",
+          "title": "再審法（刑事訴訟法の再審規定）の改正を求める意見書に関する請願書",
+          "result": "不採択",
+          "is_split": true
+        }
+      ]
+    },
+    {
+      "id": "r5_teireikai2",
+      "session_name": "令和5年第2回定例会",
+      "label": "2023年6月定例会（令和5年第2回定例会）",
+      "ym": "2023-06",
+      "kekka_url": "https://www.city.hirosaki.aomori.jp/gikai/2023-2_kekka.pdf",
+      "dayori_issue": "第75号（令和5年9月）",
+      "dayori_pages_label": "6〜7ページ",
+      "dayori_url": "https://www.city.hirosaki.aomori.jp/gikai/dayori0509.pdf#page=6",
+      "bills": [
+        {
+          "id": "r5_teireikai2_b01",
+          "category": "市長提出議案",
+          "number": "議案第40号",
+          "title": "令和５年度弘前市一般会計補正予算（第３号）",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r5_teireikai2_b02",
+          "category": "市長提出議案",
+          "number": "議案第41号",
+          "title": "令和５年度弘前市介護保険特別会計補正予算（第１号）",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r5_teireikai2_b03",
+          "category": "市長提出議案",
+          "number": "議案第42号",
+          "title": "弘前市職員の勤務時間、休暇等に関する条例等の一部を改正する条例案",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r5_teireikai2_b04",
+          "category": "市長提出議案",
+          "number": "議案第43号",
+          "title": "弘前市税条例の一部を改正する条例案",
+          "result": "原案可決",
+          "is_split": true
+        },
+        {
+          "id": "r5_teireikai2_b05",
+          "category": "市長提出議案",
+          "number": "議案第44号",
+          "title": "弘前市国民健康保険条例の一部を改正する条例案",
+          "result": "原案可決",
+          "is_split": true
+        },
+        {
+          "id": "r5_teireikai2_b06",
+          "category": "市長提出議案",
+          "number": "議案第45号",
+          "title": "弘前市相馬ダム周辺農山村広場条例の一部を改正する条例案",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r5_teireikai2_b07",
+          "category": "市長提出議案",
+          "number": "議案第46号",
+          "title": "弘前市地域の成長発展の基盤強化のための固定資産税の特別措置に関する条例の一部を改正する条例案",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r5_teireikai2_b08",
+          "category": "市長提出議案",
+          "number": "議案第47号",
+          "title": "弘前市附属機関設置条例の一部を改正する条例案",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r5_teireikai2_b09",
+          "category": "市長提出議案",
+          "number": "議案第48号",
+          "title": "弘前市手数料条例の一部を改正する条例案",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r5_teireikai2_b10",
+          "category": "市長提出議案",
+          "number": "議案第49号",
+          "title": "工事請負契約の締結について",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r5_teireikai2_b11",
+          "category": "市長提出議案",
+          "number": "議案第50号",
+          "title": "西目屋村と弘前市との間のごみ処理事務委託の廃止について",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r5_teireikai2_b12",
+          "category": "市長提出議案",
+          "number": "議案第51号",
+          "title": "令和５年度弘前市一般会計補正予算（第４号）",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r5_teireikai2_b13",
+          "category": "市長提出議案",
+          "number": "議案第52号",
+          "title": "動産の取得について",
+          "result": "原案可決",
+          "is_split": false
+        },
+        {
+          "id": "r5_teireikai2_b14",
+          "category": "請願",
+          "number": "請願第２号",
+          "title": "学校給食の無償化を求める請願",
+          "result": "不採択",
+          "is_split": true
+        }
+      ]
+    }
+  ]
+}

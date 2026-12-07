@@ -29,6 +29,9 @@
         <button type="button" class="nav-tab is-active" data-tab="topics" aria-pressed="true">
           質問と答弁
         </button>
+        <button type="button" class="nav-tab" data-tab="votes" aria-pressed="false">
+          議決結果
+        </button>
         <button type="button" class="nav-tab" data-tab="councilors" aria-pressed="false">
           議員一覧
         </button>
@@ -114,7 +117,56 @@
       </div>
     </section>
 
-    <!-- View 2: Councilors Directory -->
+    <!-- View 2: Voting Results (議決結果) -->
+    <section id="view-votes" class="view-section" hidden>
+      <div class="directory-header">
+        <div>
+          <h2 id="votes-heading" class="section-heading">定例会の議決結果</h2>
+          <p class="panel-hint">
+            弘前市議会の議決結果PDFをもとに一覧化しています。賛否が分かれた議案・請願には、各議員の賛否表が載っている「市議会だより」公式PDFへのリンクを併記しています。
+          </p>
+        </div>
+        <div class="segmented-control" role="group" aria-label="表示対象">
+          <button type="button" class="seg-btn is-active" data-votes-scope="split" aria-pressed="true">
+            賛否が分かれた議案のみ
+          </button>
+          <button type="button" class="seg-btn" data-votes-scope="all" aria-pressed="false">
+            すべての議案
+          </button>
+        </div>
+      </div>
+
+      <div class="search-panel">
+        <label for="votes-search-input" class="section-label">議案名・番号で探す</label>
+        <div class="search-row">
+          <input
+            type="search"
+            id="votes-search-input"
+            class="search-input"
+            placeholder="例：宿泊税、国民健康保険、一般会計予算、請願、報酬"
+            autocomplete="off"
+          >
+          <button type="button" id="votes-clear-filters" class="btn-secondary" hidden>
+            条件をクリア
+          </button>
+        </div>
+      </div>
+
+      <div id="votes-session-panel" class="theme-panel">
+        <details id="votes-session-details" class="session-details">
+          <summary class="session-summary">
+            <span class="session-summary-title">定例会で絞り込む</span>
+            <span id="votes-session-status" class="session-summary-status"></span>
+          </summary>
+          <div id="votes-session-chips" class="theme-chips session-chips-inner" role="group" aria-label="議決結果の定例会"></div>
+        </details>
+      </div>
+
+      <p id="votes-results-count" class="results-count" aria-live="polite" style="margin-bottom: 14px;"></p>
+      <div id="votes-list" class="votes-list"></div>
+    </section>
+
+    <!-- View 3: Councilors Directory -->
     <section id="view-councilors" class="view-section" hidden>
       <div class="directory-header">
         <div>
@@ -140,7 +192,7 @@
           収録期間中に在任していた方（前議員）
         </summary>
         <p class="panel-hint former-note">
-          収録範囲の本会議で一般質問を行っていた前議員です。当時の発言は「質問と答弁を探す」からも閲覧できます。
+          収録範囲の本会議で一般質問を行っていた前議員です。当時の発言は「質問と答弁」からも閲覧できます。
         </p>
         <div id="former-councilors-container" class="councilors-grid"></div>
       </details>

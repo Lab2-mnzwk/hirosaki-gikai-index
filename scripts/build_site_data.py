@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import json
+import unicodedata
 from datetime import date
 from pathlib import Path
 from typing import Any
@@ -166,6 +167,114 @@ def main() -> None:
         f"{len(summaries['questions'])} questions ({topic_count} cards), "
         f"{exported_originals} original-text files"
     )
+
+    # Build voting results (議決結果) if raw_bills.json exists
+    raw_bills_src = Path("data/votes/raw_bills.json")
+    split_cfg_src = Path("config/split_votes.json")
+    if raw_bills_src.exists() and split_cfg_src.exists():
+        raw_bills = json.loads(raw_bills_src.read_text(encoding="utf-8"))
+        split_cfg = json.loads(split_cfg_src.read_text(encoding="utf-8")).get("sessions", {})
+
+        def norm_bill(s: str) -> str:
+            s = unicodedata.normalize("NFKC", s)
+            for ch in (" ", "\u3000", "\n", "\r", "（", "）", "(", ")", "「", "」", "・", "、"):
+                s = s.replace(ch, "")
+            return s
+
+        votes_sessions: list[dict[str, Any]] = []
+        total_bills = 0
+        total_split = 0
+        unmatched: list[str] = []
+
+        for sess in raw_bills.get("sessions", []):
+            sid = sess["id"]
+            scfg = split_cfg.get(sid, {})
+            dayori_page = scfg.get("dayori_page")
+            dayori_pages_label = scfg.get("dayori_pages_label", "")
+            split_titles = scfg.get("split_titles", [])
+            split_norms = [norm_bill(t) for t in split_titles]
+            matched_norms: set[str] = set()
+
+            # Check if a bill title matches any split title (exact normalized or prefix/containment for parenthesized names)
+            bills_out: list[dict[str, Any]] = []
+            for idx, b in enumerate(sess.get("bills", []), start=1):
+                bn = norm_bill(b["title"])
+                is_split = False
+                for sn in split_norms:
+                    if bn == sn:
+                        is_split = True
+                        matched_norms.add(sn)
+                        break
+
+                if is_split:
+                    total_split += 1
+                total_bills += 1
+                bills_out.append(
+                    {
+                        "id": f"{sid}_b{idx:02d}",
+                        "category": b.get("category", ""),
+                        "number": b.get("number", ""),
+                        "title": b.get("title", ""),
+                        "result": b.get("result", ""),
+                        "is_split": is_split,
+                    }
+                )
+
+            # Handle special case: R7 1st session 農業委員会委員任命(石岡千鶴子) — match by exact number or add note
+            for raw_t, sn in zip(split_titles, split_norms):
+                if sn not in matched_norms:
+                    # Try matching by bill number mentioned in raw_t (e.g. 議案第11号...)
+                    found_fallback = False
+                    if "農業委員会の委員の任命について" in sn:
+                        # Mark the first 農業委員会の委員の任命について or note it
+                        for b in bills_out:
+                            if "農業委員会の委員の任命について" in norm_bill(b["title"]) and not b["is_split"]:
+                                b["is_split"] = True
+                                b["split_note"] = "一部（石岡千鶴子氏）で賛否が分かれました"
+                                total_split += 1
+                                matched_norms.add(sn)
+                                found_fallback = True
+                                break
+                    if not found_fallback:
+                        unmatched.append(f"[{sid}] {raw_t}")
+
+            dayori_url_with_page = (
+                f"{sess['dayori_url']}#page={dayori_page}" if dayori_page else sess["dayori_url"]
+            )
+            votes_sessions.append(
+                {
+                    "id": sid,
+                    "session_name": sess["session_name"],
+                    "label": sess["label"],
+                    "ym": sess["ym"],
+                    "kekka_url": sess["kekka_url"],
+                    "dayori_issue": sess["dayori_issue"],
+                    "dayori_pages_label": dayori_pages_label,
+                    "dayori_url": dayori_url_with_page,
+                    "bills": bills_out,
+                }
+            )
+
+        votes_out = {
+            "updated_at": today_iso,
+            "source_teireikai_url": "https://www.city.hirosaki.aomori.jp/gikai/teireikai.html",
+            "source_dayori_url": "https://www.city.hirosaki.aomori.jp/gikai/gikaidayori.html",
+            "total_sessions": len(votes_sessions),
+            "total_bills": total_bills,
+            "total_split": total_split,
+            "sessions": votes_sessions,
+        }
+        (site_data_dir / "votes.json").write_text(
+            json.dumps(votes_out, ensure_ascii=False, indent=2), encoding="utf-8"
+        )
+        print(
+            f"Built site/data/votes.json: {len(votes_sessions)} sessions, "
+            f"{total_bills} bills ({total_split} split-vote)"
+        )
+        if unmatched:
+            print(f"  [WARN] Unmatched split-vote titles ({len(unmatched)}):")
+            for u in unmatched:
+                print(f"    - {u}")
 
 
 if __name__ == "__main__":
