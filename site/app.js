@@ -29,6 +29,11 @@ const state = {
   summaries: null,
   flatTopics: [],
   searchTimer: null,
+  votesData: null,
+  votesScope: "split", // "split" | "all"
+  votesSession: null,
+  votesQuery: "",
+  votesSearchTimer: null,
 };
 
 function katakanaToHiragana(str) {
@@ -87,7 +92,7 @@ function getFactionSortKey(faction) {
 function readUrlState() {
   const params = new URLSearchParams(window.location.search);
   const tab = params.get("tab");
-  if (tab === "councilors") state.activeTab = "councilors";
+  if (tab === "councilors" || tab === "votes") state.activeTab = tab;
   if (params.get("theme")) state.selectedTheme = params.get("theme");
   if (params.get("session")) state.selectedSession = params.get("session");
   if (params.get("councilor")) state.selectedCouncilor = params.get("councilor");
@@ -97,7 +102,9 @@ function readUrlState() {
 
 function syncUrlState() {
   const params = new URLSearchParams();
-  if (state.activeTab === "councilors") params.set("tab", "councilors");
+  if (state.activeTab === "councilors" || state.activeTab === "votes") {
+    params.set("tab", state.activeTab);
+  }
   if (state.selectedTheme) params.set("theme", state.selectedTheme);
   if (state.selectedSession) params.set("session", state.selectedSession);
   if (state.selectedCouncilor) params.set("councilor", state.selectedCouncilor);
@@ -111,10 +118,11 @@ function syncUrlState() {
 }
 
 async function loadData() {
-  const [themesRes, councilorsRes, summariesRes] = await Promise.all([
+  const [themesRes, councilorsRes, summariesRes, votesRes] = await Promise.all([
     fetch("data/themes.json"),
     fetch("data/councilors.json"),
     fetch("data/summaries.json"),
+    fetch("data/votes.json").catch(() => null),
   ]);
 
   if (!themesRes.ok || !councilorsRes.ok || !summariesRes.ok) {
@@ -124,6 +132,7 @@ async function loadData() {
   const themesData = await themesRes.json();
   const councilorsData = await councilorsRes.json();
   const summariesData = await summariesRes.json();
+  state.votesData = votesRes && votesRes.ok ? await votesRes.json() : null;
 
   state.themes = themesData.themes || [];
   state.themeById = new Map(state.themes.map((t) => [t.id, t]));
@@ -226,6 +235,7 @@ function switchTab(tabName) {
     btn.setAttribute("aria-pressed", String(isActive));
   });
   document.getElementById("view-topics").hidden = tabName !== "topics";
+  document.getElementById("view-votes").hidden = tabName !== "votes";
   document.getElementById("view-councilors").hidden = tabName !== "councilors";
   syncUrlState();
 }
@@ -873,6 +883,188 @@ function bindEvents() {
       if (e.target === origDialog) origDialog.close();
     });
   }
+
+  // Votes tab controls
+  document.querySelectorAll("[data-votes-scope]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      state.votesScope = btn.dataset.votesScope;
+      document.querySelectorAll("[data-votes-scope]").forEach((b) => {
+        const active = b.dataset.votesScope === state.votesScope;
+        b.classList.toggle("is-active", active);
+        b.setAttribute("aria-pressed", String(active));
+      });
+      renderVotes();
+    });
+  });
+
+  const votesSearchInput = document.getElementById("votes-search-input");
+  const votesClearBtn = document.getElementById("votes-clear-filters");
+  if (votesSearchInput) {
+    votesSearchInput.addEventListener("input", () => {
+      clearTimeout(state.votesSearchTimer);
+      state.votesSearchTimer = setTimeout(() => {
+        state.votesQuery = votesSearchInput.value;
+        renderVotes();
+      }, 200);
+    });
+  }
+  if (votesClearBtn) {
+    votesClearBtn.addEventListener("click", () => {
+      state.votesQuery = "";
+      state.votesSession = null;
+      if (votesSearchInput) votesSearchInput.value = "";
+      renderVotesSessionChips();
+      renderVotes();
+    });
+  }
+}
+
+function renderVotesSessionChips() {
+  const container = document.getElementById("votes-session-chips");
+  const statusEl = document.getElementById("votes-session-status");
+  if (!container || !state.votesData) return;
+
+  const sessions = state.votesData.sessions || [];
+  if (statusEl) {
+    if (state.votesSession) {
+      const cur = sessions.find((s) => s.id === state.votesSession);
+      statusEl.textContent = cur ? cur.label : state.votesSession;
+      statusEl.classList.add("is-active");
+    } else {
+      statusEl.textContent = `すべての定例会（全${sessions.length}回）`;
+      statusEl.classList.remove("is-active");
+    }
+  }
+
+  container.innerHTML = "";
+  const allBtn = document.createElement("button");
+  allBtn.type = "button";
+  const allSelected = state.votesSession === null;
+  allBtn.className = `theme-chip${allSelected ? " is-selected" : ""}`;
+  allBtn.setAttribute("aria-pressed", String(allSelected));
+  allBtn.textContent = "すべての定例会";
+  allBtn.addEventListener("click", () => {
+    state.votesSession = null;
+    renderVotesSessionChips();
+    renderVotes();
+  });
+  container.appendChild(allBtn);
+
+  for (const sess of sessions) {
+    const btn = document.createElement("button");
+    btn.type = "button";
+    const isSelected = state.votesSession === sess.id;
+    btn.className = `theme-chip${isSelected ? " is-selected" : ""}`;
+    btn.setAttribute("aria-pressed", String(isSelected));
+    btn.textContent = sess.label;
+    btn.addEventListener("click", () => {
+      state.votesSession = isSelected ? null : sess.id;
+      renderVotesSessionChips();
+      renderVotes();
+    });
+    container.appendChild(btn);
+  }
+}
+
+function renderVotes() {
+  const listEl = document.getElementById("votes-list");
+  const countEl = document.getElementById("votes-results-count");
+  const clearBtn = document.getElementById("votes-clear-filters");
+  if (!listEl || !state.votesData) return;
+
+  // Update scope toggle labels with counts
+  const splitBtn = document.querySelector('[data-votes-scope="split"]');
+  const allBtn = document.querySelector('[data-votes-scope="all"]');
+  if (splitBtn) splitBtn.textContent = `賛否が分かれた議案のみ（${state.votesData.total_split}件）`;
+  if (allBtn) allBtn.textContent = `すべての議案（${state.votesData.total_bills}件）`;
+
+  const tokens = normalizeForSearch(state.votesQuery)
+    .split(/[\s\u3000]+/)
+    .filter(Boolean);
+
+  if (clearBtn) {
+    clearBtn.hidden = !state.votesSession && tokens.length === 0;
+  }
+
+  const sessions = state.votesData.sessions || [];
+  let matchedCount = 0;
+  const groupsHtml = [];
+
+  for (const sess of sessions) {
+    if (state.votesSession && sess.id !== state.votesSession) continue;
+
+    const filteredBills = (sess.bills || []).filter((b) => {
+      if (state.votesScope === "split" && !b.is_split) return false;
+      if (tokens.length > 0) {
+        const blob = normalizeForSearch(`${b.category} ${b.number} ${b.title} ${b.result} ${sess.label}`);
+        for (const tk of tokens) {
+          if (!blob.includes(tk)) return false;
+        }
+      }
+      return true;
+    });
+
+    if (filteredBills.length === 0) continue;
+    matchedCount += filteredBills.length;
+
+    const rowsHtml = filteredBills
+      .map((b) => {
+        const isNegative = b.result.includes("否決") || b.result.includes("不採択");
+        const resultCls = isNegative ? "vote-result-badge is-negative" : "vote-result-badge";
+        const splitLinkHtml = b.is_split
+          ? `<div class="vote-split-box">
+               <span class="vote-split-tag">賛否が分かれた議案</span>
+               <a class="vote-dayori-link" href="${escapeHtml(sess.dayori_url)}" target="_blank" rel="noopener noreferrer">
+                 各議員の賛否は市議会だより${escapeHtml(sess.dayori_issue)}${sess.dayori_pages_label ? `（${escapeHtml(sess.dayori_pages_label)}）` : ""}に掲載 ↗
+               </a>
+               ${b.split_note ? `<span class="vote-split-note">※${escapeHtml(b.split_note)}</span>` : ""}
+             </div>`
+          : "";
+
+        return `
+          <li class="vote-bill-item${b.is_split ? " is-split" : ""}">
+            <div class="vote-bill-main">
+              <div class="vote-bill-meta">
+                <span class="vote-bill-cat">${escapeHtml(b.category)}</span>
+                <span class="vote-bill-num">${escapeHtml(b.number)}</span>
+              </div>
+              <p class="vote-bill-title">${escapeHtml(b.title)}</p>
+              ${splitLinkHtml}
+            </div>
+            <span class="${resultCls}">${escapeHtml(b.result)}</span>
+          </li>
+        `;
+      })
+      .join("");
+
+    groupsHtml.push(`
+      <section class="vote-session-group">
+        <div class="vote-session-header">
+          <h3 class="vote-session-title">${escapeHtml(sess.label)}</h3>
+          <div class="vote-session-links">
+            <a href="${escapeHtml(sess.kekka_url)}" target="_blank" rel="noopener noreferrer">公式の議決結果PDF ↗</a>
+            <a href="${escapeHtml(sess.dayori_url)}" target="_blank" rel="noopener noreferrer">市議会だより${escapeHtml(sess.dayori_issue)} ↗</a>
+          </div>
+        </div>
+        <ul class="vote-bill-list">${rowsHtml}</ul>
+      </section>
+    `);
+  }
+
+  if (countEl) {
+    const scopeLabel = state.votesScope === "split" ? "賛否が分かれた議案" : "議案・請願";
+    countEl.textContent = `${scopeLabel}：${matchedCount}件を表示`;
+  }
+
+  if (groupsHtml.length === 0) {
+    listEl.innerHTML = `
+      <div class="empty-state">
+        <p>条件に一致する議案が見つかりませんでした。</p>
+      </div>
+    `;
+  } else {
+    listEl.innerHTML = groupsHtml.join("");
+  }
 }
 
 const originalTextCache = new Map();
@@ -1020,6 +1212,8 @@ async function init() {
     renderThemeChips();
     renderSessionChips();
     renderTopics();
+    renderVotesSessionChips();
+    renderVotes();
     renderCouncilors();
     switchTab(state.activeTab);
     focusCardFromHash();
