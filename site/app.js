@@ -569,6 +569,7 @@ function renderTopics() {
                 type="button"
                 class="btn-source"
                 data-open-original="${escapeHtml(item.questionId)}"
+                data-orig-card-id="${escapeHtml(item.cardId)}"
                 data-orig-councilor="${escapeHtml(item.councilor)}"
                 data-orig-date="${escapeHtml(formatDateJp(item.date))}"
                 data-orig-session="${escapeHtml(item.sessionName)}"
@@ -611,6 +612,7 @@ function renderTopics() {
   listEl.querySelectorAll("[data-open-original]").forEach((btn) => {
     btn.addEventListener("click", () => {
       openOriginalModal(btn.dataset.openOriginal, {
+        cardId: btn.dataset.origCardId || "",
         councilor: btn.dataset.origCouncilor || "",
         dateLabel: btn.dataset.origDate || "",
         sessionName: btn.dataset.origSession || "",
@@ -945,6 +947,22 @@ async function openOriginalModal(questionId, fallbackMeta) {
       })
       .join("");
 
+    const siblingTopics = state.flatTopics.filter((t) => t.questionId === questionId);
+    const siblingTopicsHtml =
+      siblingTopics.length > 1
+        ? `<div class="orig-topics-bar">
+             <span class="orig-jump-label">この日の一般質問（全${siblingTopics.length}話題）：</span>
+             <div class="orig-topics-list">
+               ${siblingTopics
+                 .map((t) => {
+                   const isCurrent = t.cardId === fallbackMeta.cardId;
+                   return `<span class="orig-topic-pill${isCurrent ? " is-current" : ""}">${isCurrent ? "▶ " : ""}${escapeHtml(t.title)}</span>`;
+                 })
+                 .join("")}
+             </div>
+           </div>`
+        : "";
+
     bodyEl.innerHTML = `
       <p class="orig-note">
         出典：弘前市議会 ${escapeHtml(meetingTitle)}（${escapeHtml(dateLabel)}）／
@@ -952,6 +970,7 @@ async function openOriginalModal(questionId, fallbackMeta) {
         <a href="${escapeHtml(sourceUrl)}" target="_blank" rel="noopener noreferrer">公式会議録 ↗</a>
         でご確認ください。
       </p>
+      ${siblingTopicsHtml}
       ${
         turns.length > 1
           ? `<div class="orig-jump-bar" role="navigation" aria-label="発言者へ移動">
