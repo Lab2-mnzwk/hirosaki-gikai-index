@@ -732,6 +732,11 @@ a:hover {
   border-bottom: 1px solid var(--border);
 }
 
+.orig-dialog-header .btn-secondary {
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
 .orig-dialog-title {
   margin: 0;
   font-size: 1rem;
@@ -758,6 +763,40 @@ a:hover {
   border: 1px solid var(--border);
   padding: 10px 14px;
   border-radius: var(--radius-sm);
+}
+
+.orig-topics-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 8px;
+  margin-bottom: 12px;
+  padding: 10px 12px;
+  border-radius: var(--radius-sm);
+  background: var(--bg);
+  border: 1px solid var(--border);
+}
+
+.orig-topics-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.orig-topic-pill {
+  font-size: 0.78rem;
+  padding: 2px 9px;
+  border-radius: 999px;
+  background: var(--surface-subtle);
+  border: 1px solid var(--border);
+  color: var(--text-muted);
+}
+
+.orig-topic-pill.is-current {
+  background: var(--accent-soft);
+  border-color: var(--accent-border);
+  color: var(--accent-text);
+  font-weight: 700;
 }
 
 .orig-jump-bar {
