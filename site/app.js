@@ -956,7 +956,7 @@ async function openOriginalModal(questionId, fallbackMeta) {
                ${siblingTopics
                  .map((t) => {
                    const isCurrent = t.cardId === fallbackMeta.cardId;
-                   return `<span class="orig-topic-pill${isCurrent ? " is-current" : ""}">${isCurrent ? "▶ " : ""}${escapeHtml(t.title)}</span>`;
+                   return `<span class="orig-topic-pill${isCurrent ? " is-current" : ""}">${escapeHtml(t.title)}</span>`;
                  })
                  .join("")}
              </div>
