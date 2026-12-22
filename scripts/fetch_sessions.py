@@ -47,6 +47,9 @@ SESSION_PRESETS: dict[str, list[tuple[str, str, str]]] = {
         ("r5_teireikai3", "令和 5年", "令和 5年 第3回定例会 "),
         ("r5_teireikai4", "令和 5年", "令和 5年 第4回定例会 "),
     ],
+    "r8-3": [
+        ("r8_teireikai3", "令和 8年", "令和 8年 第3回定例会 "),
+    ],
 }
 
 
