@@ -2,7 +2,7 @@
 
 Usage:
     python scripts/fetch_sessions.py --preset latest-year
-    python scripts/fetch_sessions.py --sessions "令和 8年 第1回定例会 " "令和 7年 第4回定例会 "
+    python scripts/fetch_sessions.py --preset r8-3
 """
 
 from __future__ import annotations
@@ -27,10 +27,10 @@ from kensaku_client import KensakuClient
 
 SESSION_PRESETS: dict[str, list[tuple[str, str, str]]] = {
     "latest-year": [
-        ("r7_teireikai3", "令和 7年", "令和 7年 第3回定例会 "),
         ("r7_teireikai4", "令和 7年", "令和 7年 第4回定例会 "),
         ("r8_teireikai1", "令和 8年", "令和 8年 第1回定例会 "),
         ("r8_teireikai2", "令和 8年", "令和 8年 第2回定例会 "),
+        ("r8_teireikai3", "令和 8年", "令和 8年 第3回定例会 "),
     ],
     "r7-first-half": [
         ("r7_teireikai1", "令和 7年", "令和 7年 第1回定例会 "),
@@ -218,6 +218,8 @@ def main() -> None:
 
     for slug, year_depth, session_value in targets:
         result = fetch_one_session(client, year_depth, session_value)
+        if not result["general_questions"]:
+            raise SystemExit(f"{slug}: no general questions found, refusing to overwrite session data")
         full_path = out_dir / f"{slug}_full.json"
         gq_path = out_dir / f"{slug}_gq.json"
 

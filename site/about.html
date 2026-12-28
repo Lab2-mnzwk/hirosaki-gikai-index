@@ -69,12 +69,12 @@
 
       <h2>4. 収録範囲</h2>
       <ul>
-        <li>収録対象は、弘前市議会の本会議で行われた<strong>一般質問</strong>と、各定例会の<strong>議決結果</strong>です。</li>
+        <li>収録対象は、弘前市議会の本会議で行われた<strong>一般質問</strong>と、定例会・臨時会の<strong>議決結果</strong>です。</li>
         <li>議決結果では、公式の議決結果PDFをもとに議案の件名と結果を並べ、賛否が分かれた議案・請願には各議員の賛否表が載っている「市議会だより」公式PDFへのリンクを併記しています（議員ごとの賛成・反対の集計や評価は行いません）。</li>
         <li>一般質問は議員の議会活動の一部です。議案への質疑・討論や、常任委員会・特別委員会での審査などは当サイトの収録対象外です（本会議の討論・採決や委員長報告は<a href="https://www.kensakusystem.jp/hirosaki/index.html" target="_blank" rel="noopener noreferrer">公式の会議録検索システム ↗</a>、常任委員会の議案審査は<a href="https://www.city.hirosaki.aomori.jp/gikai/iinkaikaigiroku.html" target="_blank" rel="noopener noreferrer">常任委員会会議録 ↗</a>で閲覧できます）。</li>
         <li>各カードの要約範囲は、<strong>最初の質問と、それに対する市の最初の答弁まで</strong>です。その後の再質問・再答弁のやり取りは公式会議録でご確認ください。</li>
-        <li>議員一覧は、弘前市議会公式ホームページの名簿（トップ画面に基準日を明記）をもとにしています。収録期間中に在任していた前議員は、別枠で掲載しています。</li>
-        <li>更新は、各定例会の公式会議録が公開された後に順次行います。</li>
+        <li>議員一覧は、弘前市議会公式ホームページの名簿（議員一覧に名簿の基準日と取得日を明記）をもとにしています。収録期間中に在任していた前議員は、別枠で掲載しています。</li>
+        <li>一般質問は公式会議録、議決結果は公式の議決結果PDFが公開された後に順次更新します。議決結果のみを先に掲載する場合は、賛否の内訳を「未確認」として扱います。賛否が分かれた案件には、賛成・反対の両方が確認できたものを掲載し、除斥による退席や欠席を反対には数えません。</li>
       </ul>
 
       <h2>5. このサイトの作り方と仕組み</h2>
@@ -107,10 +107,10 @@
       <ul>
         <li>AIが出力した要約データは、そのまま公開せず、専用の検証プログラムを通して全件チェックしています。
           <ul>
-            <li>元の会議録データと、質問ID・会議名・日付・議員名・公式会議録URLが1文字も違わず一致しているか</li>
+            <li>質問IDに重複がなく、会議名（空白と日付の表記を整理）・日付・議員名・公式会議録URLが取得した会議録データと一致しているか</li>
             <li>見出しの文字数（20文字以内）や必須項目の抜け漏れがないか</li>
             <li>評価語・禁止語が含まれていないか（該当があれば自動で警告）</li>
-            <li>対象定例会の一般質問が1件も欠けずに収録されているか（網羅率100％の確認）</li>
+            <li>取得した一般質問のすべてのIDに要約があるか</li>
           </ul>
         </li>
         <li>自動チェックを通過したデータのみを統合し、サイト表示用のJSONファイルへ変換しています。</li>
@@ -119,7 +119,7 @@
       <h3>④ サイトの仕組みとプライバシー</h3>
       <ul>
         <li><strong>純粋な静的サイト：</strong>このサイトはHTML・CSS・JavaScriptとJSONファイルだけで構成された静的サイトとして公開しています。</li>
-        <li><strong>ブラウザ完結の検索：</strong>キーワード検索やテーマ・定例会・議員での絞り込みは、すべて閲覧者のブラウザ内で処理されます。そのため、検索した言葉が運営者のサーバーへ送信・記録されることはありません。</li>
+        <li><strong>検索とURLの共有：</strong>検索や絞り込みはブラウザ内で処理します。「質問と答弁」の検索語や絞り込み条件はURLに含まれます。ページの再読み込みや共有リンクへのアクセス時にサーバーへ送信され、アクセスログなどに残る場合があります。URLを共有する際は内容をご確認ください。</li>
         <li><strong>透明性の担保：</strong>データ取得スクリプト、AI要約の編集ガイドライン、自動検証スクリプト、統合済みデータはすべて<a href="https://github.com/Lab2-mnzwk/hirosaki-gikai-index" target="_blank" rel="noopener noreferrer">GitHubリポジトリ ↗</a>にて公開しています。</li>
       </ul>
 
@@ -138,7 +138,7 @@
         <li>
           <a href="https://www.city.hirosaki.aomori.jp/gikai/teireikai.html" target="_blank" rel="noopener noreferrer">
             弘前市議会 本会議開催状況（議決結果PDF） ↗
-          </a>（各定例会の議案・請願の議決結果）
+          </a>（定例会・臨時会の議案・請願の議決結果）
         </li>
         <li>
           <a href="https://www.city.hirosaki.aomori.jp/gikai/gikaidayori.html" target="_blank" rel="noopener noreferrer">
@@ -192,13 +192,20 @@
         <thead>
           <tr>
             <th>日付</th>
-            <th>対象カード</th>
+            <th>対象</th>
             <th>訂正内容</th>
           </tr>
         </thead>
         <tbody>
           <tr>
-            <td colspan="3">現在、訂正の記録はありません。</td>
+            <td>2026年12月26日</td>
+            <td>令和7年第1回定例会の農業委員任命</td>
+            <td>第48号の「賛否が分かれた議案」表示を削除しました。<a href="https://www.city.hirosaki.aomori.jp/gikai/dayori0706.pdf#page=6">市議会だより第82号（6〜7ページ）</a>に記載された<a href="https://www.kensakusystem.jp/hirosaki/cgi-bin3/ResultFrame.exe?Code=jdos47sfsd973gseoq&amp;fileName=R070321A&amp;startPos=76920" target="_blank" rel="noopener noreferrer">第53号の採決</a>での退席は除斥によるもので、反対票はありません。</td>
+          </tr>
+          <tr>
+            <td>2026年12月26日</td>
+            <td>令和5年第4回、令和6年・7年第3回、令和8年第1回・第3回の各定例会</td>
+            <td>発議5件の区分を「議員発議」に訂正しました。議決結果に変更はありません。</td>
           </tr>
         </tbody>
       </table>

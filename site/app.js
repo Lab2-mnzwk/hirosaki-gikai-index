@@ -30,7 +30,7 @@ const state = {
   flatTopics: [],
   searchTimer: null,
   votesData: null,
-  votesScope: "split", // "split" | "all"
+  votesScope: "all", // "split" | "all"
   votesSession: null,
   votesQuery: "",
   votesSearchTimer: null,
@@ -210,25 +210,44 @@ async function loadData() {
   if (footerMinutesLink && summariesData.source_index_url) {
     footerMinutesLink.href = summariesData.source_index_url;
   }
+}
 
+function renderScopeBanner() {
   const scopeBanner = document.getElementById("scope-banner-text");
-  if (scopeBanner) {
-    const qCount = (summariesData.questions || []).length;
-    const tCount = state.flatTopics.length;
-    const coverage = summariesData.coverage_label || "";
-    const updated = summariesData.updated_at ? formatDateJp(summariesData.updated_at) : "";
-    const sessionCount = state.sessions.length;
-    const parts = [];
-    parts.push(
-      `収録範囲：${coverage ? `${coverage}の` : ""}${sessionCount}定例会の一般質問 ${qCount}件（話題ごとに${tCount}件）`
-    );
-    if (updated) parts.push(`最終更新 ${updated}`);
-    scopeBanner.textContent = parts.join(" ｜ ");
+  const summariesData = state.summaries;
+  if (!scopeBanner || !summariesData) return;
+  if (state.activeTab === "votes") {
+    if (!state.votesData) {
+      scopeBanner.textContent = "議決結果の収録範囲を取得できませんでした。";
+      return;
+    }
+    const { sessions, total_bills, updated_at } = state.votesData;
+    const months = sessions.map((s) => s.ym).sort();
+    const period = months.length ? formatYearMonthJp(months[0]) + "〜" + formatYearMonthJp(months.at(-1)) : "";
+    scopeBanner.textContent = `収録範囲：${period}の定例会・臨時会 計${sessions.length}回（議案・請願 ${total_bills}件） ｜ 最終更新 ${formatDateJp(updated_at)}`;
+    return;
   }
+  if (state.activeTab === "councilors") {
+    const { as_of, fetched_at } = state.councilorsMeta;
+    scopeBanner.textContent = `公式名簿の基準日：${formatDateJp(as_of)} ｜ 取得日：${formatDateJp(fetched_at)}`;
+    return;
+  }
+  const qCount = (summariesData.questions || []).length;
+  const tCount = state.flatTopics.length;
+  const coverage = summariesData.coverage_label || "";
+  const updated = summariesData.updated_at ? formatDateJp(summariesData.updated_at) : "";
+  const sessionCount = state.sessions.length;
+  const parts = [];
+  parts.push(
+    `収録範囲：${coverage ? `${coverage}の` : ""}${sessionCount}定例会の一般質問 ${qCount}件（話題ごとに${tCount}件）`
+  );
+  if (updated) parts.push(`最終更新 ${updated}`);
+  scopeBanner.textContent = parts.join(" ｜ ");
 }
 
 function switchTab(tabName) {
   state.activeTab = tabName;
+  renderScopeBanner();
   document.querySelectorAll(".nav-tab").forEach((btn) => {
     const isActive = btn.dataset.tab === tabName;
     btn.classList.toggle("is-active", isActive);
@@ -931,7 +950,7 @@ function renderVotesSessionChips() {
       statusEl.textContent = cur ? cur.label : state.votesSession;
       statusEl.classList.add("is-active");
     } else {
-      statusEl.textContent = `すべての定例会（全${sessions.length}回）`;
+      statusEl.textContent = `すべての会議（全${sessions.length}回）`;
       statusEl.classList.remove("is-active");
     }
   }
@@ -942,7 +961,7 @@ function renderVotesSessionChips() {
   const allSelected = state.votesSession === null;
   allBtn.className = `theme-chip${allSelected ? " is-selected" : ""}`;
   allBtn.setAttribute("aria-pressed", String(allSelected));
-  allBtn.textContent = "すべての定例会";
+  allBtn.textContent = "すべての会議";
   allBtn.addEventListener("click", () => {
     state.votesSession = null;
     renderVotesSessionChips();
@@ -970,7 +989,11 @@ function renderVotes() {
   const listEl = document.getElementById("votes-list");
   const countEl = document.getElementById("votes-results-count");
   const clearBtn = document.getElementById("votes-clear-filters");
-  if (!listEl || !state.votesData) return;
+  if (!listEl) return;
+  if (!state.votesData) {
+    listEl.textContent = "議決結果を読み込めませんでした。時間をおいて再読み込みしてください。";
+    return;
+  }
 
   // Update scope toggle labels with counts
   const splitBtn = document.querySelector('[data-votes-scope="split"]');
@@ -987,6 +1010,15 @@ function renderVotes() {
   }
 
   const sessions = state.votesData.sessions || [];
+  const selected = sessions.find((s) => s.id === state.votesSession);
+  const pending = (selected ? [selected] : sessions)
+    .filter((s) => s.bills.some((bill) => bill.is_split === null));
+  const notice = document.getElementById("votes-pending");
+  notice.hidden = !pending.length;
+  notice.textContent = pending.length
+    ? pending.map((s) => s.session_name).join("、") +
+      "は賛否の内訳が未確認です。議決結果は「すべての議案」でご覧いただけます。"
+    : "";
   let matchedCount = 0;
   const groupsHtml = [];
 
@@ -1007,17 +1039,22 @@ function renderVotes() {
     if (filteredBills.length === 0) continue;
     matchedCount += filteredBills.length;
 
+    const dayoriLink = sess.dayori_url
+      ? `<a href="${escapeHtml(sess.dayori_url)}" target="_blank" rel="noopener noreferrer">市議会だより${escapeHtml(sess.dayori_issue)} ↗</a>`
+      : "";
+    const minutesLink = sess.minutes_url
+      ? `<a href="${escapeHtml(sess.minutes_url)}" target="_blank" rel="noopener noreferrer">公式会議録 ↗</a>`
+      : "";
     const rowsHtml = filteredBills
       .map((b) => {
         const isNegative = b.result.includes("否決") || b.result.includes("不採択");
         const resultCls = isNegative ? "vote-result-badge is-negative" : "vote-result-badge";
-        const splitLinkHtml = b.is_split
+        const splitLinkHtml = b.is_split && sess.dayori_url
           ? `<div class="vote-split-box">
                <span class="vote-split-tag">賛否が分かれた議案</span>
                <a class="vote-dayori-link" href="${escapeHtml(sess.dayori_url)}" target="_blank" rel="noopener noreferrer">
                  各議員の賛否は市議会だより${escapeHtml(sess.dayori_issue)}${sess.dayori_pages_label ? `（${escapeHtml(sess.dayori_pages_label)}）` : ""}に掲載 ↗
                </a>
-               ${b.split_note ? `<span class="vote-split-note">※${escapeHtml(b.split_note)}</span>` : ""}
              </div>`
           : "";
 
@@ -1043,7 +1080,8 @@ function renderVotes() {
           <h3 class="vote-session-title">${escapeHtml(sess.label)}</h3>
           <div class="vote-session-links">
             <a href="${escapeHtml(sess.kekka_url)}" target="_blank" rel="noopener noreferrer">公式の議決結果PDF ↗</a>
-            <a href="${escapeHtml(sess.dayori_url)}" target="_blank" rel="noopener noreferrer">市議会だより${escapeHtml(sess.dayori_issue)} ↗</a>
+            ${dayoriLink}
+            ${minutesLink}
           </div>
         </div>
         <ul class="vote-bill-list">${rowsHtml}</ul>
@@ -1057,11 +1095,13 @@ function renderVotes() {
   }
 
   if (groupsHtml.length === 0) {
-    listEl.innerHTML = `
-      <div class="empty-state">
-        <p>条件に一致する議案が見つかりませんでした。</p>
-      </div>
-    `;
+    let message = "条件に一致する議案が見つかりませんでした。";
+    if (selected && state.votesScope === "split" && pending.length) {
+      message = "この会議の賛否の内訳は確認後に掲載します。";
+    } else if (selected && state.votesScope === "split" && !selected.bills.some((b) => b.is_split)) {
+      message = "この会議で賛否が分かれた議案はありません。";
+    }
+    listEl.innerHTML = `<div class="empty-state"><p>${message}</p></div>`;
   } else {
     listEl.innerHTML = groupsHtml.join("");
   }

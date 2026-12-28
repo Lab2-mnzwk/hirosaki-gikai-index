@@ -33,6 +33,8 @@ def load_canonical_questions(paths: list[Path]) -> dict[str, dict[str, Any]]:
             continue
         data = json.loads(p.read_text(encoding="utf-8"))
         for q in data.get("general_questions", []):
+            if q["id"] in canonical:
+                raise ValueError(f"Duplicate question in minutes: {q['id']} ({p})")
             canonical[q["id"]] = q
     return canonical
 
@@ -53,16 +55,22 @@ def validate_question(
     if not re.match(r"^\d{4}-\d{2}-\d{2}$", str(q.get("date", ""))):
         errors.append(f"[{qid}] invalid date format: {q.get('date')!r}")
 
-    if qid in canonical:
+    if qid not in canonical:
+        errors.append(f"[{qid}] unknown question ID")
+    else:
         ref = canonical[qid]
-        if q.get("source_url") != ref["source_url"]:
-            errors.append(
-                f"[{qid}] source_url mismatch: got {q.get('source_url')!r}, expected {ref['source_url']!r}"
-            )
-        if q.get("councilor") != ref["questioner"]:
-            warnings.append(
-                f"[{qid}] councilor name differs from minutes: got {q.get('councilor')!r}, minutes={ref['questioner']!r}"
-            )
+        # Minutes include whitespace and the date inside the meeting title.
+        meeting = re.sub(r"\s+", "", ref["meeting_title"])
+        meeting = re.sub(r"\d+月\d+日）$", "）", meeting)
+        expected = {
+            "meeting": meeting,
+            "date": ref["date"],
+            "councilor": ref["questioner"],
+            "source_url": ref["source_url"],
+        }
+        for field, value in expected.items():
+            if q.get(field) != value:
+                errors.append(f"[{qid}] {field} mismatch: got {q.get(field)!r}, expected {value!r}")
 
     topics = q.get("topics", [])
     if not isinstance(topics, list) or len(topics) == 0:
@@ -121,11 +129,9 @@ def main() -> None:
 
     themes_cfg = json.loads(Path("config/themes.json").read_text(encoding="utf-8"))
     valid_theme_ids = {t["id"] for t in themes_cfg["themes"]}
-    canonical_paths = [
-        Path("data/poc/general_questions_r8_2.json"),
-        *sorted(Path("data/sessions").glob("*_gq.json")),
-    ]
-    canonical = load_canonical_questions(canonical_paths)
+    canonical = load_canonical_questions(sorted(Path("data/sessions").glob("*_gq.json")))
+    if not canonical:
+        raise SystemExit("No canonical questions found in data/sessions/")
 
     poc_inbox_dir = Path("data/poc/summaries_inbox")
     poc_inbox_dir.mkdir(parents=True, exist_ok=True)
@@ -145,20 +151,22 @@ def main() -> None:
         if not path.exists():
             continue
         data = json.loads(path.read_text(encoding="utf-8"))
-        if data.get("source_index_url"):
+        if isinstance(data, dict) and data.get("source_index_url"):
             source_index_url = data["source_index_url"]
         questions = data.get("questions", []) if isinstance(data, dict) else data
         print(f"Loaded {len(questions)} questions from {path}")
         for q in questions:
-            merged_by_id[q["id"]] = q
+            qid = q.get("id")
+            if not qid or qid in merged_by_id:
+                raise SystemExit(f"Missing or duplicate question ID {qid!r} in {path}")
+            merged_by_id[qid] = q
 
-    # Sort newest date first, then ascending by id within the same date
-    merged_list = sorted(
-        merged_by_id.values(),
-        key=lambda q: (q.get("date", ""),),
-        reverse=True,
-    )
+    missing = sorted(canonical.keys() - merged_by_id.keys())
+    if missing:
+        raise SystemExit(f"Missing summaries for {len(missing)} question(s): {', '.join(missing)}")
+
     # Stable sort within each date by id ascending
+    merged_list = list(merged_by_id.values())
     merged_list.sort(key=lambda q: q.get("id", ""))
     merged_list.sort(key=lambda q: q.get("date", ""), reverse=True)
 

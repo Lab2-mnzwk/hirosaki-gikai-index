@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import json
 import re
+from datetime import date
 from pathlib import Path
 from typing import Any
 
@@ -16,6 +17,15 @@ GIIN_URL = "https://www.city.hirosaki.aomori.jp/gikai/giin.html"
 
 def normalize_name(name: str) -> str:
     return re.sub(r"[\s\u3000]+", "", name)
+
+
+def parse_as_of(html: str) -> str:
+    text = BeautifulSoup(html, "html.parser").get_text(" ", strip=True)
+    match = re.search(r"令和\s*(元|\d+)\s*年\s*(\d+)\s*月\s*(\d+)\s*日\s*現在", text)
+    if not match:
+        raise ValueError("Official roster date not found in giin.html")
+    year, month, day = match.groups()
+    return date(2018 + int(year.replace("元", "1")), int(month), int(day)).isoformat()
 
 
 def parse_councilors(html: str) -> list[dict[str, Any]]:
@@ -132,9 +142,12 @@ def verify_name_matching(councilors: list[dict[str, Any]]) -> None:
 
 def main() -> None:
     client = KensakuClient(cache_dir="cache/raw", min_interval=2.0)
-    res = client.fetch(GIIN_URL)
+    res = client.fetch(GIIN_URL, use_cache=False)
     html = res.raw_bytes.decode("utf-8", errors="replace")
+    as_of = parse_as_of(html)
     councilors = parse_councilors(html)
+    if not councilors:
+        raise ValueError("No councilors found in giin.html")
     print(f"Parsed {len(councilors)} councilors from {GIIN_URL} (from_cache={res.from_cache})")
 
     verify_name_matching(councilors)
@@ -145,6 +158,8 @@ def main() -> None:
         json.dumps(
             {
                 "source_url": GIIN_URL,
+                "as_of": as_of,
+                "fetched_at": date.today().isoformat(),
                 "sort_order": "五十音順（kana）",
                 "councilors": councilors,
             },

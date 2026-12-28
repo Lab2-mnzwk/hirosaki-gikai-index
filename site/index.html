@@ -121,17 +121,17 @@
     <section id="view-votes" class="view-section" hidden>
       <div class="directory-header">
         <div>
-          <h2 id="votes-heading" class="section-heading">定例会の議決結果</h2>
+          <h2 id="votes-heading" class="section-heading">定例会・臨時会の議決結果</h2>
           <p class="panel-hint">
-            弘前市議会の議決結果PDFをもとに一覧化しています。賛否が分かれた議案・請願には、各議員の賛否表が載っている「市議会だより」公式PDFへのリンクを併記しています。
+            弘前市議会の公式PDFをもとに、議案・請願の結果を掲載しています。賛否が分かれた案件では「市議会だより」で各議員の賛否を確認できます。
           </p>
         </div>
         <div class="segmented-control" role="group" aria-label="表示対象">
-          <button type="button" class="seg-btn is-active" data-votes-scope="split" aria-pressed="true">
-            賛否が分かれた議案のみ
-          </button>
-          <button type="button" class="seg-btn" data-votes-scope="all" aria-pressed="false">
+          <button type="button" class="seg-btn is-active" data-votes-scope="all" aria-pressed="true">
             すべての議案
+          </button>
+          <button type="button" class="seg-btn" data-votes-scope="split" aria-pressed="false">
+            賛否が分かれた議案のみ
           </button>
         </div>
       </div>
@@ -155,13 +155,14 @@
       <div id="votes-session-panel" class="theme-panel">
         <details id="votes-session-details" class="session-details">
           <summary class="session-summary">
-            <span class="session-summary-title">定例会で絞り込む</span>
+            <span class="session-summary-title">会議で絞り込む</span>
             <span id="votes-session-status" class="session-summary-status"></span>
           </summary>
-          <div id="votes-session-chips" class="theme-chips session-chips-inner" role="group" aria-label="議決結果の定例会"></div>
+          <div id="votes-session-chips" class="theme-chips session-chips-inner" role="group" aria-label="議決結果の会議"></div>
         </details>
       </div>
 
+      <p id="votes-pending" class="panel-hint" hidden></p>
       <p id="votes-results-count" class="results-count" aria-live="polite" style="margin-bottom: 14px;"></p>
       <div id="votes-list" class="votes-list"></div>
     </section>

@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import json
 import unicodedata
+from collections import Counter
 from datetime import date
 from pathlib import Path
 from typing import Any
@@ -14,6 +15,39 @@ def format_month_jp(iso_date: str) -> str:
     if len(parts) < 2:
         return iso_date
     return f"{int(parts[0])}年{int(parts[1])}月"
+
+
+def write_dated_json(path: Path, data: dict[str, Any]) -> None:
+    """Keep each dataset's update date when only other datasets changed."""
+    if path.exists():
+        previous = json.loads(path.read_text(encoding="utf-8"))
+        if {**previous, "updated_at": data["updated_at"]} == data:
+            return
+    path.write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
+
+
+def norm_bill(title: str) -> str:
+    return unicodedata.normalize("NFKC", title).translate(
+        str.maketrans("", "", " \n\r()「」・、")
+    )
+
+
+def split_flags(session: dict[str, Any], config: dict[str, Any]) -> list[bool | None]:
+    """None means the vote breakdown has not yet been checked."""
+    titles = [norm_bill(b["title"]) for b in session["bills"]]
+    if "split_titles" not in config:
+        return [None] * len(titles)
+
+    counts = Counter(titles)
+    split = set()
+    for title in config["split_titles"]:
+        key = norm_bill(title)
+        if counts[key] != 1 or key in split:
+            raise ValueError(f"{session['id']}: missing or ambiguous split vote: {title}")
+        split.add(key)
+    if split and not (session.get("dayori_url") and session.get("dayori_issue")):
+        raise ValueError(f"{session['id']}: missing split vote source")
+    return [title in split for title in titles]
 
 
 def main() -> None:
@@ -95,7 +129,8 @@ def main() -> None:
 
     councilors_out = {
         "source_url": councilors_data.get("source_url", ""),
-        "as_of": today_iso,
+        "as_of": councilors_data["as_of"],
+        "fetched_at": councilors_data["fetched_at"],
         "total_seats": 28,
         "current_count": len(current_list),
         "vacant_seats": max(0, 28 - len(current_list)),
@@ -110,9 +145,7 @@ def main() -> None:
     (site_data_dir / "councilors.json").write_text(
         json.dumps(councilors_out, ensure_ascii=False, indent=2), encoding="utf-8"
     )
-    (site_data_dir / "summaries.json").write_text(
-        json.dumps(summaries, ensure_ascii=False, indent=2), encoding="utf-8"
-    )
+    write_dated_json(site_data_dir / "summaries.json", summaries)
 
     # Export per-question verbatim original text (initial question + initial answers) for lazy loading
     originals_dir = site_data_dir / "originals"
@@ -175,85 +208,29 @@ def main() -> None:
         raw_bills = json.loads(raw_bills_src.read_text(encoding="utf-8"))
         split_cfg = json.loads(split_cfg_src.read_text(encoding="utf-8")).get("sessions", {})
 
-        def norm_bill(s: str) -> str:
-            s = unicodedata.normalize("NFKC", s)
-            for ch in (" ", "\u3000", "\n", "\r", "（", "）", "(", ")", "「", "」", "・", "、"):
-                s = s.replace(ch, "")
-            return s
-
         votes_sessions: list[dict[str, Any]] = []
         total_bills = 0
         total_split = 0
-        unmatched: list[str] = []
 
-        for sess in raw_bills.get("sessions", []):
+        for sess in raw_bills["sessions"]:
             sid = sess["id"]
             scfg = split_cfg.get(sid, {})
-            dayori_page = scfg.get("dayori_page")
-            dayori_pages_label = scfg.get("dayori_pages_label", "")
-            split_titles = scfg.get("split_titles", [])
-            split_norms = [norm_bill(t) for t in split_titles]
-            matched_norms: set[str] = set()
-
-            # Check if a bill title matches any split title (exact normalized or prefix/containment for parenthesized names)
-            bills_out: list[dict[str, Any]] = []
-            for idx, b in enumerate(sess.get("bills", []), start=1):
-                bn = norm_bill(b["title"])
-                is_split = False
-                for sn in split_norms:
-                    if bn == sn:
-                        is_split = True
-                        matched_norms.add(sn)
-                        break
-
-                if is_split:
-                    total_split += 1
-                total_bills += 1
-                bills_out.append(
-                    {
-                        "id": f"{sid}_b{idx:02d}",
-                        "category": b.get("category", ""),
-                        "number": b.get("number", ""),
-                        "title": b.get("title", ""),
-                        "result": b.get("result", ""),
-                        "is_split": is_split,
-                    }
-                )
-
-            # Handle special case: R7 1st session 農業委員会委員任命(石岡千鶴子) — match by exact number or add note
-            for raw_t, sn in zip(split_titles, split_norms):
-                if sn not in matched_norms:
-                    # Try matching by bill number mentioned in raw_t (e.g. 議案第11号...)
-                    found_fallback = False
-                    if "農業委員会の委員の任命について" in sn:
-                        # Mark the first 農業委員会の委員の任命について or note it
-                        for b in bills_out:
-                            if "農業委員会の委員の任命について" in norm_bill(b["title"]) and not b["is_split"]:
-                                b["is_split"] = True
-                                b["split_note"] = "一部（石岡千鶴子氏）で賛否が分かれました"
-                                total_split += 1
-                                matched_norms.add(sn)
-                                found_fallback = True
-                                break
-                    if not found_fallback:
-                        unmatched.append(f"[{sid}] {raw_t}")
-
-            dayori_url_with_page = (
-                f"{sess['dayori_url']}#page={dayori_page}" if dayori_page else sess["dayori_url"]
-            )
-            votes_sessions.append(
-                {
-                    "id": sid,
-                    "session_name": sess["session_name"],
-                    "label": sess["label"],
-                    "ym": sess["ym"],
-                    "kekka_url": sess["kekka_url"],
-                    "dayori_issue": sess["dayori_issue"],
-                    "dayori_pages_label": dayori_pages_label,
-                    "dayori_url": dayori_url_with_page,
-                    "bills": bills_out,
-                }
-            )
+            flags = split_flags(sess, scfg)
+            bills_out = [
+                {"id": f"{sid}_b{idx:02d}", **bill, "is_split": flag}
+                for idx, (bill, flag) in enumerate(zip(sess["bills"], flags), start=1)
+            ]
+            total_bills += len(bills_out)
+            total_split += flags.count(True)
+            entry = {k: v for k, v in sess.items() if k not in ("bills", "dayori_url")}
+            if sess.get("dayori_url"):
+                page = scfg.get("dayori_page")
+                entry["dayori_pages_label"] = scfg.get("dayori_pages_label", "")
+                entry["dayori_url"] = sess["dayori_url"] + (f"#page={page}" if page else "")
+            if scfg.get("minutes_url"):
+                entry["minutes_url"] = scfg["minutes_url"]
+            entry["bills"] = bills_out
+            votes_sessions.append(entry)
 
         votes_out = {
             "updated_at": today_iso,
@@ -264,17 +241,11 @@ def main() -> None:
             "total_split": total_split,
             "sessions": votes_sessions,
         }
-        (site_data_dir / "votes.json").write_text(
-            json.dumps(votes_out, ensure_ascii=False, indent=2), encoding="utf-8"
-        )
+        write_dated_json(site_data_dir / "votes.json", votes_out)
         print(
             f"Built site/data/votes.json: {len(votes_sessions)} sessions, "
             f"{total_bills} bills ({total_split} split-vote)"
         )
-        if unmatched:
-            print(f"  [WARN] Unmatched split-vote titles ({len(unmatched)}):")
-            for u in unmatched:
-                print(f"    - {u}")
 
 
 if __name__ == "__main__":

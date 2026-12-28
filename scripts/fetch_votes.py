@@ -1,4 +1,4 @@
-"""Fetch and parse Hirosaki City Council voting result PDFs (議決結果) for R5 2nd - R8 3rd sessions."""
+"""Fetch and parse Hirosaki City Council voting result PDFs (議決結果) for regular and extraordinary sessions."""
 
 from __future__ import annotations
 
@@ -15,6 +15,13 @@ USER_AGENT = "hirosaki-council-note/0.1 (unofficial civic archive; polite fetche
 
 SESSIONS: list[dict[str, str]] = [
     {
+        "id": "r8_teireikai4",
+        "session_name": "令和8年第4回定例会",
+        "label": "2026年12月定例会（令和8年第4回定例会）",
+        "ym": "2026-12",
+        "kekka_url": "https://www.city.hirosaki.aomori.jp/gikai/2026-4_kekka.pdf",
+    },
+    {
         "id": "r8_teireikai3",
         "session_name": "令和8年第3回定例会",
         "label": "2026年9月定例会（令和8年第3回定例会）",
@@ -29,6 +36,15 @@ SESSIONS: list[dict[str, str]] = [
         "label": "2026年6月定例会（令和8年第2回定例会）",
         "ym": "2026-06",
         "kekka_url": "https://www.city.hirosaki.aomori.jp/gikai/2026-2_kekka.pdf",
+        "dayori_issue": "第87号（令和8年9月）",
+        "dayori_url": "https://www.city.hirosaki.aomori.jp/gikai/dayori0809.pdf",
+    },
+    {
+        "id": "r8_rinjikai1",
+        "session_name": "令和8年第1回臨時会",
+        "label": "2026年5月臨時会（令和8年第1回臨時会）",
+        "ym": "2026-05",
+        "kekka_url": "https://www.city.hirosaki.aomori.jp/gikai/R8-r1_kekka.pdf",
         "dayori_issue": "第87号（令和8年9月）",
         "dayori_url": "https://www.city.hirosaki.aomori.jp/gikai/dayori0809.pdf",
     },
@@ -140,6 +156,15 @@ SESSIONS: list[dict[str, str]] = [
         "dayori_issue": "第75号（令和5年9月）",
         "dayori_url": "https://www.city.hirosaki.aomori.jp/gikai/dayori0509.pdf",
     },
+    {
+        "id": "r5_rinjikai1",
+        "session_name": "令和5年第1回臨時会",
+        "label": "2023年5月臨時会（令和5年第1回臨時会）",
+        "ym": "2023-05",
+        "kekka_url": "https://www.city.hirosaki.aomori.jp/gikai/2023-1r_kekka.pdf",
+        "dayori_issue": "第74号（令和5年6月）",
+        "dayori_url": "https://www.city.hirosaki.aomori.jp/gikai/dayori0506.pdf",
+    },
 ]
 
 
@@ -167,7 +192,7 @@ def download_cached(url: str, dest: Path, http: requests.Session) -> Path:
     resp = http.get(url, timeout=25)
     resp.raise_for_status()
     dest.write_bytes(resp.content)
-    time.sleep(1.5)
+    time.sleep(2)
     return dest
 
 
@@ -187,20 +212,19 @@ def parse_kekka_pdf(pdf_path: Path) -> list[dict[str, str]]:
                 lines_by_y.setdefault(y_key, []).append(w)
             for y_key in sorted(lines_by_y):
                 line_text = "".join(w["text"] for w in sorted(lines_by_y[y_key], key=lambda x: x["x0"]))
-                for cat_kw in [
+                if line_text in {
                     "市長提出議案",
                     "議員提出議案",
                     "委員会提出議案",
+                    "議員発議",
                     "発議案",
                     "請願",
                     "陳情",
                     "報告",
                     "諮問",
                     "選挙",
-                ]:
-                    if line_text.startswith(cat_kw) and len(line_text) <= 20:
-                        headings.append((float(y_key), line_text))
-                        break
+                }:
+                    headings.append((float(y_key), line_text))
 
             tables = page.find_tables()
             for tbl in tables:
@@ -234,7 +258,6 @@ def parse_kekka_pdf(pdf_path: Path) -> list[dict[str, str]]:
 
 def main() -> None:
     cache_votes = Path("cache/votes")
-    cache_dayori = Path("cache/dayori")
     out_dir = Path("data/votes")
     out_dir.mkdir(parents=True, exist_ok=True)
 
@@ -250,10 +273,9 @@ def main() -> None:
         bills = parse_kekka_pdf(kekka_file)
         total_bills += len(bills)
 
-        dayori_file = cache_dayori / f"{sess['id']}_dayori.pdf"
-        download_cached(sess["dayori_url"], dayori_file, http)
-
-        print(f"[{sess['id']}] {sess['session_name']}: {len(bills)} bills | dayori={dayori_file.stat().st_size // 1024}KB")
+        if not bills or any(not all(b.values()) for b in bills):
+            raise ValueError(f"Incomplete voting results in {kekka_file}")
+        print(f"[{sess['id']}] {sess['session_name']}: {len(bills)} bills")
         sessions_out.append(
             {
                 **sess,
